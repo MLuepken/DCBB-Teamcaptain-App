@@ -1,0 +1,49 @@
+{
+ "fest": {
+  "Hannes Eilers": "A"
+ },
+ "teams": {
+  "A": [
+   "Sebastian Reckmann",
+   "Evgeni Demkin",
+   "Andre Rosenboom",
+   "Ralph Schulte",
+   "Marco Lüpken",
+   "Hannes Eilers"
+  ],
+  "B": [
+   "Nicolas Kruth",
+   "Dennis Wilmes",
+   "Louis Stindt",
+   "Julian Huwig",
+   "Marco Behrens",
+   "Stefan Schmitz",
+   "Phillip Wessels",
+   "Michael Langen"
+  ],
+  "C": [
+   "Andreas Riedemann",
+   "Tobias Müller",
+   "Bennet Noah Antons",
+   "Lennox Wiggerthale",
+   "Ingo Dayen",
+   "Henning Eckholt",
+   "Luca-Toni Hermes",
+   "Julian Langen",
+   "Eike Langen",
+   "Julian Jansen"
+  ],
+  "D": [
+   "Christoph Rensen",
+   "Nina Robben",
+   "Frank Albers",
+   "Kerstin Antons",
+   "Heidi Lüpken",
+   "Caro Albers",
+   "Daniel Dinklage",
+   "Manuel Kerssens",
+   "Jeroen Lengwenat",
+   "Stefan Albers"
+  ]
+ }
+}

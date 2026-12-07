@@ -1,0 +1,17 @@
+{
+  "name": "DCBB Teamcaptain",
+  "short_name": "Teamcaptain",
+  "description": "Setzlisten und Gegner-Einschätzung für die Teamcaptains der DC Board Bros NBG",
+  "lang": "de",
+  "start_url": "./#spiele",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0d0f12",
+  "theme_color": "#0d0f12",
+  "icons": [
+    {"src": "img/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "img/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "img/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}

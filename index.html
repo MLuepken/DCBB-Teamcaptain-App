@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>DCBB Teamcaptain</title>
+<meta name="description" content="Setzlisten-Planung und Gegner-Einschätzung für die Teamcaptains der DC Board Bros NBG">
+<meta name="theme-color" content="#0d0f12">
+<meta name="robots" content="noindex, nofollow">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="img/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preload" href="fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/oswald-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body class="locked">
+<header>
+  <div class="top">
+    <img src="img/logo_w.png" alt="DC Board Bros NBG" width="150" height="40">
+    <div class="who">Teamcaptain</div>
+  </div>
+  <nav id="nav">
+    <a href="#spiele">Spiele</a>
+    <a href="#mannschaften">Mannschaften</a>
+  </nav>
+</header>
+<form id="gate" class="gate" hidden autocomplete="off">
+  <h2>Zugangscode</h2>
+  <p class="mute small">Bitte den Code eingeben, den du vom Spartenleiter bekommen hast. Auf diesem Handy musst du das nur einmal machen.</p>
+  <label class="small mute" for="gCode">Code</label>
+  <input id="gCode" type="password" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="go" required>
+  <div class="row" style="margin-top:12px"><button class="btn pri" type="submit">Öffnen</button><span id="gMsg" class="small" style="color:var(--red)" aria-live="polite"></span></div>
+</form>
+<div id="status" role="status">Lade Spielberichte …</div>
+
+<main>
+<section id="v-spiele" hidden>
+  <h2>Spiele</h2>
+  <p class="mute small" style="margin:0 0 14px">Spiel antippen: Einschätzung zum Gegner und Setzliste.</p>
+  <div id="sList"></div>
+</section>
+
+<section id="v-mannschaften" hidden>
+  <h2>Mannschaften</h2>
+  <p class="mute small" style="margin:0 0 12px">Alle Teams aus den Spielberichten.</p>
+  <label class="small mute" for="gTeam">Mannschaft</label>
+  <select id="gTeam"></select>
+  <div id="gOut"></div>
+</section>
+
+<section id="v-spiel" hidden>
+  <a href="#spiele" class="back">← Alle Spiele</a>
+  <div class="mhead" id="mHead"></div>
+  <p class="meta" id="mMeta"></p>
+  <div class="sub"><a href="#m-einschaetzung">Einschätzung</a><a href="#m-setzliste">Setzliste</a></div>
+  <h3 id="m-einschaetzung">Einschätzung</h3>
+  <div class="card" id="mText"></div>
+  <div id="mCmp"></div>
+  <details><summary>Alle Kennzahlen des Gegners</summary><div id="mTeam"></div></details>
+  <h3 id="m-setzliste">Setzliste</h3>
+  <div id="mPlan"></div>
+</section>
+
+<section id="v-daten" hidden>
+  <h2>Datenstand</h2>
+  <p class="mute small" style="margin:0 0 12px">Prüfansicht für Marco. Daten werden im Repository gepflegt (Ordner <code>data/</code>, siehe README).</p>
+  <div id="dOut"></div>
+</section>
+</main>
+<footer><a href="#daten">Datenstand</a> · <a href="#" id="reload">Daten neu laden</a></footer>
+
+<script src="js/app.js"></script>
+</body>
+</html>

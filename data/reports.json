@@ -1,0 +1,1042 @@
+{
+ "A01": {
+  "heim": "DC Board Bros NBG A",
+  "gast": "TuS Weene Dart C",
+  "liga": "Bezirksklasse",
+  "datum": "",
+  "games": [
+   {"h": ["Andre Rosenboom"], "g": [], "lh": 2, "lg": 3, "ah": 58.1, "ag": null},
+   {"h": ["Evgeni Demkin"], "g": [], "lh": 3, "lg": 1, "ah": 48.0, "ag": null},
+   {"h": ["Marco Lüpken"], "g": [], "lh": 3, "lg": 1, "ah": 58.4, "ag": null},
+   {"h": ["Sebastian Reckmann"], "g": [], "lh": 3, "lg": 1, "ah": 51.5, "ag": null},
+   {"h": ["Marco Lüpken", "Andre Rosenboom"], "g": [], "lh": 3, "lg": 1, "ah": 52.8, "ag": null},
+   {"h": ["Sebastian Reckmann", "Evgeni Demkin"], "g": [], "lh": 3, "lg": 2, "ah": 61.5, "ag": null},
+   {"h": ["Andre Rosenboom"], "g": [], "lh": 1, "lg": 3, "ah": 49.1, "ag": null},
+   {"h": ["Evgeni Demkin"], "g": [], "lh": 3, "lg": 1, "ah": 61.5, "ag": null},
+   {"h": ["Marco Lüpken"], "g": [], "lh": 3, "lg": 2, "ah": 52.1, "ag": null},
+   {"h": ["Sebastian Reckmann"], "g": [], "lh": 3, "lg": 2, "ah": 58.1, "ag": null},
+   {"h": ["Marco Lüpken", "Andre Rosenboom"], "g": [], "lh": 3, "lg": 0, "ah": 59.3, "ag": null},
+   {"h": ["Sebastian Reckmann", "Evgeni Demkin"], "g": [], "lh": 1, "lg": 3, "ah": 52.3, "ag": null}
+  ]
+ },
+ "A02": {
+  "heim": "DC Board Bros NBG A",
+  "gast": "BW Lorup A",
+  "liga": "Bezirksklasse",
+  "datum": "",
+  "games": [
+   {"h": ["Hannes Eilers"], "g": [], "lh": 0, "lg": 3, "ah": 57.1, "ag": null},
+   {"h": ["Sebastian Reckmann"], "g": [], "lh": 0, "lg": 3, "ah": 58.5, "ag": null},
+   {"h": ["Evgeni Demkin"], "g": [], "lh": 3, "lg": 2, "ah": 73.2, "ag": null},
+   {"h": ["Marco Lüpken"], "g": [], "lh": 3, "lg": 2, "ah": 41.0, "ag": null},
+   {"h": ["Sebastian Reckmann", "Ralph Schulte"], "g": [], "lh": 3, "lg": 2, "ah": 51.4, "ag": null},
+   {"h": ["Evgeni Demkin", "Marco Lüpken"], "g": [], "lh": 3, "lg": 2, "ah": 62.8, "ag": null},
+   {"h": ["Hannes Eilers"], "g": [], "lh": 3, "lg": 2, "ah": 51.2, "ag": null},
+   {"h": ["Sebastian Reckmann"], "g": [], "lh": 1, "lg": 3, "ah": 61.2, "ag": null},
+   {"h": ["Evgeni Demkin"], "g": [], "lh": 3, "lg": 0, "ah": 57.1, "ag": null},
+   {"h": ["Marco Lüpken"], "g": [], "lh": 3, "lg": 2, "ah": 55.8, "ag": null},
+   {"h": ["Sebastian Reckmann", "Andre Rosenboom"], "g": [], "lh": 0, "lg": 3, "ah": 49.5, "ag": null},
+   {"h": ["Evgeni Demkin", "Marco Lüpken"], "g": [], "lh": 3, "lg": 1, "ah": 50.6, "ag": null}
+  ]
+ },
+ "A03": {
+  "heim": "DC Board Bros NBG A",
+  "gast": "SV Esterwegen A",
+  "liga": "Bezirksklasse",
+  "datum": "",
+  "games": [
+   {"h": ["Evgeni Demkin"], "g": [], "lh": 2, "lg": 3, "ah": 48.5, "ag": null},
+   {"h": ["Andre Rosenboom"], "g": [], "lh": 3, "lg": 1, "ah": 55.1, "ag": null},
+   {"h": ["Marco Lüpken"], "g": [], "lh": 3, "lg": 0, "ah": 61.8, "ag": null},
+   {"h": ["Sebastian Reckmann"], "g": [], "lh": 3, "lg": 1, "ah": 54.0, "ag": null},
+   {"h": ["Evgeni Demkin", "Marco Lüpken"], "g": [], "lh": 3, "lg": 0, "ah": 60.9, "ag": null},
+   {"h": ["Sebastian Reckmann", "Andre Rosenboom"], "g": [], "lh": 3, "lg": 1, "ah": 45.2, "ag": null},
+   {"h": ["Evgeni Demkin"], "g": [], "lh": 0, "lg": 3, "ah": 56.8, "ag": null},
+   {"h": ["Andre Rosenboom"], "g": [], "lh": 3, "lg": 1, "ah": 55.6, "ag": null},
+   {"h": ["Marco Lüpken"], "g": [], "lh": 3, "lg": 2, "ah": 57.3, "ag": null},
+   {"h": ["Sebastian Reckmann"], "g": [], "lh": 3, "lg": 2, "ah": 58.8, "ag": null},
+   {"h": ["Evgeni Demkin", "Marco Lüpken"], "g": [], "lh": 3, "lg": 0, "ah": 53.7, "ag": null},
+   {"h": ["Sebastian Reckmann", "Andre Rosenboom"], "g": [], "lh": 3, "lg": 1, "ah": 59.0, "ag": null}
+  ]
+ },
+ "A04": {
+  "heim": "SV Olympia Laxten C",
+  "gast": "DC Board Bros NBG A",
+  "liga": "Bezirksklasse",
+  "datum": "",
+  "games": [
+   {"h": [], "g": ["Andre Rosenboom"], "lh": 2, "lg": 3, "ah": null, "ag": 49.2},
+   {"h": [], "g": ["Marco Lüpken"], "lh": 3, "lg": 2, "ah": null, "ag": 65.1},
+   {"h": [], "g": ["Evgeni Demkin"], "lh": 0, "lg": 3, "ah": null, "ag": 67.3},
+   {"h": [], "g": ["Sebastian Reckmann"], "lh": 3, "lg": 1, "ah": null, "ag": 58.0},
+   {"h": [], "g": ["Evgeni Demkin", "Marco Lüpken"], "lh": 0, "lg": 3, "ah": null, "ag": 56.4},
+   {"h": [], "g": ["Sebastian Reckmann", "Ralph Schulte"], "lh": 2, "lg": 3, "ah": null, "ag": 54.6},
+   {"h": [], "g": ["Marco Lüpken"], "lh": 1, "lg": 3, "ah": null, "ag": 48.8},
+   {"h": [], "g": ["Evgeni Demkin"], "lh": 3, "lg": 1, "ah": null, "ag": 52.1},
+   {"h": [], "g": ["Sebastian Reckmann"], "lh": 0, "lg": 3, "ah": null, "ag": 71.6},
+   {"h": [], "g": ["Andre Rosenboom"], "lh": 3, "lg": 2, "ah": null, "ag": 51.4},
+   {"h": [], "g": ["Sebastian Reckmann", "Ralph Schulte"], "lh": 1, "lg": 3, "ah": null, "ag": 54.5},
+   {"h": [], "g": ["Evgeni Demkin", "Marco Lüpken"], "lh": 3, "lg": 1, "ah": null, "ag": 49.3}
+  ]
+ },
+ "A05": {
+  "heim": "DC Holterdiepolter A",
+  "gast": "DC Board Bros NBG A",
+  "liga": "Bezirksklasse",
+  "datum": "",
+  "games": [
+   {"h": [], "g": ["Marco Lüpken"], "lh": 3, "lg": 2, "ah": null, "ag": 65.3},
+   {"h": [], "g": ["Phillip Wessels"], "lh": 3, "lg": 0, "ah": null, "ag": 52.8},
+   {"h": [], "g": ["Hannes Eilers"], "lh": 3, "lg": 1, "ah": null, "ag": 56.3},
+   {"h": [], "g": ["Sebastian Reckmann"], "lh": 1, "lg": 3, "ah": null, "ag": 61.4},
+   {"h": [], "g": ["Marco Lüpken", "Sebastian Reckmann"], "lh": 3, "lg": 2, "ah": null, "ag": 57.6},
+   {"h": [], "g": ["Hannes Eilers", "Phillip Wessels"], "lh": 3, "lg": 2, "ah": null, "ag": 54.1},
+   {"h": [], "g": ["Phillip Wessels"], "lh": 3, "lg": 0, "ah": null, "ag": 45.1},
+   {"h": [], "g": ["Hannes Eilers"], "lh": 3, "lg": 1, "ah": null, "ag": 56.7},
+   {"h": [], "g": ["Sebastian Reckmann"], "lh": 2, "lg": 3, "ah": null, "ag": 48.1},
+   {"h": [], "g": ["Marco Lüpken"], "lh": 3, "lg": 1, "ah": null, "ag": 60.4},
+   {"h": [], "g": ["Hannes Eilers", "Phillip Wessels"], "lh": 2, "lg": 3, "ah": null, "ag": 56.7},
+   {"h": [], "g": ["Marco Lüpken", "Sebastian Reckmann"], "lh": 3, "lg": 2, "ah": null, "ag": 64.6}
+  ]
+ },
+ "B01": {
+  "heim": "DC Board Bros NBG B",
+  "gast": "Bockhorster Piele Schmieter A",
+  "liga": "Kreisliga",
+  "datum": "",
+  "games": [
+   {"h": ["Stefan Schmitz"], "g": [], "lh": 3, "lg": 1, "ah": 53.1, "ag": null},
+   {"h": ["Dennis Wilmes"], "g": [], "lh": 2, "lg": 3, "ah": 46.5, "ag": null},
+   {"h": ["Nicolas Kruth"], "g": [], "lh": 3, "lg": 2, "ah": 47.1, "ag": null},
+   {"h": ["Phillip Wessels"], "g": [], "lh": 3, "lg": 1, "ah": 58.0, "ag": null},
+   {"h": ["Stefan Schmitz", "Dennis Wilmes"], "g": [], "lh": 1, "lg": 3, "ah": 45.1, "ag": null},
+   {"h": ["Nicolas Kruth", "Julian Huwig"], "g": [], "lh": 1, "lg": 3, "ah": 47.4, "ag": null},
+   {"h": ["Stefan Schmitz"], "g": [], "lh": 3, "lg": 0, "ah": 47.0, "ag": null},
+   {"h": ["Dennis Wilmes"], "g": [], "lh": 0, "lg": 3, "ah": 45.5, "ag": null},
+   {"h": ["Nicolas Kruth"], "g": [], "lh": 0, "lg": 3, "ah": 43.8, "ag": null},
+   {"h": ["Phillip Wessels"], "g": [], "lh": 3, "lg": 2, "ah": 38.3, "ag": null},
+   {"h": ["Stefan Schmitz", "Dennis Wilmes"], "g": [], "lh": 1, "lg": 3, "ah": 41.5, "ag": null},
+   {"h": ["Nicolas Kruth", "Phillip Wessels"], "g": [], "lh": 2, "lg": 3, "ah": 48.7, "ag": null}
+  ]
+ },
+ "B02": {
+  "heim": "TuS Haren A",
+  "gast": "DC Board Bros NBG B",
+  "liga": "Kreisliga",
+  "datum": "",
+  "games": [
+   {"h": [], "g": ["Bennet Noah Antons"], "lh": 3, "lg": 2, "ah": null, "ag": 47.2},
+   {"h": [], "g": ["Stefan Schmitz"], "lh": 0, "lg": 3, "ah": null, "ag": 46.0},
+   {"h": [], "g": ["Michael Langen"], "lh": 0, "lg": 3, "ah": null, "ag": 33.9},
+   {"h": [], "g": ["Julian Huwig"], "lh": 3, "lg": 1, "ah": null, "ag": 49.1},
+   {"h": [], "g": ["Stefan Schmitz", "Bennet Noah Antons"], "lh": 1, "lg": 3, "ah": null, "ag": 52.6},
+   {"h": [], "g": ["Julian Huwig", "Michael Langen"], "lh": 0, "lg": 3, "ah": null, "ag": 41.8},
+   {"h": [], "g": ["Stefan Schmitz"], "lh": 3, "lg": 1, "ah": null, "ag": 46.9},
+   {"h": [], "g": ["Michael Langen"], "lh": 3, "lg": 0, "ah": null, "ag": 47.7},
+   {"h": [], "g": ["Julian Huwig"], "lh": 0, "lg": 3, "ah": null, "ag": 44.2},
+   {"h": [], "g": ["Bennet Noah Antons"], "lh": 3, "lg": 1, "ah": null, "ag": 50.4},
+   {"h": [], "g": ["Julian Huwig", "Michael Langen"], "lh": 3, "lg": 0, "ah": null, "ag": 47.1},
+   {"h": [], "g": ["Stefan Schmitz", "Bennet Noah Antons"], "lh": 0, "lg": 3, "ah": null, "ag": 51.2}
+  ]
+ },
+ "B03": {
+  "heim": "DC Board Bros NBG B",
+  "gast": "VfL Rütenbrock C",
+  "liga": "Kreisliga",
+  "datum": "",
+  "games": [
+   {"h": ["Dennis Wilmes"], "g": [], "lh": 3, "lg": 1, "ah": 41.5, "ag": null},
+   {"h": ["Phillip Wessels"], "g": [], "lh": 3, "lg": 1, "ah": 52.2, "ag": null},
+   {"h": ["Julian Huwig"], "g": [], "lh": 1, "lg": 3, "ah": 49.9, "ag": null},
+   {"h": ["Marco Behrens"], "g": [], "lh": 0, "lg": 3, "ah": 39.9, "ag": null},
+   {"h": ["Julian Huwig", "Marco Behrens"], "g": [], "lh": 0, "lg": 3, "ah": 44.1, "ag": null},
+   {"h": ["Dennis Wilmes", "Phillip Wessels"], "g": [], "lh": 3, "lg": 2, "ah": 46.9, "ag": null},
+   {"h": ["Dennis Wilmes"], "g": [], "lh": 3, "lg": 2, "ah": 44.2, "ag": null},
+   {"h": ["Phillip Wessels"], "g": [], "lh": 3, "lg": 1, "ah": 57.0, "ag": null},
+   {"h": ["Julian Huwig"], "g": [], "lh": 3, "lg": 1, "ah": 40.6, "ag": null},
+   {"h": ["Marco Behrens"], "g": [], "lh": 1, "lg": 3, "ah": 44.9, "ag": null},
+   {"h": ["Julian Huwig", "Marco Behrens"], "g": [], "lh": 0, "lg": 3, "ah": 38.7, "ag": null},
+   {"h": ["Dennis Wilmes", "Phillip Wessels"], "g": [], "lh": 3, "lg": 2, "ah": 56.5, "ag": null}
+  ]
+ },
+ "B04": {
+  "heim": "DC Board Bros NBG B",
+  "gast": "Emsland-Darts B",
+  "liga": "Kreisliga",
+  "datum": "",
+  "games": [
+   {"h": ["Marco Behrens"], "g": [], "lh": 0, "lg": 3, "ah": 43.5, "ag": null},
+   {"h": ["Phillip Wessels"], "g": [], "lh": 3, "lg": 0, "ah": 56.4, "ag": null},
+   {"h": ["Julian Huwig"], "g": [], "lh": 3, "lg": 0, "ah": 37.6, "ag": null},
+   {"h": ["Michael Langen"], "g": [], "lh": 3, "lg": 0, "ah": 48.0, "ag": null},
+   {"h": ["Michael Langen", "Julian Huwig"], "g": [], "lh": 3, "lg": 1, "ah": 38.6, "ag": null},
+   {"h": ["Phillip Wessels", "Marco Behrens"], "g": [], "lh": 0, "lg": 3, "ah": 36.0, "ag": null},
+   {"h": ["Dennis Wilmes"], "g": [], "lh": 3, "lg": 2, "ah": 36.3, "ag": null},
+   {"h": ["Phillip Wessels"], "g": [], "lh": 3, "lg": 1, "ah": 41.9, "ag": null},
+   {"h": ["Julian Huwig"], "g": [], "lh": 3, "lg": 1, "ah": 42.1, "ag": null},
+   {"h": ["Michael Langen"], "g": [], "lh": 1, "lg": 3, "ah": 47.4, "ag": null},
+   {"h": ["Michael Langen", "Julian Huwig"], "g": [], "lh": 3, "lg": 1, "ah": 38.0, "ag": null},
+   {"h": ["Phillip Wessels", "Dennis Wilmes"], "g": [], "lh": 3, "lg": 2, "ah": 37.4, "ag": null}
+  ]
+ },
+ "B05": {
+  "heim": "SuS Rhede A",
+  "gast": "DC Board Bros NBG B",
+  "liga": "Kreisliga",
+  "datum": "",
+  "games": [
+   {"h": [], "g": ["Michael Langen"], "lh": 3, "lg": 0, "ah": null, "ag": 46.0},
+   {"h": [], "g": ["Dennis Wilmes"], "lh": 2, "lg": 3, "ah": null, "ag": 53.2},
+   {"h": [], "g": ["Stefan Albers"], "lh": 2, "lg": 3, "ah": null, "ag": 45.5},
+   {"h": [], "g": ["Marco Behrens"], "lh": 3, "lg": 0, "ah": null, "ag": 33.3},
+   {"h": [], "g": ["Julian Huwig", "Michael Langen"], "lh": 3, "lg": 0, "ah": null, "ag": 49.8},
+   {"h": [], "g": ["Dennis Wilmes", "Stefan Albers"], "lh": 0, "lg": 3, "ah": null, "ag": 61.8},
+   {"h": [], "g": ["Dennis Wilmes"], "lh": 3, "lg": 1, "ah": null, "ag": 48.4},
+   {"h": [], "g": ["Stefan Albers"], "lh": 2, "lg": 3, "ah": null, "ag": 54.4},
+   {"h": [], "g": ["Marco Behrens"], "lh": 3, "lg": 0, "ah": null, "ag": 41.8},
+   {"h": [], "g": ["Michael Langen"], "lh": 2, "lg": 3, "ah": null, "ag": 51.9},
+   {"h": [], "g": ["Dennis Wilmes", "Stefan Albers"], "lh": 1, "lg": 3, "ah": null, "ag": 48.1},
+   {"h": [], "g": ["Julian Huwig", "Michael Langen"], "lh": 0, "lg": 3, "ah": null, "ag": 53.7}
+  ]
+ },
+ "B06": {
+  "heim": "DC Board Bros NBG B",
+  "gast": "SV Hemsen A",
+  "liga": "Kreisliga",
+  "datum": "",
+  "games": [
+   {"h": ["Dennis Wilmes"], "g": [], "lh": 0, "lg": 3, "ah": 40.2, "ag": null},
+   {"h": ["Phillip Wessels"], "g": [], "lh": 3, "lg": 1, "ah": 56.6, "ag": null},
+   {"h": ["Julian Huwig"], "g": [], "lh": 2, "lg": 3, "ah": 46.3, "ag": null},
+   {"h": ["Marco Behrens"], "g": [], "lh": 3, "lg": 2, "ah": 47.3, "ag": null},
+   {"h": ["Dennis Wilmes", "Phillip Wessels"], "g": [], "lh": 1, "lg": 3, "ah": 54.3, "ag": null},
+   {"h": ["Julian Huwig", "Marco Behrens"], "g": [], "lh": 1, "lg": 3, "ah": 45.9, "ag": null},
+   {"h": ["Dennis Wilmes"], "g": [], "lh": 0, "lg": 3, "ah": 38.8, "ag": null},
+   {"h": ["Phillip Wessels"], "g": [], "lh": 1, "lg": 3, "ah": 49.9, "ag": null},
+   {"h": ["Julian Huwig"], "g": [], "lh": 0, "lg": 3, "ah": 40.9, "ag": null},
+   {"h": ["Marco Behrens"], "g": [], "lh": 0, "lg": 3, "ah": 51.9, "ag": null},
+   {"h": ["Dennis Wilmes", "Phillip Wessels"], "g": [], "lh": 3, "lg": 0, "ah": 52.4, "ag": null},
+   {"h": ["Julian Huwig", "Marco Behrens"], "g": [], "lh": 2, "lg": 3, "ah": 49.1, "ag": null}
+  ]
+ },
+ "B07": {
+  "heim": "SV Eintracht Neulangen A",
+  "gast": "DC Board Bros NBG B",
+  "liga": "Kreisliga",
+  "datum": "",
+  "games": [
+   {"h": [], "g": ["Louis Stindt"], "lh": 3, "lg": 2, "ah": null, "ag": 46.2},
+   {"h": [], "g": ["Dennis Wilmes"], "lh": 3, "lg": 2, "ah": null, "ag": 42.4},
+   {"h": [], "g": ["Phillip Wessels"], "lh": 0, "lg": 3, "ah": null, "ag": 44.6},
+   {"h": [], "g": ["Marco Behrens"], "lh": 2, "lg": 3, "ah": null, "ag": 47.6},
+   {"h": [], "g": ["Dennis Wilmes", "Phillip Wessels"], "lh": 2, "lg": 3, "ah": null, "ag": 44.1},
+   {"h": [], "g": ["Julian Huwig", "Michael Langen"], "lh": 2, "lg": 3, "ah": null, "ag": 47.6},
+   {"h": [], "g": ["Dennis Wilmes"], "lh": 3, "lg": 0, "ah": null, "ag": 39.5},
+   {"h": [], "g": ["Phillip Wessels"], "lh": 3, "lg": 2, "ah": null, "ag": 40.8},
+   {"h": [], "g": ["Marco Behrens"], "lh": 3, "lg": 0, "ah": null, "ag": 37.5},
+   {"h": [], "g": ["Louis Stindt"], "lh": 0, "lg": 3, "ah": null, "ag": 52.4},
+   {"h": [], "g": ["Julian Huwig", "Michael Langen"], "lh": 3, "lg": 1, "ah": null, "ag": 36.4},
+   {"h": [], "g": ["Dennis Wilmes", "Phillip Wessels"], "lh": 0, "lg": 3, "ah": null, "ag": 53.0}
+  ]
+ },
+ "C01": {
+  "heim": "DC Board Bros NBG C",
+  "gast": "SV Eiche Wehm X Darts im Emsland B",
+  "liga": "Kreisklasse",
+  "datum": "",
+  "games": [
+   {"h": ["Ingo Dayen"], "g": [], "lh": 0, "lg": 3, "ah": 32.6, "ag": null},
+   {"h": ["Julian Langen"], "g": [], "lh": 3, "lg": 1, "ah": 50.7, "ag": null},
+   {"h": ["Andreas Riedemann"], "g": [], "lh": 0, "lg": 3, "ah": 37.8, "ag": null},
+   {"h": ["Hannes Eilers"], "g": [], "lh": 2, "lg": 3, "ah": 44.8, "ag": null},
+   {"h": ["Julian Langen", "Lennox Wiggerthale"], "g": [], "lh": 3, "lg": 1, "ah": 49.9, "ag": null},
+   {"h": ["Bennet Noah Antons", "Hannes Eilers"], "g": [], "lh": 0, "lg": 3, "ah": 51.3, "ag": null},
+   {"h": ["Bennet Noah Antons"], "g": [], "lh": 2, "lg": 3, "ah": 45.3, "ag": null},
+   {"h": ["Julian Langen"], "g": [], "lh": 1, "lg": 3, "ah": 57.9, "ag": null},
+   {"h": ["Lennox Wiggerthale"], "g": [], "lh": 0, "lg": 3, "ah": 39.1, "ag": null},
+   {"h": ["Hannes Eilers"], "g": [], "lh": 3, "lg": 2, "ah": 44.5, "ag": null},
+   {"h": ["Julian Langen", "Lennox Wiggerthale"], "g": [], "lh": 0, "lg": 3, "ah": 48.8, "ag": null},
+   {"h": ["Bennet Noah Antons", "Hannes Eilers"], "g": [], "lh": 2, "lg": 3, "ah": 45.2, "ag": null}
+  ]
+ },
+ "C03": {
+  "heim": "DC Board Bros NBG C",
+  "gast": "Heidjer DC A",
+  "liga": "Kreisklasse",
+  "datum": "",
+  "games": [
+   {"h": ["Bennet Noah Antons"], "g": [], "lh": 1, "lg": 3, "ah": 52.9, "ag": null},
+   {"h": ["Ingo Dayen"], "g": [], "lh": 0, "lg": 3, "ah": 39.6, "ag": null},
+   {"h": ["Julian Langen"], "g": [], "lh": 3, "lg": 2, "ah": 47.9, "ag": null},
+   {"h": ["Hannes Eilers"], "g": [], "lh": 3, "lg": 0, "ah": 50.1, "ag": null},
+   {"h": ["Bennet Noah Antons", "Hannes Eilers"], "g": [], "lh": 2, "lg": 3, "ah": 56.6, "ag": null},
+   {"h": ["Julian Langen", "Lennox Wiggerthale"], "g": [], "lh": 0, "lg": 3, "ah": 43.2, "ag": null},
+   {"h": ["Bennet Noah Antons"], "g": [], "lh": 3, "lg": 2, "ah": 40.7, "ag": null},
+   {"h": ["Lennox Wiggerthale"], "g": [], "lh": 2, "lg": 3, "ah": 54.6, "ag": null},
+   {"h": ["Julian Langen"], "g": [], "lh": 3, "lg": 0, "ah": 44.6, "ag": null},
+   {"h": ["Hannes Eilers"], "g": [], "lh": 1, "lg": 3, "ah": 53.8, "ag": null},
+   {"h": ["Bennet Noah Antons", "Hannes Eilers"], "g": [], "lh": 2, "lg": 3, "ah": 58.1, "ag": null},
+   {"h": ["Julian Langen", "Lennox Wiggerthale"], "g": [], "lh": 1, "lg": 3, "ah": 52.4, "ag": null}
+  ]
+ },
+ "C04": {
+  "heim": "SV Frisia Vrees B",
+  "gast": "DC Board Bros NBG C",
+  "liga": "Kreisklasse",
+  "datum": "",
+  "games": [
+   {"h": [], "g": ["Bennet Noah Antons"], "lh": 3, "lg": 2, "ah": null, "ag": 39.8},
+   {"h": [], "g": ["Hannes Eilers"], "lh": 1, "lg": 3, "ah": null, "ag": 61.1},
+   {"h": [], "g": ["Julian Langen"], "lh": 3, "lg": 0, "ah": null, "ag": 46.2},
+   {"h": [], "g": ["Lennox Wiggerthale"], "lh": 1, "lg": 3, "ah": null, "ag": 44.0},
+   {"h": [], "g": ["Bennet Noah Antons", "Hannes Eilers"], "lh": 3, "lg": 1, "ah": null, "ag": 41.1},
+   {"h": [], "g": ["Julian Langen", "Lennox Wiggerthale"], "lh": 0, "lg": 3, "ah": null, "ag": 42.9},
+   {"h": [], "g": ["Hannes Eilers"], "lh": 0, "lg": 3, "ah": null, "ag": 60.9},
+   {"h": [], "g": ["Julian Langen"], "lh": 3, "lg": 2, "ah": null, "ag": 52.6},
+   {"h": [], "g": ["Lennox Wiggerthale"], "lh": 3, "lg": 1, "ah": null, "ag": 52.3},
+   {"h": [], "g": ["Bennet Noah Antons"], "lh": 1, "lg": 3, "ah": null, "ag": 47.2},
+   {"h": [], "g": ["Julian Langen", "Lennox Wiggerthale"], "lh": 2, "lg": 3, "ah": null, "ag": 42.3},
+   {"h": [], "g": ["Bennet Noah Antons", "Hannes Eilers"], "lh": 0, "lg": 3, "ah": null, "ag": 50.7}
+  ]
+ },
+ "C05": {
+  "heim": "DC Board Bros NBG C",
+  "gast": "SV Eiche Wehm X Darts im Emsland C",
+  "liga": "Kreisklasse",
+  "datum": "",
+  "games": [
+   {"h": ["Hannes Eilers"], "g": [], "lh": 3, "lg": 2, "ah": 57.9, "ag": null},
+   {"h": ["Bennet Noah Antons"], "g": [], "lh": 3, "lg": 2, "ah": 47.9, "ag": null},
+   {"h": ["Julian Langen"], "g": [], "lh": 2, "lg": 3, "ah": 50.3, "ag": null},
+   {"h": ["Ingo Dayen"], "g": [], "lh": 3, "lg": 1, "ah": 41.0, "ag": null},
+   {"h": ["Bennet Noah Antons", "Lennox Wiggerthale"], "g": [], "lh": 3, "lg": 2, "ah": 41.4, "ag": null},
+   {"h": ["Hannes Eilers", "Julian Langen"], "g": [], "lh": 3, "lg": 0, "ah": 48.5, "ag": null},
+   {"h": ["Hannes Eilers"], "g": [], "lh": 3, "lg": 1, "ah": 62.4, "ag": null},
+   {"h": ["Bennet Noah Antons"], "g": [], "lh": 3, "lg": 1, "ah": 38.1, "ag": null},
+   {"h": ["Julian Langen"], "g": [], "lh": 1, "lg": 3, "ah": 44.2, "ag": null},
+   {"h": ["Lennox Wiggerthale"], "g": [], "lh": 3, "lg": 2, "ah": 47.1, "ag": null},
+   {"h": ["Bennet Noah Antons", "Lennox Wiggerthale"], "g": [], "lh": 3, "lg": 2, "ah": 31.4, "ag": null},
+   {"h": ["Hannes Eilers", "Julian Langen"], "g": [], "lh": 3, "lg": 2, "ah": 46.4, "ag": null}
+  ]
+ },
+ "C06": {
+  "heim": "DC Board Bros NBG C",
+  "gast": "Viktoria Darters A",
+  "liga": "Kreisklasse",
+  "datum": "",
+  "games": [
+   {"h": ["Bennet Noah Antons"], "g": ["Jan Albrecht"], "lh": 1, "lg": 3, "ah": 52.5, "ag": 53.1},
+   {"h": ["Lennox Wiggerthale"], "g": ["Mario Bloem"], "lh": 3, "lg": 2, "ah": 37.1, "ag": 35.7},
+   {"h": ["Julian Langen"], "g": ["Mirco Pruin"], "lh": 0, "lg": 3, "ah": 41.4, "ag": 49.5},
+   {"h": ["Hannes Eilers"], "g": ["Marcel Davids"], "lh": 1, "lg": 3, "ah": 46.7, "ag": 50.5},
+   {"h": ["Bennet Noah Antons", "Lennox Wiggerthale"], "g": ["Dennis Reck", "Mirco Pruin"], "lh": 2, "lg": 3, "ah": 50.4, "ag": 54.4},
+   {"h": ["Hannes Eilers", "Julian Langen"], "g": ["Marcel Davids", "Jan Albrecht"], "lh": 1, "lg": 3, "ah": 49.1, "ag": 47.7},
+   {"h": ["Bennet Noah Antons"], "g": ["Mario Bloem"], "lh": 3, "lg": 0, "ah": 44.6, "ag": 37.7},
+   {"h": ["Lennox Wiggerthale"], "g": ["Mirco Pruin"], "lh": 0, "lg": 3, "ah": 45.7, "ag": 47.5},
+   {"h": ["Julian Jansen"], "g": ["Marcel Davids"], "lh": 1, "lg": 3, "ah": 47.6, "ag": 53.6},
+   {"h": ["Hannes Eilers"], "g": ["Dennis Reck"], "lh": 3, "lg": 0, "ah": 51.8, "ag": 46.7},
+   {"h": ["Bennet Noah Antons", "Lennox Wiggerthale"], "g": ["Mario Bloem", "Jan Albrecht"], "lh": 1, "lg": 3, "ah": 38.8, "ag": 48.0},
+   {"h": ["Hannes Eilers", "Julian Langen"], "g": ["Dennis Reck", "Mirco Pruin"], "lh": 1, "lg": 3, "ah": 40.1, "ag": 42.4}
+  ]
+ },
+ "D02": {
+  "heim": "DC Board Bros NBG D",
+  "gast": "Heidjer DC B",
+  "liga": "Kreisklasse",
+  "datum": "",
+  "games": [
+   {"h": ["Frank Albers"], "g": [], "lh": 3, "lg": 0, "ah": 41.4, "ag": null},
+   {"h": ["Stefan Albers"], "g": [], "lh": 3, "lg": 0, "ah": 53.7, "ag": null},
+   {"h": ["Heidi Lüpken"], "g": [], "lh": 1, "lg": 3, "ah": 37.4, "ag": null},
+   {"h": ["Christoph Rensen"], "g": [], "lh": 0, "lg": 3, "ah": 31.6, "ag": null},
+   {"h": ["Caro Albers", "Stefan Albers"], "g": [], "lh": 3, "lg": 1, "ah": 26.6, "ag": null},
+   {"h": ["Frank Albers", "Christoph Rensen"], "g": [], "lh": 1, "lg": 3, "ah": 48.8, "ag": null},
+   {"h": ["Frank Albers"], "g": [], "lh": 3, "lg": 0, "ah": 42.9, "ag": null},
+   {"h": ["Stefan Albers"], "g": [], "lh": 3, "lg": 1, "ah": 53.6, "ag": null},
+   {"h": ["Heidi Lüpken"], "g": [], "lh": 1, "lg": 3, "ah": 32.0, "ag": null},
+   {"h": ["Kerstin Antons"], "g": [], "lh": 0, "lg": 3, "ah": 27.8, "ag": null},
+   {"h": ["Caro Albers", "Stefan Albers"], "g": [], "lh": 3, "lg": 0, "ah": 42.1, "ag": null},
+   {"h": ["Frank Albers", "Christoph Rensen"], "g": [], "lh": 3, "lg": 1, "ah": 43.5, "ag": null}
+  ]
+ },
+ "D03": {
+  "heim": "SV Eiche Wehm X Darts im Emsland C",
+  "gast": "DC Board Bros NBG D",
+  "liga": "Kreisklasse",
+  "datum": "",
+  "games": [
+   {"h": [], "g": ["Manuel Kerssens"], "lh": 1, "lg": 3, "ah": null, "ag": 39.8},
+   {"h": [], "g": ["Frank Albers"], "lh": 0, "lg": 3, "ah": null, "ag": 48.0},
+   {"h": [], "g": ["Stefan Albers"], "lh": 1, "lg": 3, "ah": null, "ag": 51.1},
+   {"h": [], "g": ["Heidi Lüpken"], "lh": 3, "lg": 0, "ah": null, "ag": 34.8},
+   {"h": [], "g": ["Manuel Kerssens", "Frank Albers"], "lh": 1, "lg": 3, "ah": null, "ag": 46.9},
+   {"h": [], "g": ["Stefan Albers", "Caro Albers"], "lh": 2, "lg": 3, "ah": null, "ag": 42.6},
+   {"h": [], "g": ["Frank Albers"], "lh": 2, "lg": 3, "ah": null, "ag": 44.7},
+   {"h": [], "g": ["Stefan Albers"], "lh": 1, "lg": 3, "ah": null, "ag": 53.2},
+   {"h": [], "g": ["Kerstin Antons"], "lh": 3, "lg": 0, "ah": null, "ag": 30.5},
+   {"h": [], "g": ["Manuel Kerssens"], "lh": 1, "lg": 3, "ah": null, "ag": 44.0},
+   {"h": [], "g": ["Stefan Albers", "Heidi Lüpken"], "lh": 1, "lg": 3, "ah": null, "ag": 44.5},
+   {"h": [], "g": ["Frank Albers", "Manuel Kerssens"], "lh": 1, "lg": 3, "ah": null, "ag": 50.8}
+  ]
+ },
+ "D04": {
+  "heim": "DC Board Bros NBG D",
+  "gast": "Heidjer DC A",
+  "liga": "Kreisklasse",
+  "datum": "",
+  "games": [
+   {"h": ["Frank Albers"], "g": [], "lh": 2, "lg": 3, "ah": 48.8, "ag": null},
+   {"h": ["Daniel Dinklage"], "g": [], "lh": 0, "lg": 3, "ah": 39.3, "ag": null},
+   {"h": ["Manuel Kerssens"], "g": [], "lh": 3, "lg": 1, "ah": 48.7, "ag": null},
+   {"h": ["Heidi Lüpken"], "g": [], "lh": 2, "lg": 3, "ah": 31.5, "ag": null},
+   {"h": ["Frank Albers", "Manuel Kerssens"], "g": [], "lh": 3, "lg": 1, "ah": 42.3, "ag": null},
+   {"h": ["Daniel Dinklage", "Kerstin Antons"], "g": [], "lh": 1, "lg": 3, "ah": 38.4, "ag": null},
+   {"h": ["Frank Albers"], "g": [], "lh": 3, "lg": 2, "ah": 43.6, "ag": null},
+   {"h": ["Daniel Dinklage"], "g": [], "lh": 2, "lg": 3, "ah": 41.2, "ag": null},
+   {"h": ["Manuel Kerssens"], "g": [], "lh": 3, "lg": 1, "ah": 37.0, "ag": null},
+   {"h": ["Heidi Lüpken"], "g": [], "lh": 1, "lg": 3, "ah": 41.9, "ag": null},
+   {"h": ["Frank Albers", "Manuel Kerssens"], "g": [], "lh": 3, "lg": 0, "ah": 43.8, "ag": null},
+   {"h": ["Daniel Dinklage", "Kerstin Antons"], "g": [], "lh": 0, "lg": 3, "ah": 41.5, "ag": null}
+  ]
+ },
+ "D05": {
+  "heim": "DC Board Bros NBG D",
+  "gast": "SV Frisia Vrees B",
+  "liga": "Kreisklasse",
+  "datum": "",
+  "games": [
+   {"h": ["Stefan Albers"], "g": [], "lh": 3, "lg": 2, "ah": 41.6, "ag": null},
+   {"h": ["Frank Albers"], "g": [], "lh": 3, "lg": 0, "ah": 55.0, "ag": null},
+   {"h": ["Manuel Kerssens"], "g": [], "lh": 3, "lg": 2, "ah": 44.4, "ag": null},
+   {"h": ["Christoph Rensen"], "g": [], "lh": 3, "lg": 1, "ah": 42.4, "ag": null},
+   {"h": ["Stefan Albers", "Heidi Lüpken"], "g": [], "lh": 2, "lg": 3, "ah": 41.2, "ag": null},
+   {"h": ["Frank Albers", "Manuel Kerssens"], "g": [], "lh": 3, "lg": 2, "ah": 40.8, "ag": null},
+   {"h": ["Stefan Albers"], "g": [], "lh": 2, "lg": 3, "ah": 47.4, "ag": null},
+   {"h": ["Frank Albers"], "g": [], "lh": 3, "lg": 1, "ah": 46.2, "ag": null},
+   {"h": ["Heidi Lüpken"], "g": [], "lh": 2, "lg": 3, "ah": 36.8, "ag": null},
+   {"h": ["Christoph Rensen"], "g": [], "lh": 1, "lg": 3, "ah": 36.9, "ag": null},
+   {"h": ["Stefan Albers", "Caro Albers"], "g": [], "lh": 1, "lg": 3, "ah": 36.1, "ag": null},
+   {"h": ["Frank Albers", "Christoph Rensen"], "g": [], "lh": 3, "lg": 1, "ah": 44.2, "ag": null}
+  ]
+ },
+ "D06": {
+  "heim": "SV Esterwegen B",
+  "gast": "DC Board Bros NBG D",
+  "liga": "Kreisklasse",
+  "datum": "",
+  "games": [
+   {"h": [], "g": ["Daniel Dinklage"], "lh": 1, "lg": 3, "ah": null, "ag": 47.9},
+   {"h": [], "g": ["Stefan Albers"], "lh": 1, "lg": 3, "ah": null, "ag": 55.5},
+   {"h": [], "g": ["Frank Albers"], "lh": 0, "lg": 3, "ah": null, "ag": 40.6},
+   {"h": [], "g": ["Manuel Kerssens"], "lh": 0, "lg": 3, "ah": null, "ag": 39.2},
+   {"h": [], "g": ["Stefan Albers", "Heidi Lüpken"], "lh": 1, "lg": 3, "ah": null, "ag": 54.3},
+   {"h": [], "g": ["Frank Albers", "Manuel Kerssens"], "lh": 0, "lg": 3, "ah": null, "ag": 35.5},
+   {"h": [], "g": ["Stefan Albers"], "lh": 0, "lg": 3, "ah": null, "ag": 68.3},
+   {"h": [], "g": ["Frank Albers"], "lh": 1, "lg": 3, "ah": null, "ag": 49.5},
+   {"h": [], "g": ["Manuel Kerssens"], "lh": 1, "lg": 3, "ah": null, "ag": 49.1},
+   {"h": [], "g": ["Heidi Lüpken"], "lh": 3, "lg": 2, "ah": null, "ag": 34.3},
+   {"h": [], "g": ["Frank Albers", "Daniel Dinklage"], "lh": 2, "lg": 3, "ah": null, "ag": 47.3},
+   {"h": [], "g": ["Stefan Albers", "Caro Albers"], "lh": 0, "lg": 3, "ah": null, "ag": 51.8}
+  ]
+ },
+ "CD01": {
+  "heim": "DC Board Bros NBG D",
+  "gast": "DC Board Bros NBG C",
+  "liga": "Kreisklasse",
+  "datum": "",
+  "games": [
+   {"h": ["Daniel Dinklage"], "g": ["Julian Langen"], "lh": 0, "lg": 3, "ah": 41.5, "ag": 49.0},
+   {"h": ["Frank Albers"], "g": ["Lennox Wiggerthale"], "lh": 3, "lg": 0, "ah": 45.5, "ag": 41.6},
+   {"h": ["Heidi Lüpken"], "g": ["Hannes Eilers"], "lh": 0, "lg": 3, "ah": 39.6, "ag": 55.7},
+   {"h": ["Manuel Kerssens"], "g": ["Bennet Noah Antons"], "lh": 3, "lg": 1, "ah": 42.8, "ag": 42.5},
+   {"h": ["Stefan Albers", "Caro Albers"], "g": ["Julian Langen", "Lennox Wiggerthale"], "lh": 3, "lg": 0, "ah": 45.1, "ag": 43.8},
+   {"h": ["Daniel Dinklage", "Heidi Lüpken"], "g": ["Hannes Eilers", "Andreas Riedemann"], "lh": 0, "lg": 3, "ah": 36.6, "ag": 39.2},
+   {"h": ["Daniel Dinklage"], "g": ["Lennox Wiggerthale"], "lh": 2, "lg": 3, "ah": 36.7, "ag": 38.7},
+   {"h": ["Frank Albers"], "g": ["Hannes Eilers"], "lh": 0, "lg": 3, "ah": 45.0, "ag": 53.0},
+   {"h": ["Stefan Albers"], "g": ["Bennet Noah Antons"], "lh": 0, "lg": 3, "ah": 35.7, "ag": 39.2},
+   {"h": ["Manuel Kerssens"], "g": ["Julian Langen"], "lh": 1, "lg": 3, "ah": 47.2, "ag": 53.0},
+   {"h": ["Stefan Albers", "Frank Albers"], "g": ["Hannes Eilers", "Bennet Noah Antons"], "lh": 0, "lg": 3, "ah": 44.1, "ag": 51.2},
+   {"h": ["Daniel Dinklage", "Manuel Kerssens"], "g": ["Julian Langen", "Lennox Wiggerthale"], "lh": 1, "lg": 3, "ah": 43.9, "ag": 44.0}
+  ]
+ },
+ "A06": {
+  "heim": "Emsland-Darts A",
+  "gast": "DC Board Bros NBG A",
+  "liga": "Bezirksklasse",
+  "datum": "",
+  "games": [
+   {"h": [], "g": ["Hannes Eilers"], "lh": 2, "lg": 3, "ah": null, "ag": 50.5},
+   {"h": [], "g": ["Andre Rosenboom"], "lh": 0, "lg": 3, "ah": null, "ag": 57.1},
+   {"h": [], "g": ["Sebastian Reckmann"], "lh": 2, "lg": 3, "ah": null, "ag": 60.5},
+   {"h": [], "g": ["Marco Lüpken"], "lh": 0, "lg": 3, "ah": null, "ag": 55.0},
+   {"h": [], "g": ["Sebastian Reckmann", "Ralph Schulte"], "lh": 0, "lg": 3, "ah": null, "ag": 58.6},
+   {"h": [], "g": ["Marco Lüpken", "Andre Rosenboom"], "lh": 0, "lg": 3, "ah": null, "ag": 44.6},
+   {"h": [], "g": ["Andre Rosenboom"], "lh": 0, "lg": 3, "ah": null, "ag": 48.5},
+   {"h": [], "g": ["Sebastian Reckmann"], "lh": 0, "lg": 3, "ah": null, "ag": 50.1},
+   {"h": [], "g": ["Ralph Schulte"], "lh": 2, "lg": 3, "ah": null, "ag": 51.2},
+   {"h": [], "g": ["Hannes Eilers"], "lh": 0, "lg": 3, "ah": null, "ag": 59.3},
+   {"h": [], "g": ["Marco Lüpken", "Andre Rosenboom"], "lh": 0, "lg": 3, "ah": null, "ag": 58.6},
+   {"h": [], "g": ["Sebastian Reckmann", "Ralph Schulte"], "lh": 0, "lg": 3, "ah": null, "ag": 53.7}
+  ]
+ },
+ "B08": {
+  "heim": "SV Viktoria Ahlen-Steinbild B",
+  "gast": "DC Board Bros NBG B",
+  "liga": "Kreisliga",
+  "datum": "2026-12-05",
+  "games": [
+   {"h": [], "g": ["Marco Behrens"], "lh": 3, "lg": 2, "ah": null, "ag": 46.4},
+   {"h": [], "g": ["Julian Huwig"], "lh": 3, "lg": 0, "ah": null, "ag": 49.5},
+   {"h": [], "g": ["Louis Stindt"], "lh": 2, "lg": 3, "ah": null, "ag": 52.7},
+   {"h": [], "g": ["Phillip Wessels"], "lh": 3, "lg": 1, "ah": null, "ag": 53.5},
+   {"h": [], "g": ["Julian Huwig", "Nicolas Kruth"], "lh": 3, "lg": 0, "ah": null, "ag": 47.2},
+   {"h": [], "g": ["Louis Stindt", "Phillip Wessels"], "lh": 1, "lg": 3, "ah": null, "ag": 56.2},
+   {"h": [], "g": ["Julian Huwig"], "lh": 3, "lg": 2, "ah": null, "ag": 50.4},
+   {"h": [], "g": ["Louis Stindt"], "lh": 3, "lg": 2, "ah": null, "ag": 54.0},
+   {"h": [], "g": ["Phillip Wessels"], "lh": 2, "lg": 3, "ah": null, "ag": 46.0},
+   {"h": [], "g": ["Marco Behrens"], "lh": 3, "lg": 2, "ah": null, "ag": 42.1},
+   {"h": [], "g": ["Louis Stindt", "Phillip Wessels"], "lh": 0, "lg": 3, "ah": null, "ag": 53.7},
+   {"h": [], "g": ["Julian Huwig", "Nicolas Kruth"], "lh": 3, "lg": 1, "ah": null, "ag": 53.9}
+  ]
+ },
+ "C07": {
+  "heim": "Heidjer DC B",
+  "gast": "DC Board Bros NBG C",
+  "liga": "Kreisklasse",
+  "datum": "",
+  "games": [
+   {"h": [], "g": ["Luca-Toni Hermes"], "lh": 3, "lg": 1, "ah": null, "ag": null},
+   {"h": [], "g": ["Hannes Eilers"], "lh": 0, "lg": 3, "ah": null, "ag": null},
+   {"h": [], "g": ["Lennox Wiggerthale"], "lh": 0, "lg": 3, "ah": null, "ag": null},
+   {"h": [], "g": ["Julian Langen"], "lh": 0, "lg": 3, "ah": null, "ag": null},
+   {"h": [], "g": ["Luca-Toni Hermes", "Julian Langen"], "lh": 1, "lg": 3, "ah": null, "ag": null},
+   {"h": [], "g": ["Hannes Eilers", "Lennox Wiggerthale"], "lh": 3, "lg": 0, "ah": null, "ag": null},
+   {"h": [], "g": ["Hannes Eilers"], "lh": 1, "lg": 3, "ah": null, "ag": null},
+   {"h": [], "g": ["Lennox Wiggerthale"], "lh": 0, "lg": 3, "ah": null, "ag": null},
+   {"h": [], "g": ["Julian Langen"], "lh": 1, "lg": 3, "ah": null, "ag": null},
+   {"h": [], "g": ["Luca-Toni Hermes"], "lh": 3, "lg": 0, "ah": null, "ag": null},
+   {"h": [], "g": ["Hannes Eilers", "Lennox Wiggerthale"], "lh": 0, "lg": 3, "ah": null, "ag": null},
+   {"h": [], "g": ["Julian Langen", "Luca-Toni Hermes"], "lh": 3, "lg": 0, "ah": null, "ag": null}
+  ]
+ },
+ "D07": {
+  "heim": "SV Eiche Wehm X Darts im Emsland B",
+  "gast": "DC Board Bros NBG D",
+  "liga": "Kreisklasse",
+  "datum": "",
+  "games": [
+   {"h": [], "g": ["Frank Albers"], "lh": 3, "lg": 1, "ah": null, "ag": 44.4},
+   {"h": [], "g": ["Stefan Albers"], "lh": 3, "lg": 2, "ah": null, "ag": 53.7},
+   {"h": [], "g": ["Caro Albers"], "lh": 3, "lg": 0, "ah": null, "ag": 40.0},
+   {"h": [], "g": ["Daniel Dinklage"], "lh": 3, "lg": 2, "ah": null, "ag": 49.6},
+   {"h": [], "g": ["Stefan Albers", "Caro Albers"], "lh": 3, "lg": 1, "ah": null, "ag": 44.4},
+   {"h": [], "g": ["Frank Albers", "Daniel Dinklage"], "lh": 3, "lg": 1, "ah": null, "ag": 43.2},
+   {"h": [], "g": ["Stefan Albers"], "lh": 3, "lg": 1, "ah": null, "ag": 49.9},
+   {"h": [], "g": ["Manuel Kerssens"], "lh": 3, "lg": 0, "ah": null, "ag": 36.2},
+   {"h": [], "g": ["Daniel Dinklage"], "lh": 3, "lg": 0, "ah": null, "ag": 48.2},
+   {"h": [], "g": ["Frank Albers"], "lh": 2, "lg": 3, "ah": null, "ag": 51.5},
+   {"h": [], "g": ["Frank Albers", "Daniel Dinklage"], "lh": 3, "lg": 1, "ah": null, "ag": 43.0},
+   {"h": [], "g": ["Stefan Albers", "Manuel Kerssens"], "lh": 2, "lg": 3, "ah": null, "ag": 51.4}
+  ]
+ },
+ "rAHL1": {
+  "heim": "SV Hemsen A",
+  "gast": "SV Viktoria Ahlen-Steinbild B",
+  "liga": "Kreisliga",
+  "datum": "",
+  "games": [
+   {"h": ["Christoph Abeln"], "g": ["Julian Bendel"], "lh": 1, "lg": 3, "ah": 52.6, "ag": 59.4},
+   {"h": ["Dominik Abeln"], "g": ["Niko Bohse"], "lh": 3, "lg": 1, "ah": 58.8, "ag": 54.9},
+   {"h": ["Niklas Friesen"], "g": ["Oliver Appeldorn"], "lh": 1, "lg": 3, "ah": 46.2, "ag": 47.2},
+   {"h": ["Patrick Wendt"], "g": ["Jakob Plock"], "lh": 0, "lg": 3, "ah": 43.1, "ag": 75.2},
+   {"h": ["Christoph Abeln", "Dominik Abeln"], "g": ["Julian Bendel", "Jakob Plock"], "lh": 3, "lg": 2, "ah": 62.0, "ag": 60.8},
+   {"h": ["Niklas Friesen", "Patrick Wendt"], "g": ["Ainars Kruzbergs", "Niko Bohse"], "lh": 0, "lg": 3, "ah": 54.7, "ag": 55.7},
+   {"h": ["Christoph Abeln"], "g": ["Leif Freistein"], "lh": 0, "lg": 3, "ah": 51.4, "ag": 72.7},
+   {"h": ["Dominik Abeln"], "g": ["Ainars Kruzbergs"], "lh": 3, "lg": 0, "ah": 67.3, "ag": 59.3},
+   {"h": ["Sacha Krickel"], "g": ["Jakob Plock"], "lh": 0, "lg": 3, "ah": 54.9, "ag": 60.9},
+   {"h": ["Tobias Schleper"], "g": ["Julian Bendel"], "lh": 3, "lg": 2, "ah": 58.3, "ag": 58.5},
+   {"h": ["Christoph Abeln", "Dominik Abeln"], "g": ["Oliver Appeldorn", "Leif Freistein"], "lh": 3, "lg": 2, "ah": 57.7, "ag": 56.2},
+   {"h": ["Daniel Wendt", "Tobias Schleper"], "g": ["Julian Bendel", "Jakob Plock"], "lh": 3, "lg": 0, "ah": 63.5, "ag": 54.3}
+  ]
+ },
+ "rAHL2": {
+  "heim": "Emsland-Darts B",
+  "gast": "SV Viktoria Ahlen-Steinbild B",
+  "liga": "Kreisliga",
+  "datum": "",
+  "games": [
+   {"h": ["Nils Lammers"], "g": ["Julian Bendel"], "lh": 1, "lg": 3, "ah": 43.7, "ag": 56.0},
+   {"h": ["Maika Edel"], "g": ["Niko Bohse"], "lh": 0, "lg": 3, "ah": 34.5, "ag": 36.7},
+   {"h": ["Oliver Tilly"], "g": ["Leif Freistein"], "lh": 0, "lg": 3, "ah": 50.5, "ag": 60.9},
+   {"h": ["Katja Tilly"], "g": ["Oliver Appeldorn"], "lh": 1, "lg": 3, "ah": 39.3, "ag": 44.8},
+   {"h": ["Nils Lammers", "Maika Edel"], "g": ["Julian Bendel", "Oliver Appeldorn"], "lh": 0, "lg": 3, "ah": 45.2, "ag": 58.6},
+   {"h": ["Oliver Tilly", "Katja Tilly"], "g": ["Ainars Kruzbergs", "Uwe Mell"], "lh": 1, "lg": 3, "ah": 47.3, "ag": 56.2},
+   {"h": ["Nils Lammers"], "g": ["Niko Bohse"], "lh": 0, "lg": 3, "ah": 32.3, "ag": 42.9},
+   {"h": ["Maika Edel"], "g": ["Ainars Kruzbergs"], "lh": 0, "lg": 3, "ah": 39.8, "ag": 43.4},
+   {"h": ["Oliver Tilly"], "g": ["Oliver Appeldorn"], "lh": 0, "lg": 3, "ah": 38.0, "ag": 48.5},
+   {"h": ["Katja Tilly"], "g": ["Julian Bendel"], "lh": 1, "lg": 3, "ah": 35.8, "ag": 45.2},
+   {"h": ["Nils Lammers", "Maika Edel"], "g": ["Leif Freistein", "Ainars Kruzbergs"], "lh": 0, "lg": 3, "ah": 34.7, "ag": 40.3},
+   {"h": ["Oliver Tilly", "Katja Tilly"], "g": ["Hannes Eiken", "Oliver Appeldorn"], "lh": 0, "lg": 3, "ah": 46.0, "ag": 53.7}
+  ]
+ },
+ "rAHL3": {
+  "heim": "SuS Rhede A",
+  "gast": "SV Viktoria Ahlen-Steinbild B",
+  "liga": "Kreisliga",
+  "datum": "",
+  "games": [
+   {"h": ["Stefan Husmann"], "g": ["Niko Bohse"], "lh": 1, "lg": 3, "ah": 45.5, "ag": 47.7},
+   {"h": ["Janik Falkenberg"], "g": ["Julian Bendel"], "lh": 1, "lg": 3, "ah": 59.8, "ag": 67.3},
+   {"h": ["Marcel Connemann"], "g": ["Jakob Plock"], "lh": 3, "lg": 2, "ah": 58.7, "ag": 58.9},
+   {"h": ["Marvin Mettjes"], "g": ["Oliver Appeldorn"], "lh": 2, "lg": 3, "ah": 46.5, "ag": 52.9},
+   {"h": ["Stefan Husmann", "Marvin Mettjes"], "g": ["Ainars Kruzbergs", "Uwe Mell"], "lh": 2, "lg": 3, "ah": 52.6, "ag": 52.9},
+   {"h": ["Janik Falkenberg", "Marcel Connemann"], "g": ["Julian Bendel", "Jakob Plock"], "lh": 1, "lg": 3, "ah": 54.7, "ag": 54.4},
+   {"h": ["Andreas Husmann"], "g": ["Julian Bendel"], "lh": 1, "lg": 3, "ah": 46.6, "ag": 54.9},
+   {"h": ["Janik Falkenberg"], "g": ["Jakob Plock"], "lh": 2, "lg": 3, "ah": 60.4, "ag": 64.3},
+   {"h": ["Marcel Connemann"], "g": ["Ainars Kruzbergs"], "lh": 0, "lg": 3, "ah": 53.5, "ag": 65.3},
+   {"h": ["Marvin Mettjes"], "g": ["Leif Freistein"], "lh": 0, "lg": 3, "ah": 47.9, "ag": 47.5},
+   {"h": ["Andreas Husmann", "Marvin Mettjes"], "g": ["Julian Bendel", "Oliver Appeldorn"], "lh": 1, "lg": 3, "ah": 58.6, "ag": 59.7},
+   {"h": ["Janik Falkenberg", "Marcel Connemann"], "g": ["Leif Freistein", "Uwe Mell"], "lh": 3, "lg": 1, "ah": 60.4, "ag": 51.7}
+  ]
+ },
+ "rAHL4": {
+  "heim": "SV Viktoria Ahlen-Steinbild B",
+  "gast": "BW Lorup B",
+  "liga": "Kreisliga",
+  "datum": "",
+  "games": [
+   {"h": ["Niko Bohse"], "g": ["Matthias Schrand"], "lh": 3, "lg": 0, "ah": 60.9, "ag": 48.6},
+   {"h": ["Julian Bendel"], "g": ["Henrick Dicken"], "lh": 3, "lg": 0, "ah": 52.4, "ag": 49.9},
+   {"h": ["Oliver Appeldorn"], "g": ["Niklas Düttmann"], "lh": 3, "lg": 1, "ah": 59.1, "ag": 56.5},
+   {"h": ["Ainars Kruzbergs"], "g": ["Christoph Bruns"], "lh": 1, "lg": 3, "ah": 44.9, "ag": 52.6},
+   {"h": ["Uwe Mell", "Ainars Kruzbergs"], "g": ["Matthias Schrand", "Christoph Bruns"], "lh": 3, "lg": 2, "ah": 47.8, "ag": 44.8},
+   {"h": ["Julian Bendel", "Jakob Plock"], "g": ["Henrick Dicken", "Martin Gerdes"], "lh": 3, "lg": 0, "ah": 56.4, "ag": 48.6},
+   {"h": ["Niko Bohse"], "g": ["Martin Gerdes"], "lh": 3, "lg": 1, "ah": 52.6, "ag": 46.4},
+   {"h": ["Julian Bendel"], "g": ["Jan Helmer"], "lh": 3, "lg": 0, "ah": 46.5, "ag": 38.3},
+   {"h": ["Oliver Appeldorn"], "g": ["Jannes Gerdes"], "lh": 3, "lg": 1, "ah": 56.4, "ag": 55.8},
+   {"h": ["Jakob Plock"], "g": ["Thomas Gerdes"], "lh": 3, "lg": 0, "ah": 62.6, "ag": 46.2},
+   {"h": ["Uwe Mell", "Ainars Kruzbergs"], "g": ["Jannes Gerdes", "Niklas Düttmann"], "lh": 3, "lg": 2, "ah": 50.1, "ag": 49.5},
+   {"h": ["Julian Bendel", "Oliver Appeldorn"], "g": ["Thomas Gerdes", "Jan Helmer"], "lh": 3, "lg": 1, "ah": 45.2, "ag": 40.6}
+  ]
+ },
+ "rAHL5": {
+  "heim": "TuS Haren A",
+  "gast": "SV Viktoria Ahlen-Steinbild B",
+  "liga": "Kreisliga",
+  "datum": "",
+  "games": [
+   {"h": ["Ingo Heuving"], "g": ["Julian Bendel"], "lh": 2, "lg": 3, "ah": 58.1, "ag": 61.1},
+   {"h": ["Marvin Schmidt"], "g": ["Niko Bohse"], "lh": 0, "lg": 3, "ah": 41.9, "ag": 49.5},
+   {"h": ["Joshua Wolters"], "g": ["Ainars Kruzbergs"], "lh": 0, "lg": 3, "ah": 48.0, "ag": 65.3},
+   {"h": ["Marieke Schepers"], "g": ["Oliver Appeldorn"], "lh": 0, "lg": 3, "ah": 50.6, "ag": 59.3},
+   {"h": ["Marieke Schepers", "Ingo Heuving"], "g": ["Julian Bendel", "Oliver Appeldorn"], "lh": 1, "lg": 3, "ah": 53.0, "ag": 54.1},
+   {"h": ["Joshua Wolters", "Marvin Schmidt"], "g": ["Ainars Kruzbergs", "Uwe Mell"], "lh": 3, "lg": 2, "ah": 44.5, "ag": 42.9},
+   {"h": ["Ingo Heuving"], "g": ["Uwe Mell"], "lh": 3, "lg": 0, "ah": 60.1, "ag": 47.1},
+   {"h": ["Marvin Schmidt"], "g": ["Ainars Kruzbergs"], "lh": 1, "lg": 3, "ah": 42.7, "ag": 45.1},
+   {"h": ["Joshua Wolters"], "g": ["Hannes Eiken"], "lh": 2, "lg": 3, "ah": 46.8, "ag": 51.5},
+   {"h": ["Marieke Schepers"], "g": ["Julian Bendel"], "lh": 1, "lg": 3, "ah": 44.2, "ag": 58.1},
+   {"h": ["Marieke Schepers", "Ingo Heuving"], "g": ["Ainars Kruzbergs", "Niko Bohse"], "lh": 1, "lg": 3, "ah": 51.7, "ag": 61.5},
+   {"h": ["Joshua Wolters", "Marvin Schmidt"], "g": ["Hannes Eiken", "Oliver Appeldorn"], "lh": 1, "lg": 3, "ah": 51.7, "ag": 51.6}
+  ]
+ },
+ "rAHL6": {
+  "heim": "SV Viktoria Ahlen-Steinbild B",
+  "gast": "SV Eintracht Neulangen A",
+  "liga": "Kreisliga",
+  "datum": "",
+  "games": [
+   {"h": ["Julian Bendel"], "g": ["Dirk Grave"], "lh": 3, "lg": 1, "ah": 64.3, "ag": 60.6},
+   {"h": ["Niko Bohse"], "g": ["Jarno Schulte"], "lh": 3, "lg": 0, "ah": 58.6, "ag": 48.4},
+   {"h": ["Ainars Kruzbergs"], "g": ["Fabian Schmidt"], "lh": 0, "lg": 3, "ah": 46.5, "ag": 48.0},
+   {"h": ["Jakob Plock"], "g": ["Marco Schlegel"], "lh": 3, "lg": 0, "ah": 55.0, "ag": 50.2},
+   {"h": ["Oliver Appeldorn", "Jakob Plock"], "g": ["Fabian Schmidt", "Jarno Schulte"], "lh": 3, "lg": 1, "ah": 55.6, "ag": 51.0},
+   {"h": ["Niko Bohse", "Ainars Kruzbergs"], "g": ["Dirk Grave", "Marco Schlegel"], "lh": 3, "lg": 1, "ah": 59.3, "ag": 57.0},
+   {"h": ["Julian Bendel"], "g": ["Lina Robbe"], "lh": 3, "lg": 0, "ah": 56.4, "ag": 48.5},
+   {"h": ["Hannes Eiken"], "g": ["Jarno Schulte"], "lh": 3, "lg": 1, "ah": 47.3, "ag": 46.6},
+   {"h": ["Leif Freistein"], "g": ["Pia Robbe"], "lh": 3, "lg": 1, "ah": 67.3, "ag": 58.8},
+   {"h": ["Oliver Appeldorn"], "g": ["Dirk Grave"], "lh": 3, "lg": 0, "ah": 58.6, "ag": 50.3},
+   {"h": ["Oliver Appeldorn", "Jakob Plock"], "g": ["Mathis Fehrmann", "Jan-Luka Holthaus"], "lh": 3, "lg": 0, "ah": 43.4, "ag": 38.7},
+   {"h": ["Niko Bohse", "Leif Freistein"], "g": ["Pia Robbe", "Lina Robbe"], "lh": 3, "lg": 1, "ah": 62.0, "ag": 53.1}
+  ]
+ },
+ "rAHL7": {
+  "heim": "SV Viktoria Ahlen-Steinbild B",
+  "gast": "Bockhorster Piele Schmieter A",
+  "liga": "Kreisliga",
+  "datum": "",
+  "games": [
+   {"h": ["Jakob Plock"], "g": ["Guido Hesselbrock"], "lh": 3, "lg": 2, "ah": 61.2, "ag": 50.6},
+   {"h": ["Julian Bendel"], "g": ["Jens Plenter"], "lh": 2, "lg": 3, "ah": 62.5, "ag": 63.5},
+   {"h": ["Niko Bohse"], "g": ["Frank Hanneken"], "lh": 0, "lg": 3, "ah": 55.7, "ag": 62.6},
+   {"h": ["Ainars Kruzbergs"], "g": ["Andree Jansen"], "lh": 3, "lg": 0, "ah": 48.0, "ag": 39.6},
+   {"h": ["Julian Bendel", "Jakob Plock"], "g": ["Frank Hanneken", "Jens Plenter"], "lh": 2, "lg": 3, "ah": 56.7, "ag": 50.6},
+   {"h": ["Ainars Kruzbergs", "Niko Bohse"], "g": ["Guido Hesselbrock", "Andree Jansen"], "lh": 3, "lg": 2, "ah": 54.9, "ag": 53.2},
+   {"h": ["Jakob Plock"], "g": ["Jens Plenter"], "lh": 2, "lg": 3, "ah": 59.7, "ag": 61.9},
+   {"h": ["Julian Bendel"], "g": ["Frank Hanneken"], "lh": 3, "lg": 0, "ah": 67.3, "ag": 57.7},
+   {"h": ["Niko Bohse"], "g": ["Andree Jansen"], "lh": 3, "lg": 0, "ah": 58.6, "ag": 44.9},
+   {"h": ["Ainars Kruzbergs"], "g": ["Sören Handke"], "lh": 3, "lg": 1, "ah": 64.6, "ag": 49.7},
+   {"h": ["Julian Bendel", "Hannes Eiken"], "g": ["Andree Jansen", "Sören Handke"], "lh": 3, "lg": 0, "ah": 60.9, "ag": 56.9},
+   {"h": ["Ainars Kruzbergs", "Thomas Westhus"], "g": ["Frank Hanneken", "Jens Plenter"], "lh": 1, "lg": 3, "ah": 47.9, "ag": 51.5}
+  ]
+ },
+ "rMEH1": {
+  "heim": "DC Holterdiepolter A",
+  "gast": "SV Mehrenkamp B",
+  "liga": "Bezirksklasse",
+  "datum": "",
+  "games": [
+   {"h": ["Dennis Oltmanns"], "g": ["Thomas Schwikart"], "lh": 3, "lg": 2, "ah": 55.3, "ag": 57.7},
+   {"h": ["Kevin Schulte"], "g": ["Nino Janssen"], "lh": 3, "lg": 0, "ah": 59.3, "ag": 50.8},
+   {"h": ["Kai Frederichs"], "g": ["Sven Eric Kaemena"], "lh": 3, "lg": 0, "ah": 58.6, "ag": 51.0},
+   {"h": ["Sven Dreesmann"], "g": ["Kevin Blömer"], "lh": 3, "lg": 0, "ah": 52.4, "ag": 41.2},
+   {"h": ["Dennis Oltmanns", "Sven Dreesmann"], "g": ["Thomas Schwikart", "Nino Janssen"], "lh": 3, "lg": 0, "ah": 61.8, "ag": 51.8},
+   {"h": ["Kai Frederichs", "Kevin Schulte"], "g": ["Sven Eric Kaemena", "Kevin Blömer"], "lh": 3, "lg": 1, "ah": 62.4, "ag": 55.9},
+   {"h": ["Dennis Oltmanns"], "g": ["Nino Janssen"], "lh": 3, "lg": 0, "ah": 65.3, "ag": 52.7},
+   {"h": ["Kevin Schulte"], "g": ["Sven Eric Kaemena"], "lh": 3, "lg": 0, "ah": 62.6, "ag": 51.1},
+   {"h": ["Kai Frederichs"], "g": ["Kevin Blömer"], "lh": 3, "lg": 1, "ah": 61.9, "ag": 53.3},
+   {"h": ["Sven Dreesmann"], "g": ["Thomas Schwikart"], "lh": 3, "lg": 1, "ah": 61.4, "ag": 51.7},
+   {"h": ["Dennis Oltmanns", "Sven Dreesmann"], "g": ["Sven Eric Kaemena", "Kevin Blömer"], "lh": 3, "lg": 0, "ah": 51.2, "ag": 50.6},
+   {"h": ["Kai Frederichs", "Kevin Schulte"], "g": ["Thomas Schwikart", "Nino Janssen"], "lh": 3, "lg": 0, "ah": 58.6, "ag": 42.0}
+  ]
+ },
+ "rMEH2": {
+  "heim": "SV Esterwegen A",
+  "gast": "SV Mehrenkamp B",
+  "liga": "Bezirksklasse",
+  "datum": "",
+  "games": [
+   {"h": ["Bernd Jansen"], "g": ["Nino Janssen"], "lh": 0, "lg": 3, "ah": 53.4, "ag": 54.3},
+   {"h": ["Manfred Koers"], "g": ["Thomas Schwikart"], "lh": 1, "lg": 3, "ah": 49.6, "ag": 52.2},
+   {"h": ["Guido Gebken"], "g": ["Marcel Meinking"], "lh": 3, "lg": 1, "ah": 46.7, "ag": 44.2},
+   {"h": ["Willi Thomes"], "g": ["Sven Eric Kaemena"], "lh": 2, "lg": 3, "ah": 53.4, "ag": 50.9},
+   {"h": ["Bernd Jansen", "Manfred Koers"], "g": ["Nino Janssen", "Thomas Schwikart"], "lh": 0, "lg": 3, "ah": 43.4, "ag": 50.7},
+   {"h": ["Guido Gebken", "Willi Thomes"], "g": ["Marcel Meinking", "Sven Eric Kaemena"], "lh": 0, "lg": 3, "ah": 39.3, "ag": 39.9},
+   {"h": ["Oliver Schmitz"], "g": ["Thomas Schwikart"], "lh": 1, "lg": 3, "ah": 37.7, "ag": 44.8},
+   {"h": ["Manfred Koers"], "g": ["Marcel Meinking"], "lh": 1, "lg": 3, "ah": 43.1, "ag": 40.6},
+   {"h": ["Andre Wilpert"], "g": ["Sven Eric Kaemena"], "lh": 1, "lg": 3, "ah": 45.6, "ag": 45.5},
+   {"h": ["Willi Thomes"], "g": ["Nino Janssen"], "lh": 3, "lg": 0, "ah": 53.7, "ag": 43.1},
+   {"h": ["Oliver Schmitz", "Manfred Koers"], "g": ["Marcel Meinking", "Sven Eric Kaemena"], "lh": 3, "lg": 0, "ah": 37.3, "ag": 37.6},
+   {"h": ["Andre Wilpert", "Willi Thomes"], "g": ["Nino Janssen", "Thomas Schwikart"], "lh": 3, "lg": 1, "ah": 44.6, "ag": 46.1}
+  ]
+ },
+ "rMEH3": {
+  "heim": "SV Mehrenkamp B",
+  "gast": "SV Polle A",
+  "liga": "Bezirksklasse",
+  "datum": "",
+  "games": [
+   {"h": ["Kevin Blömer"], "g": ["Arne Breer"], "lh": 1, "lg": 3, "ah": 44.1, "ag": 48.0},
+   {"h": ["Pascal Tepe"], "g": ["Niklas Book"], "lh": 0, "lg": 3, "ah": 55.1, "ag": 60.1},
+   {"h": ["Thomas Schwikart"], "g": ["Christian Gembolis"], "lh": 2, "lg": 3, "ah": 46.8, "ag": 54.1},
+   {"h": ["Sven Eric Kaemena"], "g": ["Florian Großmann"], "lh": 1, "lg": 3, "ah": 45.6, "ag": 50.3},
+   {"h": ["Pascal Tepe", "Thomas Schwikart"], "g": ["Niklas Book", "Florian Großmann"], "lh": 0, "lg": 3, "ah": 48.0, "ag": 60.9},
+   {"h": ["Kevin Blömer", "Sven Eric Kaemena"], "g": ["Arne Breer", "Christian Gembolis"], "lh": 0, "lg": 3, "ah": 40.1, "ag": 41.0},
+   {"h": ["Kevin Blömer"], "g": ["Niklas Book"], "lh": 3, "lg": 2, "ah": 58.0, "ag": 59.8},
+   {"h": ["Pascal Tepe"], "g": ["Christian Gembolis"], "lh": 1, "lg": 3, "ah": 57.8, "ag": 70.6},
+   {"h": ["Thomas Schwikart"], "g": ["Florian Großmann"], "lh": 1, "lg": 3, "ah": 43.2, "ag": 58.9},
+   {"h": ["Sven Eric Kaemena"], "g": ["Arne Breer"], "lh": 0, "lg": 3, "ah": 46.4, "ag": 51.2},
+   {"h": ["Pascal Tepe", "Thomas Schwikart"], "g": ["Arne Breer", "Christian Gembolis"], "lh": 3, "lg": 0, "ah": 51.8, "ag": 45.7},
+   {"h": ["Marcel Meinking", "Sven Eric Kaemena"], "g": ["Niklas Book", "Florian Großmann"], "lh": 0, "lg": 3, "ah": 41.6, "ag": 45.1}
+  ]
+ },
+ "rMEH4": {
+  "heim": "SV Mehrenkamp B",
+  "gast": "Emsland-Darts A",
+  "liga": "Bezirksklasse",
+  "datum": "",
+  "games": [
+   {"h": ["Thomas Schwikart"], "g": ["Tobias Bünnemeyer"], "lh": 3, "lg": 2, "ah": 48.9, "ag": 46.2},
+   {"h": ["Pascal Tepe"], "g": ["Zsolt Gajda"], "lh": 3, "lg": 0, "ah": 57.8, "ag": 43.2},
+   {"h": ["Sven Eric Kaemena"], "g": ["Ramon Horvath"], "lh": 3, "lg": 2, "ah": 34.3, "ag": 33.7},
+   {"h": ["Marcel Meinking"], "g": ["Matthias Grottke"], "lh": 0, "lg": 3, "ah": 44.6, "ag": 60.1},
+   {"h": ["Thomas Schwikart", "Pascal Tepe"], "g": ["Sven Bünnemeyer", "Tobias Bünnemeyer"], "lh": 2, "lg": 3, "ah": 51.7, "ag": 53.4},
+   {"h": ["Sven Eric Kaemena", "Marcel Meinking"], "g": ["Matthias Grottke", "Andrea Janzen"], "lh": 3, "lg": 0, "ah": 50.7, "ag": 50.6},
+   {"h": ["Thomas Schwikart"], "g": ["Zsolt Gajda"], "lh": 3, "lg": 2, "ah": 41.7, "ag": 42.0},
+   {"h": ["Pascal Tepe"], "g": ["Andrea Janzen"], "lh": 3, "lg": 2, "ah": 51.0, "ag": 50.5},
+   {"h": ["Kevin Blömer"], "g": ["Matthias Grottke"], "lh": 1, "lg": 3, "ah": 59.7, "ag": 62.0},
+   {"h": ["Marcel Meinking"], "g": ["Sven Bünnemeyer"], "lh": 0, "lg": 3, "ah": 39.5, "ag": 47.5},
+   {"h": ["Thomas Schwikart", "Pascal Tepe"], "g": ["Zsolt Gajda", "Ramon Horvath"], "lh": 3, "lg": 0, "ah": 57.1, "ag": 48.4},
+   {"h": ["Sven Eric Kaemena", "Marcel Meinking"], "g": ["Sven Bünnemeyer", "Tobias Bünnemeyer"], "lh": 0, "lg": 3, "ah": 43.2, "ag": 50.1}
+  ]
+ },
+ "rMEH5": {
+  "heim": "TuS Weene Dart C",
+  "gast": "SV Mehrenkamp B",
+  "liga": "Bezirksklasse",
+  "datum": "",
+  "games": [
+   {"h": ["Tim Becker"], "g": ["Marcel Meinking"], "lh": 3, "lg": 2, "ah": 47.7, "ag": 48.3},
+   {"h": ["Jonas Vehn"], "g": ["Pascal Tepe"], "lh": 2, "lg": 3, "ah": 46.2, "ag": 52.4},
+   {"h": ["Tjark Kruse"], "g": ["Thomas Schwikart"], "lh": 1, "lg": 3, "ah": 37.5, "ag": 37.1},
+   {"h": ["Elias Schönsee"], "g": ["Nino Janssen"], "lh": 2, "lg": 3, "ah": 49.4, "ag": 52.7},
+   {"h": ["Elias Schönsee", "Jonas Vehn"], "g": ["Marcel Meinking", "Pascal Tepe"], "lh": 3, "lg": 0, "ah": 56.4, "ag": 46.6},
+   {"h": ["Tim Becker", "Tjark Kruse"], "g": ["Thomas Schwikart", "Nino Janssen"], "lh": 2, "lg": 3, "ah": 53.9, "ag": 53.5},
+   {"h": ["Tim Becker"], "g": ["Pascal Tepe"], "lh": 3, "lg": 1, "ah": 61.3, "ag": 53.8},
+   {"h": ["Jonas Vehn"], "g": ["Thomas Schwikart"], "lh": 2, "lg": 3, "ah": 41.5, "ag": 41.7},
+   {"h": ["Tjark Kruse"], "g": ["Nino Janssen"], "lh": 2, "lg": 3, "ah": 44.4, "ag": 46.7},
+   {"h": ["Elias Schönsee"], "g": ["Marcel Meinking"], "lh": 3, "lg": 1, "ah": 46.7, "ag": 44.7},
+   {"h": ["Elias Schönsee", "Jonas Vehn"], "g": ["Thomas Schwikart", "Nino Janssen"], "lh": 2, "lg": 3, "ah": 44.2, "ag": 46.7},
+   {"h": ["Tim Becker", "Tjark Kruse"], "g": ["Marcel Meinking", "Pascal Tepe"], "lh": 1, "lg": 3, "ah": 47.0, "ag": 45.5}
+  ]
+ },
+ "rMEH6": {
+  "heim": "SV Mehrenkamp B",
+  "gast": "DC Germania 95 A",
+  "liga": "Bezirksklasse",
+  "datum": "",
+  "games": [
+   {"h": ["Thomas Schwikart"], "g": ["Christian Kolter"], "lh": 1, "lg": 3, "ah": 57.9, "ag": 59.2},
+   {"h": ["Kevin Blömer"], "g": ["Thorsten Vahle"], "lh": 0, "lg": 3, "ah": 44.4, "ag": 49.0},
+   {"h": ["Pascal Tepe"], "g": ["Manfred Südkamp"], "lh": 2, "lg": 3, "ah": 43.6, "ag": 45.1},
+   {"h": ["Sven Eric Kaemena"], "g": ["Thorsten Schenk"], "lh": 3, "lg": 0, "ah": 33.6, "ag": 32.1},
+   {"h": ["Thomas Schwikart", "Nino Janssen"], "g": ["Christian Kolter", "Thorsten Vahle"], "lh": 0, "lg": 3, "ah": 42.9, "ag": 56.4},
+   {"h": ["Pascal Tepe", "Kevin Blömer"], "g": ["Manfred Südkamp", "Thorsten Schenk"], "lh": 3, "lg": 1, "ah": 50.9, "ag": 41.8},
+   {"h": ["Thomas Schwikart"], "g": ["Thorsten Vahle"], "lh": 2, "lg": 3, "ah": 51.9, "ag": 54.7},
+   {"h": ["Kevin Blömer"], "g": ["Manfred Südkamp"], "lh": 3, "lg": 1, "ah": 51.7, "ag": 48.0},
+   {"h": ["Pascal Tepe"], "g": ["Daniel Ratke"], "lh": 3, "lg": 0, "ah": 56.4, "ag": 40.0},
+   {"h": ["Marcel Meinking"], "g": ["Christian Kolter"], "lh": 3, "lg": 2, "ah": 51.3, "ag": 52.9},
+   {"h": ["Thomas Schwikart", "Nino Janssen"], "g": ["Manfred Südkamp", "Thorsten Schenk"], "lh": 3, "lg": 0, "ah": 50.1, "ag": 45.6},
+   {"h": ["Pascal Tepe", "Kevin Blömer"], "g": ["Christian Kolter", "Thorsten Vahle"], "lh": 1, "lg": 3, "ah": 46.2, "ag": 53.6}
+  ]
+ },
+ "rMEH7": {
+  "heim": "SV Mehrenkamp B",
+  "gast": "BW Lorup A",
+  "liga": "Bezirksklasse",
+  "datum": "",
+  "games": [
+   {"h": ["Pascal Tepe"], "g": ["Hendrik Bruns"], "lh": 0, "lg": 3, "ah": 48.0, "ag": 61.8},
+   {"h": ["Sven Eric Kaemena"], "g": ["Michael Jansen"], "lh": 0, "lg": 3, "ah": 56.1, "ag": 59.3},
+   {"h": ["Nino Janssen"], "g": ["Heinrich Wilhelm Düttmann"], "lh": 1, "lg": 3, "ah": 47.6, "ag": 49.9},
+   {"h": ["Kevin Blömer"], "g": ["Sven Wilmes"], "lh": 1, "lg": 3, "ah": 49.7, "ag": 55.0},
+   {"h": ["Kevin Blömer", "Pascal Tepe"], "g": ["Sven Wilmes", "Heinrich Wilhelm Düttmann"], "lh": 0, "lg": 3, "ah": 57.6, "ag": 65.3},
+   {"h": ["Thomas Schwikart", "Nino Janssen"], "g": ["Hendrik Bruns", "Michael Jansen"], "lh": 2, "lg": 3, "ah": 51.4, "ag": 53.9},
+   {"h": ["Pascal Tepe"], "g": ["Michael Jansen"], "lh": 1, "lg": 3, "ah": 54.3, "ag": 56.1},
+   {"h": ["Sven Eric Kaemena"], "g": ["Heinrich Wilhelm Düttmann"], "lh": 3, "lg": 1, "ah": 50.0, "ag": 48.3},
+   {"h": ["Nino Janssen"], "g": ["Sven Wilmes"], "lh": 1, "lg": 3, "ah": 56.8, "ag": 66.4},
+   {"h": ["Thomas Schwikart"], "g": ["Hendrik Bruns"], "lh": 1, "lg": 3, "ah": 44.6, "ag": 57.0},
+   {"h": ["Kevin Blömer", "Pascal Tepe"], "g": ["Hendrik Bruns", "Michael Jansen"], "lh": 0, "lg": 3, "ah": 45.1, "ag": 54.3},
+   {"h": ["Thomas Schwikart", "Nino Janssen"], "g": ["Sven Wilmes", "Heinrich Wilhelm Düttmann"], "lh": 0, "lg": 3, "ah": 44.0, "ag": 49.0}
+  ]
+ },
+ "rPOL1": {
+  "heim": "SV Polle A",
+  "gast": "TuS Weene Dart C",
+  "liga": "Bezirksklasse",
+  "datum": "",
+  "games": [
+   {"h": ["Arne Breer"], "g": ["Tim Becker"], "lh": 3, "lg": 0, "ah": 55.7, "ag": 49.8},
+   {"h": ["Niklas Book"], "g": ["Elias Schönsee"], "lh": 3, "lg": 1, "ah": 61.0, "ag": 55.5},
+   {"h": ["Melvin Struckmann"], "g": ["Nizar Mustafa"], "lh": 3, "lg": 0, "ah": 64.4, "ag": 44.1},
+   {"h": ["Christian Gembolis"], "g": ["Jonas Vehn"], "lh": 3, "lg": 0, "ah": 51.2, "ag": 49.3},
+   {"h": ["Niklas Book", "Florian Großmann"], "g": ["Elias Schönsee", "Jonas Vehn"], "lh": 3, "lg": 0, "ah": 68.3, "ag": 52.4},
+   {"h": ["Arne Breer", "Christian Gembolis"], "g": ["Nizar Mustafa", "Tim Becker"], "lh": 3, "lg": 0, "ah": 55.7, "ag": 48.4},
+   {"h": ["Florian Großmann"], "g": ["Elias Schönsee"], "lh": 2, "lg": 3, "ah": 38.5, "ag": 40.9},
+   {"h": ["Niklas Book"], "g": ["Nizar Mustafa"], "lh": 3, "lg": 0, "ah": 54.3, "ag": 43.5},
+   {"h": ["Melvin Struckmann"], "g": ["Jonas Vehn"], "lh": 3, "lg": 2, "ah": 60.3, "ag": 55.0},
+   {"h": ["Christian Gembolis"], "g": ["Tim Becker"], "lh": 3, "lg": 2, "ah": 52.2, "ag": 50.7},
+   {"h": ["Niklas Book", "Florian Großmann"], "g": ["Nizar Mustafa", "Tim Becker"], "lh": 3, "lg": 0, "ah": 49.5, "ag": 43.4},
+   {"h": ["Arne Breer", "Christian Gembolis"], "g": ["Elias Schönsee", "Jonas Vehn"], "lh": 3, "lg": 1, "ah": 58.7, "ag": 58.1}
+  ]
+ },
+ "rPOL2": {
+  "heim": "SV Polle A",
+  "gast": "SV Esterwegen A",
+  "liga": "Bezirksklasse",
+  "datum": "",
+  "games": [
+   {"h": ["Timo Book"], "g": ["Willi Thomes"], "lh": 1, "lg": 3, "ah": 43.3, "ag": 47.7},
+   {"h": ["Niklas Book"], "g": ["Manfred Koers"], "lh": 3, "lg": 0, "ah": 54.3, "ag": 41.6},
+   {"h": ["Arne Breer"], "g": ["Oliver Schmitz"], "lh": 3, "lg": 0, "ah": 45.5, "ag": 42.8},
+   {"h": ["Christian Gembolis"], "g": ["Bernd Jansen"], "lh": 3, "lg": 0, "ah": 56.4, "ag": 43.3},
+   {"h": ["Christian Gembolis", "Timo Book"], "g": ["Willi Thomes", "Manfred Koers"], "lh": 3, "lg": 2, "ah": 48.9, "ag": 49.5},
+   {"h": ["Arne Breer", "Niklas Book"], "g": ["Oliver Schmitz", "Bernd Jansen"], "lh": 3, "lg": 0, "ah": 61.8, "ag": 46.9},
+   {"h": ["Timo Book"], "g": ["Manfred Koers"], "lh": 2, "lg": 3, "ah": 42.7, "ag": 42.5},
+   {"h": ["Niklas Book"], "g": ["Oliver Schmitz"], "lh": 3, "lg": 1, "ah": 63.3, "ag": 52.1},
+   {"h": ["Arne Breer"], "g": ["Bernd Jansen"], "lh": 3, "lg": 0, "ah": 53.0, "ag": 44.2},
+   {"h": ["Christian Gembolis"], "g": ["Willi Thomes"], "lh": 0, "lg": 3, "ah": 60.7, "ag": 62.6},
+   {"h": ["Christian Gembolis", "Timo Book"], "g": ["Oliver Schmitz", "Bernd Jansen"], "lh": 2, "lg": 3, "ah": 49.7, "ag": 50.8},
+   {"h": ["Arne Breer", "Niklas Book"], "g": ["Willi Thomes", "Manfred Koers"], "lh": 2, "lg": 3, "ah": 55.2, "ag": 49.2}
+  ]
+ },
+ "rPOL3": {
+  "heim": "DC Germania 95 A",
+  "gast": "SV Polle A",
+  "liga": "Bezirksklasse",
+  "datum": "",
+  "games": [
+   {"h": ["Christian Kolter"], "g": ["Christian Gembolis"], "lh": 3, "lg": 2, "ah": 51.4, "ag": 55.9},
+   {"h": ["Thorsten Vahle"], "g": ["Niklas Book"], "lh": 1, "lg": 3, "ah": 54.2, "ag": 59.3},
+   {"h": ["Thorsten Schenk"], "g": ["Florian Großmann"], "lh": 0, "lg": 3, "ah": 39.8, "ag": 49.0},
+   {"h": ["Manfred Südkamp"], "g": ["Arne Breer"], "lh": 2, "lg": 3, "ah": 50.3, "ag": 57.8},
+   {"h": ["Christian Kolter", "Thorsten Schenk"], "g": ["Florian Großmann", "Niklas Book"], "lh": 1, "lg": 3, "ah": 49.1, "ag": 55.2},
+   {"h": ["Thorsten Vahle", "Manfred Südkamp"], "g": ["Arne Breer", "Christian Gembolis"], "lh": 0, "lg": 3, "ah": 45.5, "ag": 63.5},
+   {"h": ["Christian Kolter"], "g": ["Niklas Book"], "lh": 1, "lg": 3, "ah": 56.3, "ag": 59.4},
+   {"h": ["Mark Timmer"], "g": ["Florian Großmann"], "lh": 0, "lg": 3, "ah": 56.5, "ag": 61.8},
+   {"h": ["Thorsten Schenk"], "g": ["Arne Breer"], "lh": 0, "lg": 3, "ah": 37.9, "ag": 50.1},
+   {"h": ["Manfred Südkamp"], "g": ["Christian Gembolis"], "lh": 0, "lg": 3, "ah": 42.4, "ag": 54.3},
+   {"h": ["Christian Kolter", "Thorsten Schenk"], "g": ["Arne Breer", "Christian Gembolis"], "lh": 1, "lg": 3, "ah": 56.4, "ag": 57.3},
+   {"h": ["Mark Timmer", "Manfred Südkamp"], "g": ["Niklas Book", "Florian Großmann"], "lh": 1, "lg": 3, "ah": 50.9, "ag": 60.6}
+  ]
+ },
+ "rPOL4": {
+  "heim": "SV Polle A",
+  "gast": "SV Olympia Laxten C",
+  "liga": "Bezirksklasse",
+  "datum": "",
+  "games": [
+   {"h": ["Arne Breer"], "g": ["Pascal Pollmann"], "lh": 0, "lg": 3, "ah": 50.8, "ag": 54.3},
+   {"h": ["Niklas Book"], "g": ["Claudius Theilen"], "lh": 3, "lg": 0, "ah": 62.6, "ag": 55.1},
+   {"h": ["Florian Großmann"], "g": ["Andreas Hüsken"], "lh": 3, "lg": 1, "ah": 56.7, "ag": 53.0},
+   {"h": ["Christian Gembolis"], "g": ["Sebastian Günnemann"], "lh": 3, "lg": 1, "ah": 72.2, "ag": 66.4},
+   {"h": ["Arne Breer", "Christian Gembolis"], "g": ["Andreas Hüsken", "Sebastian Günnemann"], "lh": 3, "lg": 0, "ah": 67.3, "ag": 53.0},
+   {"h": ["Niklas Book", "Florian Großmann"], "g": ["Pascal Pollmann", "Claudius Theilen"], "lh": 1, "lg": 3, "ah": 53.1, "ag": 53.4},
+   {"h": ["Arne Breer"], "g": ["Claudius Theilen"], "lh": 3, "lg": 0, "ah": 50.7, "ag": 47.9},
+   {"h": ["Niklas Book"], "g": ["Andreas Hüsken"], "lh": 3, "lg": 1, "ah": 64.4, "ag": 60.9},
+   {"h": ["Florian Großmann"], "g": ["Sebastian Günnemann"], "lh": 2, "lg": 3, "ah": 56.6, "ag": 58.4},
+   {"h": ["Christian Gembolis"], "g": ["Pascal Pollmann"], "lh": 1, "lg": 3, "ah": 55.4, "ag": 62.2},
+   {"h": ["Arne Breer", "Christian Gembolis"], "g": ["Pascal Pollmann", "Claudius Theilen"], "lh": 1, "lg": 3, "ah": 52.9, "ag": 53.9},
+   {"h": ["Niklas Book", "Florian Großmann"], "g": ["Andreas Hüsken", "Sebastian Günnemann"], "lh": 1, "lg": 3, "ah": 56.4, "ag": 62.0}
+  ]
+ },
+ "rPOL5": {
+  "heim": "SV Polle A",
+  "gast": "DC Holterdiepolter A",
+  "liga": "Bezirksklasse",
+  "datum": "",
+  "games": [
+   {"h": ["Niklas Book"], "g": ["Dennis Oltmanns"], "lh": 1, "lg": 3, "ah": 55.3, "ag": 57.9},
+   {"h": ["Christian Gembolis"], "g": ["Kevin Schulte"], "lh": 1, "lg": 3, "ah": 61.5, "ag": 64.2},
+   {"h": ["Melvin Struckmann"], "g": ["Kai Frederichs"], "lh": 3, "lg": 1, "ah": 77.3, "ag": 64.0},
+   {"h": ["Florian Großmann"], "g": ["Sven Dreesmann"], "lh": 3, "lg": 2, "ah": 51.9, "ag": 46.0},
+   {"h": ["Niklas Book", "Florian Großmann"], "g": ["Dennis Oltmanns", "Kai Frederichs"], "lh": 1, "lg": 3, "ah": 49.5, "ag": 59.3},
+   {"h": ["Arne Breer", "Melvin Struckmann"], "g": ["Sven Dreesmann", "Kevin Schulte"], "lh": 1, "lg": 3, "ah": 57.9, "ag": 59.8},
+   {"h": ["Arne Breer"], "g": ["Kevin Schulte"], "lh": 0, "lg": 3, "ah": 48.9, "ag": 51.8},
+   {"h": ["Christian Gembolis"], "g": ["Kai Frederichs"], "lh": 2, "lg": 3, "ah": 61.6, "ag": 63.7},
+   {"h": ["Melvin Struckmann"], "g": ["Sven Dreesmann"], "lh": 3, "lg": 2, "ah": 62.9, "ag": 55.9},
+   {"h": ["Florian Großmann"], "g": ["Dennis Oltmanns"], "lh": 1, "lg": 3, "ah": 51.1, "ag": 50.4},
+   {"h": ["Christian Gembolis", "Florian Großmann"], "g": ["Kevin Schulte", "Sven Dreesmann"], "lh": 1, "lg": 3, "ah": 51.6, "ag": 60.1},
+   {"h": ["Arne Breer", "Melvin Struckmann"], "g": ["Dennis Oltmanns", "Kai Frederichs"], "lh": 1, "lg": 3, "ah": 57.2, "ag": 57.6}
+  ]
+ },
+ "rPOL6": {
+  "heim": "Emsland-Darts A",
+  "gast": "SV Polle A",
+  "liga": "Bezirksklasse",
+  "datum": "",
+  "games": [
+   {"h": ["Owen Janzen"], "g": ["Niklas Book"], "lh": 2, "lg": 3, "ah": 50.3, "ag": 52.4},
+   {"h": ["Tobias Bünnemeyer"], "g": ["Christian Gembolis"], "lh": 1, "lg": 3, "ah": 48.3, "ag": 54.1},
+   {"h": ["Zsolt Gajda"], "g": ["Florian Großmann"], "lh": 0, "lg": 3, "ah": 47.4, "ag": 50.7},
+   {"h": ["Matthias Grottke"], "g": ["Arne Breer"], "lh": 3, "lg": 2, "ah": 60.4, "ag": 61.7},
+   {"h": ["Zsolt Gajda", "Ramon Horvath"], "g": ["Arne Breer", "Christian Gembolis"], "lh": 0, "lg": 3, "ah": 42.7, "ag": 53.0},
+   {"h": ["Rudolf Kelemen", "Matthias Grottke"], "g": ["Niklas Book", "Florian Großmann"], "lh": 0, "lg": 3, "ah": 49.0, "ag": 57.8},
+   {"h": ["Owen Janzen"], "g": ["Christian Gembolis"], "lh": 0, "lg": 3, "ah": 51.6, "ag": 59.3},
+   {"h": ["Sven Bünnemeyer"], "g": ["Florian Großmann"], "lh": 0, "lg": 3, "ah": 45.1, "ag": 52.4},
+   {"h": ["Andrea Janzen"], "g": ["Arne Breer"], "lh": 1, "lg": 3, "ah": 40.3, "ag": 47.9},
+   {"h": ["Matthias Grottke"], "g": ["Niklas Book"], "lh": 1, "lg": 3, "ah": 58.6, "ag": 57.1},
+   {"h": ["Sven Bünnemeyer", "Tobias Bünnemeyer"], "g": ["Niklas Book", "Florian Großmann"], "lh": 0, "lg": 3, "ah": 46.6, "ag": 50.1},
+   {"h": ["Andrea Janzen", "Matthias Grottke"], "g": ["Arne Breer", "Christian Gembolis"], "lh": 2, "lg": 3, "ah": 54.8, "ag": 54.6}
+  ]
+ },
+ "rVIK1": {
+  "heim": "Viktoria Darters A",
+  "gast": "SV Eiche Wehm X Darts im Emsland B",
+  "liga": "Kreisklasse",
+  "datum": "",
+  "games": [
+   {"h": ["Christoph Brinkhaus"], "g": ["Luca Schwarte"], "lh": 3, "lg": 0, "ah": 68.3, "ag": 46.4},
+   {"h": ["Tobias Baaske"], "g": ["Nico Telkmann"], "lh": 3, "lg": 1, "ah": 64.3, "ag": 54.3},
+   {"h": ["Dennis Reck"], "g": ["Fabian Walter"], "lh": 2, "lg": 3, "ah": 56.2, "ag": 63.3},
+   {"h": ["Marcel Davids"], "g": ["Jonas Schwarte"], "lh": 3, "lg": 0, "ah": 51.2, "ag": 50.8},
+   {"h": ["Christoph Brinkhaus", "Tobias Baaske"], "g": ["Jonas Schwarte", "Nico Telkmann"], "lh": 3, "lg": 1, "ah": 67.8, "ag": 66.6},
+   {"h": ["Dennis Reck", "Marcel Davids"], "g": ["Felix Thien", "Fabian Walter"], "lh": 3, "lg": 1, "ah": 59.0, "ag": 51.1},
+   {"h": ["Christoph Brinkhaus"], "g": ["Mathis Untiedt"], "lh": 3, "lg": 0, "ah": 68.3, "ag": 52.4},
+   {"h": ["Tobias Baaske"], "g": ["Fabian Walter"], "lh": 3, "lg": 2, "ah": 53.9, "ag": 47.0},
+   {"h": ["Dennis Reck"], "g": ["Jonas Schwarte"], "lh": 0, "lg": 3, "ah": 56.1, "ag": 60.9},
+   {"h": ["Marcel Davids"], "g": ["Felix Thien"], "lh": 2, "lg": 3, "ah": 58.3, "ag": 59.7},
+   {"h": ["Christoph Brinkhaus", "Jan Albrecht"], "g": ["Felix Thien", "Fabian Walter"], "lh": 3, "lg": 0, "ah": 64.4, "ag": 51.7},
+   {"h": ["Mario Bloem", "Mirco Pruin"], "g": ["Mathis Untiedt", "Luca Schwarte"], "lh": 1, "lg": 3, "ah": 42.2, "ag": 45.4}
+  ]
+ },
+ "rVIK2": {
+  "heim": "Heidjer DC B",
+  "gast": "Viktoria Darters A",
+  "liga": "Kreisklasse",
+  "datum": "",
+  "games": [
+   {"h": ["Andre Bonk"], "g": ["Andre Bussmann"], "lh": 3, "lg": 0, "ah": null, "ag": null},
+   {"h": ["Steffen Brauer"], "g": ["Marcel Davids"], "lh": 0, "lg": 3, "ah": null, "ag": null},
+   {"h": ["Karsten Karels"], "g": ["Jan Albrecht"], "lh": 3, "lg": 1, "ah": null, "ag": null},
+   {"h": ["Artem Wolf"], "g": ["Mario Bloem"], "lh": 2, "lg": 3, "ah": null, "ag": null},
+   {"h": ["Steffen Brauer", "Andre Bonk"], "g": ["Mario Bloem", "Marcel Davids"], "lh": 2, "lg": 3, "ah": null, "ag": null},
+   {"h": ["Karsten Karels", "Artem Wolf"], "g": ["Andre Bussmann", "Jan Albrecht"], "lh": 1, "lg": 3, "ah": null, "ag": null},
+   {"h": ["Andre Bonk"], "g": ["Marcel Davids"], "lh": 0, "lg": 3, "ah": null, "ag": null},
+   {"h": ["Steffen Brauer"], "g": ["Jan Albrecht"], "lh": 0, "lg": 3, "ah": null, "ag": null},
+   {"h": ["Karsten Karels"], "g": ["Mario Bloem"], "lh": 3, "lg": 2, "ah": null, "ag": null},
+   {"h": ["Artem Wolf"], "g": ["Andre Bussmann"], "lh": 3, "lg": 1, "ah": null, "ag": null},
+   {"h": ["Steffen Brauer", "Andre Bonk"], "g": ["Andre Bussmann", "Jan Albrecht"], "lh": 2, "lg": 3, "ah": null, "ag": null},
+   {"h": ["Karsten Karels", "Artem Wolf"], "g": ["Mario Bloem", "Marcel Davids"], "lh": 2, "lg": 3, "ah": null, "ag": null}
+  ]
+ },
+ "rVIK3": {
+  "heim": "Viktoria Darters A",
+  "gast": "SV Frisia Vrees B",
+  "liga": "Kreisklasse",
+  "datum": "",
+  "games": [
+   {"h": ["Jan Albrecht"], "g": ["Marius Kock"], "lh": 3, "lg": 2, "ah": 43.9, "ag": 43.8},
+   {"h": ["Dennis Reck"], "g": ["Tim Petersen"], "lh": 3, "lg": 0, "ah": 45.1, "ag": 44.8},
+   {"h": ["Andre Bussmann"], "g": ["Jonas Rawe"], "lh": 3, "lg": 0, "ah": 51.2, "ag": 40.7},
+   {"h": ["Mario Bloem"], "g": ["Heinrich-Gerhard Kock"], "lh": 3, "lg": 0, "ah": 50.1, "ag": 40.3},
+   {"h": ["Mario Bloem", "Mirco Pruin"], "g": ["Tim Petersen", "Jonas Rawe"], "lh": 2, "lg": 3, "ah": 41.6, "ag": 41.4},
+   {"h": ["Dennis Reck", "Jan Albrecht"], "g": ["Marius Kock", "Heinrich-Gerhard Kock"], "lh": 3, "lg": 2, "ah": 40.2, "ag": 38.8},
+   {"h": ["Jan Albrecht"], "g": ["Tim Petersen"], "lh": 3, "lg": 1, "ah": 49.9, "ag": 44.2},
+   {"h": ["Dennis Reck"], "g": ["Jonas Rawe"], "lh": 3, "lg": 1, "ah": 45.5, "ag": 39.3},
+   {"h": ["Andre Bussmann"], "g": ["Heinrich-Gerhard Kock"], "lh": 3, "lg": 0, "ah": 28.4, "ag": 28.4},
+   {"h": ["Mirco Pruin"], "g": ["Marius Kock"], "lh": 3, "lg": 0, "ah": 39.2, "ag": 38.1},
+   {"h": ["Andre Bussmann", "Mirco Pruin"], "g": ["Marius Kock", "Heinrich-Gerhard Kock"], "lh": 3, "lg": 1, "ah": 41.7, "ag": 38.3},
+   {"h": ["Dennis Reck", "Jan Albrecht"], "g": ["Tim Petersen", "Jonas Rawe"], "lh": 3, "lg": 0, "ah": 40.3, "ag": 36.6}
+  ]
+ },
+ "rVIK4": {
+  "heim": "Viktoria Darters A",
+  "gast": "SV Esterwegen B",
+  "liga": "Kreisklasse",
+  "datum": "",
+  "games": [
+   {"h": ["Jan Albrecht"], "g": ["Andreas Wilpert"], "lh": 3, "lg": 0, "ah": 39.2, "ag": 39.4},
+   {"h": ["Andre Bussmann"], "g": ["Leon Gebken"], "lh": 3, "lg": 1, "ah": 45.5, "ag": 41.0},
+   {"h": ["Mario Bloem"], "g": ["Lea Jansen"], "lh": 3, "lg": 0, "ah": 39.6, "ag": 38.5},
+   {"h": ["Mirco Pruin"], "g": ["Marco Büter"], "lh": 1, "lg": 3, "ah": 43.9, "ag": 41.7},
+   {"h": ["Mirco Pruin", "Andre Bussmann"], "g": ["Andreas Wilpert", "Hans-Hermann Lindemann"], "lh": 3, "lg": 2, "ah": 42.6, "ag": 43.7},
+   {"h": ["Mario Bloem", "Dennis Reck"], "g": ["Lea Jansen", "Diana Rosentreter"], "lh": 3, "lg": 0, "ah": 48.5, "ag": 36.0},
+   {"h": ["Jan Albrecht"], "g": ["Leon Gebken"], "lh": 2, "lg": 3, "ah": 48.8, "ag": 47.8},
+   {"h": ["Andre Bussmann"], "g": ["Hans-Hermann Lindemann"], "lh": 1, "lg": 3, "ah": 34.6, "ag": 35.1},
+   {"h": ["Mario Bloem"], "g": ["Marco Büter"], "lh": 3, "lg": 0, "ah": 35.0, "ag": 29.7},
+   {"h": ["Dennis Reck"], "g": ["Andreas Wilpert"], "lh": 0, "lg": 3, "ah": 45.9, "ag": 47.0},
+   {"h": ["Mirco Pruin", "Andre Bussmann"], "g": ["Marco Büter", "Diana Rosentreter"], "lh": 3, "lg": 0, "ah": 42.1, "ag": 36.2},
+   {"h": ["Jan Albrecht", "Dennis Reck"], "g": ["Hans-Hermann Lindemann", "Andreas Wilpert"], "lh": 3, "lg": 1, "ah": 51.3, "ag": 46.9}
+  ]
+ },
+ "rVIK5": {
+  "heim": "Viktoria Darters A",
+  "gast": "Heidjer DC A",
+  "liga": "Kreisklasse",
+  "datum": "",
+  "games": [
+   {"h": ["Marcel Davids"], "g": ["Ilias Schlötel"], "lh": 2, "lg": 3, "ah": 55.2, "ag": 58.6},
+   {"h": ["Andre Bussmann"], "g": ["Florian Flieger"], "lh": 3, "lg": 0, "ah": 53.0, "ag": 48.9},
+   {"h": ["Dennis Reck"], "g": ["Markus Müller"], "lh": 2, "lg": 3, "ah": 62.7, "ag": 58.0},
+   {"h": ["Jan Albrecht"], "g": ["Lukas Wolters"], "lh": 3, "lg": 0, "ah": 59.3, "ag": 50.1},
+   {"h": ["Marcel Davids", "Jan Albrecht"], "g": ["Ilias Schlötel", "Lukas Wolters"], "lh": 3, "lg": 0, "ah": 63.5, "ag": 47.3},
+   {"h": ["Mario Bloem", "Andre Bussmann"], "g": ["Markus Müller", "Florian Flieger"], "lh": 3, "lg": 2, "ah": 47.9, "ag": 50.8},
+   {"h": ["Marcel Davids"], "g": ["Florian Flieger"], "lh": 3, "lg": 0, "ah": 63.5, "ag": 54.1},
+   {"h": ["Andre Bussmann"], "g": ["Markus Müller"], "lh": 1, "lg": 3, "ah": 43.6, "ag": 50.7},
+   {"h": ["Christoph Brinkhaus"], "g": ["Lukas Wolters"], "lh": 3, "lg": 0, "ah": 80.5, "ag": 58.9},
+   {"h": ["Jan Albrecht"], "g": ["Ilias Schlötel"], "lh": 1, "lg": 3, "ah": 56.9, "ag": 58.9},
+   {"h": ["Marcel Davids", "Dennis Reck"], "g": ["Markus Müller", "Florian Flieger"], "lh": 2, "lg": 3, "ah": 58.2, "ag": 55.0},
+   {"h": ["Mario Bloem", "Christoph Brinkhaus"], "g": ["Ilias Schlötel", "Lukas Wolters"], "lh": 3, "lg": 1, "ah": 59.2, "ag": 54.0}
+  ]
+ }
+}

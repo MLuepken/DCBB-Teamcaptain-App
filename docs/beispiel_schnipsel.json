@@ -1,0 +1,177 @@
+{
+ "reports": {
+  "rTEST1": {
+   "heim": "Testteam X A",
+   "gast": "Testteam Y A",
+   "liga": "Kreisliga",
+   "datum": "2026-12-12",
+   "games": [
+    {
+     "h": [
+      "Christoph Abeln"
+     ],
+     "g": [
+      "Julian Bendel"
+     ],
+     "lh": 1,
+     "lg": 3,
+     "ah": 52.6,
+     "ag": 59.4
+    },
+    {
+     "h": [
+      "Dominik Abeln"
+     ],
+     "g": [
+      "Niko Bohse"
+     ],
+     "lh": 3,
+     "lg": 1,
+     "ah": 58.8,
+     "ag": 54.9
+    },
+    {
+     "h": [
+      "Niklas Friesen"
+     ],
+     "g": [
+      "Oliver Appeldorn"
+     ],
+     "lh": 1,
+     "lg": 3,
+     "ah": 46.2,
+     "ag": 47.2
+    },
+    {
+     "h": [
+      "Patrick Wendt"
+     ],
+     "g": [
+      "Jakob Plock"
+     ],
+     "lh": 0,
+     "lg": 3,
+     "ah": 43.1,
+     "ag": 75.2
+    },
+    {
+     "h": [
+      "Christoph Abeln",
+      "Dominik Abeln"
+     ],
+     "g": [
+      "Julian Bendel",
+      "Jakob Plock"
+     ],
+     "lh": 3,
+     "lg": 2,
+     "ah": 62.0,
+     "ag": 60.8
+    },
+    {
+     "h": [
+      "Niklas Friesen",
+      "Patrick Wendt"
+     ],
+     "g": [
+      "Ainars Kruzbergs",
+      "Niko Bohse"
+     ],
+     "lh": 0,
+     "lg": 3,
+     "ah": 54.7,
+     "ag": 55.7
+    },
+    {
+     "h": [
+      "Christoph Abeln"
+     ],
+     "g": [
+      "Leif Freistein"
+     ],
+     "lh": 0,
+     "lg": 3,
+     "ah": 51.4,
+     "ag": 72.7
+    },
+    {
+     "h": [
+      "Dominik Abeln"
+     ],
+     "g": [
+      "Ainars Kruzbergs"
+     ],
+     "lh": 3,
+     "lg": 0,
+     "ah": 67.3,
+     "ag": 59.3
+    },
+    {
+     "h": [
+      "Sacha Krickel"
+     ],
+     "g": [
+      "Jakob Plock"
+     ],
+     "lh": 0,
+     "lg": 3,
+     "ah": 54.9,
+     "ag": 60.9
+    },
+    {
+     "h": [
+      "Tobias Schleper"
+     ],
+     "g": [
+      "Julian Bendel"
+     ],
+     "lh": 3,
+     "lg": 2,
+     "ah": 58.3,
+     "ag": 58.5
+    },
+    {
+     "h": [
+      "Christoph Abeln",
+      "Dominik Abeln"
+     ],
+     "g": [
+      "Oliver Appeldorn",
+      "Leif Freistein"
+     ],
+     "lh": 3,
+     "lg": 2,
+     "ah": 57.7,
+     "ag": 56.2
+    },
+    {
+     "h": [
+      "Daniel Wendt",
+      "Tobias Schleper"
+     ],
+     "g": [
+      "Julian Bendel",
+      "Jakob Plock"
+     ],
+     "lh": 3,
+     "lg": 0,
+     "ah": 63.5,
+     "ag": 54.3
+    }
+   ],
+   "_pruefung": {
+    "ergebnis": "6:6",
+    "legs": "20:25"
+   }
+  }
+ },
+ "matches": {
+  "mVIKD": {
+   "einschaetzung": {
+    "text": "Absatz eins.\n\nAbsatz zwei.",
+    "stand": 7,
+    "at": "13.12.2026"
+   }
+  }
+ }
+}

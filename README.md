@@ -1,0 +1,117 @@
+# DCBB Teamcaptain
+
+App für die Teamcaptains der **DC Board Bros NBG**: anstehende Spiele, Einschätzung zum Gegner, Mannschafts-Kennzahlen und Setzlisten-Planung mit Siegchancen.
+Statische Web-App (PWA): kein Login, kein Server, kein Tracking. Auf Android installierbar und offline nutzbar.
+
+## Für die Captains
+
+1. Link in **Chrome** öffnen.
+2. Menü **⋮ → „Zum Startbildschirm hinzufügen“** (oder „App installieren“).
+3. Danach startet die App wie eine normale App, auch ohne Internet (mit dem zuletzt geladenen Datenstand).
+
+Beim ersten Öffnen fragt die App nach dem **Zugangscode** (bekommst du von Marco). Auf jedem Handy nur einmal nötig.
+
+Die Setzlisten-Planung wird nur **auf dem eigenen Handy** gespeichert. Die gemeinsamen Daten ändert nur Marco.
+
+## Aufbau
+
+```
+index.html              Seite
+css/app.css             Design (Hell/Dunkel automatisch)
+js/app.js               Logik (1:1 aus dem Prototyp: Kennzahlen, Prognose, Vorschläge, Regelprüfung)
+sw.js                   Offline-Modus (bei Änderungen an App-Dateien VERSION erhöhen)
+manifest.webmanifest    Installierbarkeit
+data/reports.json       Spielberichte  (ID → Bericht, 12 Spiele je Bericht)
+data/matches.json       Spiele mit Einschätzung
+data/kader.json         Kader A–D und Festgespielte
+data/meta.json          Datenstand (setzt das Skript automatisch)
+scripts/dcbb_data.py    Daten prüfen und einspielen
+tests/                  Abgleich mit dem Prototyp
+img/, fonts/            Logo, App-Icons, Schriften (selbst gehostet)
+```
+
+Die Ansicht **Datenstand** (Link unten auf jeder Seite, `#daten`) zeigt alle Berichte mit Auffälligkeiten, den Kader und bietet einen Export im alten Format.
+
+## Veröffentlichen (GitHub Pages)
+
+1. Neues Repository anlegen (z. B. `dcbb-teamcaptain`) und diesen Ordner hochladen bzw. pushen.
+2. Auf GitHub: **Settings → Pages → Source: „Deploy from a branch“, Branch `main`, Ordner `/ (root)`**.
+3. Nach ca. 1 Minute ist die App unter `https://<benutzer>.github.io/dcbb-teamcaptain/` erreichbar. Diesen Link an die Captains schicken.
+
+**Zugangscode:** Die App ist mit einem einfachen Code gesperrt (in `js/app.js` steht nur dessen SHA-256-Hash, `CODE_HASH`). Groß-/Kleinschreibung spielt keine Rolle. Neuen Code setzen:
+
+```bash
+echo -n "neuercode" | sha256sum
+```
+
+Den Hash in `js/app.js` bei `CODE_HASH` eintragen und in `sw.js` die `VERSION` erhöhen. Alle Geräte müssen den neuen Code dann einmal eingeben. Der Code ist **kein echter Schutz**: Wer die Adressen kennt, kann die Dateien in `data/` direkt abrufen.
+
+Hinweis: Bei einem öffentlichen Repository sind die Daten (Spielernamen, Averages aus öffentlichen Ligaportalen) für jeden mit dem Link einsehbar. Suchmaschinen werden per `noindex` ausgeschlossen. Wer das nicht möchte: privates Repository mit GitHub Pages (kostenpflichtiger Plan) oder ein anderes Hosting.
+
+Lokal testen: `python3 -m http.server 8000` im Ordner, dann `http://localhost:8000` öffnen.
+
+## Neue Daten einspielen
+
+Ablauf wie bisher: Marco lädt im Claude-Chat die Screenshots der Gegnerberichte hoch, Claude prüft sie und liefert einen **JSON-Schnipsel**. Den speichern (z. B. `neu.json`) und einspielen:
+
+```bash
+python3 scripts/dcbb_data.py add neu.json --dry-run   # nur prüfen
+python3 scripts/dcbb_data.py add neu.json             # einspielen
+git add data && git commit -m "Daten: Viktoria gegen Eiche Wehm" && git push
+```
+
+Nach dem Push haben alle Captains beim nächsten Öffnen der App den neuen Stand.
+
+### Format des Schnipsels
+
+```json
+{
+  "reports": {
+    "rVIK6": {
+      "heim": "Viktoria Darters A", "gast": "SV Eiche Wehm X Darts im Emsland B",
+      "liga": "Kreisklasse", "datum": "2026-12-12",
+      "_pruefung": { "ergebnis": "8:4", "legs": "28:19" },
+      "games": [
+        { "h": ["Vorname Nachname"], "g": ["Vorname Nachname"], "lh": 3, "lg": 1, "ah": 52.3, "ag": 47.0 },
+        "… genau 12 Einträge in Spielbericht-Reihenfolge, Doppel (Spiel 5, 6, 11, 12) mit 2 Namen …"
+      ]
+    }
+  },
+  "matches": {
+    "mVIKD": { "einschaetzung": { "text": "Absatz 1 …\n\nAbsatz 2 …", "stand": 7, "at": "13.12.2026" } }
+  }
+}
+```
+
+- **Reihenfolge der 12 Spiele:** 1–4 Einzel (H1–G1 … H4–G4), 5–6 Doppel, 7–10 Einzel (H1–G2, H2–G3, H3–G4, H4–G1), 11 HD1–GD2, 12 HD2–GD1.
+- `ah`/`ag` = Average oder `null`. `h`/`g` leer (`[]`), wenn die Seite unbekannt ist.
+- `_pruefung` (optional, empfohlen): Endergebnis und Legs-Summe vom Bericht – das Skript rechnet nach und lehnt bei Abweichung ab. Wird nicht gespeichert.
+- Unsere Teams heißen exakt `DC Board Bros NBG A` … `D`. Gegnernamen exakt wie in den Daten, Spielernamen immer mit Vor- und Nachname.
+- IDs: eigene Berichte `A07`, `B09` …, Gegnerberichte `rXXXn`, Spiele `mXXXX`.
+- Ein **neues Spiel** braucht `team`, `ort` (`Heim`/`Auswärts`), `opp`, `datum`, `liga`. Bei einem vorhandenen Spiel reicht das geänderte Feld (z. B. nur `einschaetzung`).
+- Ein neuer **Kader** kann als `"kader": {"teams": {"A": [...], …}, "fest": {"Name": "A"}}` mitgeschickt werden (ersetzt den alten komplett).
+
+Ein vollständiges Beispiel liegt in `docs/beispiel_schnipsel.json`.
+
+### Was das Skript prüft
+
+- genau 12 Spiele, jedes mit gültigen Legs (einer genau 3, der andere 0–2)
+- Einzel 1 Name, Doppel 2 verschiedene Namen; Average plausibel (10–120)
+- Ergebnis und Legs-Summe gegen `_pruefung`
+- Teamnamen: unsere exakt, neue Gegnernamen mit Tippfehler-Verdacht („gemeint …?“)
+- Spielernamen: Tippfehler-Verdacht gegenüber bekannten Namen, eigene Spieler ohne Kader
+- Duplikate: gibt es Heim–Gast schon, wird abgelehnt – **außer** im vorhandenen Bericht fehlt eine Seite (eigene Berichte enthalten oft nur unsere Spieler): dann wird sie ergänzt, sofern die Legs übereinstimmen.
+
+Weitere Befehle:
+
+```bash
+python3 scripts/dcbb_data.py check            # alles prüfen
+python3 scripts/dcbb_data.py remove mAHLB2    # z. B. das Testspiel löschen
+python3 scripts/dcbb_data.py export           # alles in eine Datei (altes Exportformat)
+```
+
+## Tests
+
+`tests/compare_prototype.js` vergleicht die App mit dem Prototyp (gleiche Eingaben → gleiche Setzlisten, Prognosen und Regelprüfung) in 6 Szenarien: Heim-Maximin (mit und ohne Einschränkungen), Gast-Vorschlag, Wechsel-Vorschlag, Aushilfe/Festspielen. Benötigt Node mit Playwright; der Prototyp muss mit einem Daten-Mock laufen (siehe Kopf der Datei).
+
+Hinweis zur Abnahme-Stichprobe: Sebastian Reckmann hat in DCBB A **Ø 57,7** – identisch im Prototyp. Die 58,1 aus der Spezifikation entsprechen dem Stand ohne Bericht A06.
