@@ -50,8 +50,10 @@ footer a{color:var(--mute)}
 .luc{border:1px solid var(--line);border-radius:12px;padding:10px 12px;font-size:14px}.luc ol{margin:6px 0 4px;padding-left:22px}
 .note{background:var(--panel);border-left:3px solid var(--amber);padding:10px 12px;border-radius:6px;font-size:14px;margin:12px 0}
 .mlist{display:grid;gap:10px}
-.mcard{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 12px;align-items:center;border:1px solid var(--line);border-radius:14px;padding:12px 14px;text-decoration:none;color:var(--ink);min-height:64px}
-.mcard:hover{border-color:var(--ink)}.mcard b{font-family:Oswald,sans-serif;font-size:19px;font-weight:600}
+.mcard{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:8px;align-items:start;border:1px solid var(--line);border-radius:14px;padding:12px 10px;text-decoration:none;color:var(--ink)}
+.mcard:hover{border-color:var(--ink)}
+.mmid{display:flex;flex-direction:column;align-items:center;gap:3px;text-align:center;padding-top:6px;min-width:96px}
+.mmid b{font-family:Oswald,sans-serif;font-size:19px;font-weight:600;line-height:1.1}
 .mcard.past{opacity:.6}
 .tag{font-size:12px;font-weight:600;border-radius:999px;padding:2px 9px;background:var(--panel);white-space:nowrap}
 .mcard .tag{background:var(--bg);border:1px solid var(--line)}
@@ -60,9 +62,9 @@ footer a{color:var(--mute)}
 /* Spielseite */
 .back{display:inline-flex;align-items:center;min-height:44px;color:var(--mute);font-size:14px}
 .mhead{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:10px;align-items:center;margin:4px 0 4px}
-.mhead .t{font-family:Oswald,sans-serif;font-size:clamp(20px,4.5vw,34px);line-height:1.05;font-weight:600;text-wrap:balance}
-.mhead .t small{display:block;font-family:Inter,sans-serif;font-size:13px;color:var(--mute);font-weight:500;margin-top:4px}
-.mhead .vs{font-family:Oswald,sans-serif;color:var(--red);font-size:20px}.mhead .g{text-align:right}
+.mhead .side{display:flex;flex-direction:column;align-items:center;gap:4px;text-align:center}
+.mhead .side>small{font-size:12px;color:var(--mute);font-weight:600;text-transform:uppercase;letter-spacing:.05em}
+.mhead .vs{font-family:Oswald,sans-serif;color:var(--red);font-size:22px}
 .meta{font-size:14px;color:var(--mute);margin:6px 0 0}
 .sub{display:flex;gap:8px;overflow-x:auto;padding:10px 0;position:sticky;top:0;background:var(--bg);z-index:2;border-bottom:1px solid var(--line)}
 .sub a{flex:none;text-decoration:none;color:var(--ink);font-weight:600;font-size:14px;padding:10px 14px;border-radius:999px;background:var(--panel)}
@@ -107,3 +109,31 @@ ul.chk li.hd{padding:14px 0 4px;font-weight:700;border-bottom:2px solid var(--in
 /* Zugangscode */
 body.locked nav,body.locked #status,body.locked main,body.locked footer{display:none}
 .gate{max-width:420px;margin:0 auto;padding:28px max(4vw,14px) 60px}
+
+/* Logos: feste Größe, Platzhalter mit Initialen liegt darunter */
+.lg{position:relative;display:inline-grid;place-items:center;flex:none;width:56px;height:56px;border-radius:12px;background:var(--panel);border:1px solid var(--line);overflow:hidden}
+.lg .ini{font-family:Oswald,sans-serif;font-weight:600;font-size:20px;color:var(--mute)}
+.lg img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#fff;padding:4px}
+.lg.sm{width:36px;height:36px;border-radius:9px}.lg.sm .ini{font-size:14px}.lg.sm img{padding:2px}
+.tb{display:flex;flex-direction:column;align-items:center;gap:5px;text-align:center;min-width:0}
+.tb .tn{font-size:12px;line-height:1.25;font-weight:600;color:var(--ink);overflow-wrap:anywhere}
+.tb.big .lg{width:84px;height:84px;border-radius:16px}.tb.big .lg .ini{font-size:30px}
+.tb.big .tn{font-family:Oswald,sans-serif;font-size:clamp(16px,4vw,24px);line-height:1.15}
+.thead{display:flex;justify-content:flex-start;margin:16px 0 0}.thead .tb{flex-direction:row;gap:12px;text-align:left}
+@media(min-width:700px){.lg{width:64px;height:64px}.tb .tn{font-size:13px}.tb.big .lg{width:104px;height:104px}}
+ul.bl{margin:2px 0 0;padding-left:18px;font-size:13px}ul.bl li{padding:2px 0}
+.kpi b small{font-size:14px;font-family:Inter,sans-serif;color:var(--mute)}
+
+/* Duell */
+.dupick{display:grid;grid-template-columns:minmax(0,1fr);gap:12px;margin-bottom:14px}
+@media(min-width:700px){.dupick{grid-template-columns:1fr 1fr}}
+.pick{display:grid;gap:4px}
+.picked{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:10px;align-items:center;background:var(--panel);border-radius:12px;padding:8px 10px}
+.dures{display:grid;gap:4px;margin-top:4px}
+.dur{display:flex;gap:10px;align-items:center;text-align:left;min-height:48px;padding:6px 10px;border:1px solid var(--line);border-radius:10px;background:var(--chip);cursor:pointer;font-size:15px}
+.duhead{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:8px;align-items:center;text-align:center}
+.duhead>div{display:flex;flex-direction:column;align-items:center;gap:4px}.duhead b{font-family:Oswald,sans-serif;font-size:19px;line-height:1.15}
+.duhead .vs{font-family:Oswald,sans-serif;color:var(--red);font-size:20px}
+.dupct{display:flex;justify-content:space-between;font-family:Oswald,sans-serif;font-size:clamp(30px,8vw,44px);line-height:1}
+.dubar{height:10px;border-radius:5px;margin:6px 0 10px;background:var(--red)}
+.dutab th{text-align:center;color:var(--mute);font-weight:600;font-size:13px}.dutab td{width:40%}.dutab td:first-child{text-align:right}

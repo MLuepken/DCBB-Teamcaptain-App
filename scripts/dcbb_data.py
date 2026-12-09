@@ -7,12 +7,16 @@ Befehle (aus dem Projektordner aufrufen):
       Prüft alle Dateien in data/. Fehler -> Exit-Code 1.
 
   python3 scripts/dcbb_data.py add schnipsel.json [--dry-run] [--replace]
-      Spielt einen JSON-Schnipsel ein (Format siehe README):
-        {"reports": {"rXYZ1": {...}}, "matches": {"mXYZ": {...}}, "kader": {...}}
+      Spielt einen JSON-Schnipsel ein (Format siehe DATENPFLEGE.md):
+        {"reports": {"rXYZ1": {...}}, "matches": {"mXYZ": {...}}, "kader": {...},
+         "best": {"rXYZ1": {"best": [...], "best_seiten": ["h", "g"]}},
+         "logos": {"Vereinsname": "logos/datei.png"}}
       Jeder Bericht wird geprüft (12 Spiele, gültige Legs, Namenanzahl,
       optional "_pruefung": {"ergebnis": "7:5", "legs": "25:18"}).
       Gibt es denselben Bericht (Heim/Gast) schon und fehlt dort eine Seite,
       wird die fehlende Seite ergänzt (eigene Berichte enthalten oft nur unsere Spieler).
+      Bestleistungen im Schnipsel werden dabei ebenfalls übernommen.
+      "best" trägt Bestleistungen in vorhandene Berichte nach (nach ID).
       --dry-run zeigt nur, was passieren würde. --replace überschreibt vorhandene IDs.
 
   python3 scripts/dcbb_data.py remove ID [ID ...]
@@ -23,6 +27,9 @@ Befehle (aus dem Projektordner aufrufen):
 
   python3 scripts/dcbb_data.py import dcbb_daten_export.json
       Ersetzt den kompletten Datenbestand durch einen Export (Vorsicht).
+
+  Anderer Datenordner (z. B. im Claude-Chat):  --data ORDNER  vor dem Befehl, z. B.
+  python3 dcbb_data.py --data /tmp/dcbb check
 """
 import argparse
 import datetime as dt
@@ -33,11 +40,12 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-DATA = ROOT / "data"
+DATA = ROOT / "data"  # mit --data ORDNER änderbar (z. B. im Claude-Chat)
 CLUB = "DC Board Bros NBG"
 OUR_TEAMS = [f"{CLUB} {t}" for t in "ABCD"]
 DOUBLES = {4, 5, 10, 11}
 LIGEN_HINT = ["Bezirksklasse", "Kreisliga", "Kreisklasse"]
+BEST_ARTEN = ["Highscore", "Highfinish", "Bullfinish", "Shortgame", "Shortgame Doppel"]
 
 
 # ---------------------------------------------------------------- Laden/Speichern
@@ -58,14 +66,23 @@ def j(v):
 
 
 def dump_reports(reports):
-    """Ein Spiel pro Zeile – gut lesbare Diffs im Repository."""
+    """Ein Spiel bzw. eine Bestleistung pro Zeile – gut lesbare Diffs im Repository."""
     out = ["{"]
     items = list(reports.items())
     for n, (rid, r) in enumerate(items):
         out.append(f" {j(rid)}: {{")
-        keys = [k for k in r if k != "games"]
+        keys = [k for k in r if k not in ("games", "best")]
         for k in keys:
             out.append(f"  {j(k)}: {j(r[k])},")
+        if "best" in r:
+            bs = r["best"]
+            if not bs:
+                out.append('  "best": [],')
+            else:
+                out.append('  "best": [')
+                for i, b in enumerate(bs):
+                    out.append("   " + j(b) + ("," if i < len(bs) - 1 else ""))
+                out.append("  ],")
         out.append('  "games": [')
         gs = r.get("games", [])
         for i, g in enumerate(gs):
@@ -79,6 +96,7 @@ def dump_reports(reports):
 def save(db, touch=True):
     if touch:
         db["meta"]["stand"] = dt.date.today().isoformat()
+        db["meta"]["hinweis"] = f"DCBB Teamcaptain-App, Stand {dt.date.today().strftime('%d.%m.%Y')}"
     (DATA / "reports.json").write_text(dump_reports(db["reports"]), encoding="utf-8")
     for name in ("matches", "kader", "meta"):
         (DATA / f"{name}.json").write_text(json.dumps(db[name], ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
@@ -106,8 +124,56 @@ def is_ours(team):
     return team in OUR_TEAMS
 
 
+def club_of(team):
+    """Verein = Teamname ohne angehängten Buchstaben (A, B, C, D …)."""
+    return re.sub(r"\s+[A-Z]$", "", team)
+
+
 def legs_ok(a, b):
     return isinstance(a, int) and isinstance(b, int) and max(a, b) == 3 and 0 <= min(a, b) < 3
+
+
+def check_best(rid, r, log):
+    """Bestleistungen: Liste von {seite, spieler, art, wert, anzahl}; best_seiten = vollständig erfasste Seiten."""
+    p = f"Bericht {rid}:"
+    if "best" not in r and "best_seiten" not in r:
+        return
+    bs, sides = r.get("best", []), r.get("best_seiten", [])
+    if not isinstance(sides, list) or any(s not in ("h", "g") for s in sides) or len(set(sides)) != len(sides):
+        log.e(f"{p} best_seiten muss eine Liste aus 'h' und/oder 'g' sein.")
+        return
+    if not isinstance(bs, list):
+        log.e(f"{p} best muss eine Liste sein.")
+        return
+    names = {"h": set(), "g": set()}
+    for g in r.get("games", []):
+        for s in ("h", "g"):
+            names[s].update(g.get(s, []))
+    for i, b in enumerate(bs):
+        q = f"{p} Bestleistung {i + 1}:"
+        if not isinstance(b, dict):
+            log.e(f"{q} muss ein Objekt sein.")
+            continue
+        if b.get("seite") not in ("h", "g"):
+            log.e(f"{q} seite muss 'h' oder 'g' sein.")
+            continue
+        if b["seite"] not in sides:
+            log.e(f"{q} Seite '{b['seite']}' steht nicht in best_seiten.")
+        sp = b.get("spieler")
+        if not isinstance(sp, list) or not sp or not all(isinstance(n, str) and n.strip() for n in sp):
+            log.e(f"{q} spieler muss eine Liste mit Namen sein.")
+            continue
+        if b.get("art") not in BEST_ARTEN:
+            log.e(f"{q} art '{b.get('art')}' unbekannt (erlaubt: {', '.join(BEST_ARTEN)}).")
+        if b.get("art") == "Shortgame Doppel" and len(sp) != 2:
+            log.e(f"{q} Shortgame Doppel braucht 2 Spieler.")
+        if not isinstance(b.get("wert"), int) or b["wert"] <= 0:
+            log.e(f"{q} wert muss eine positive Zahl sein.")
+        if not isinstance(b.get("anzahl", 1), int) or b.get("anzahl", 1) < 1:
+            log.e(f"{q} anzahl muss mindestens 1 sein.")
+        for n in sp:
+            if names[b["seite"]] and n not in names[b["seite"]]:
+                log.w(f"{q} '{n}' spielt in diesem Bericht nicht auf Seite {b['seite']}.")
 
 
 def check_report(rid, r, log, known_teams=None):
@@ -191,6 +257,7 @@ def check_report(rid, r, log, known_teams=None):
             want = pr["legs"].replace(" ", "")
             if want != f"{lh}:{lg}":
                 log.e(f"{p} Legs laut Bericht {want}, aus den Spielen {lh}:{lg}.")
+    check_best(rid, r, log)
 
 
 def check_match(mid, m, db, log):
@@ -216,6 +283,23 @@ def check_match(mid, m, db, log):
     if e is not None:
         if not isinstance(e, dict) or not e.get("text"):
             log.e(f"{p} einschaetzung braucht ein Feld 'text'.")
+
+
+def check_logos(db, log):
+    logos = db["meta"].get("logos")
+    if logos is None:
+        return
+    if not isinstance(logos, dict):
+        log.e("meta.json: logos muss ein Objekt {Verein: Datei} sein.")
+        return
+    for club, f in logos.items():
+        if not isinstance(f, str) or not f.startswith("logos/") or not f.endswith(".png"):
+            log.e(f"Logo {club}: Pfad '{f}' bitte als logos/name.png.")
+        elif not (DATA / f).exists():
+            log.w(f"Logo {club}: Datei {f} fehlt im Datenordner.")
+    clubs = {club_of(t) for r in db["reports"].values() for t in (r["heim"], r["gast"])}
+    for c in sorted(clubs - set(logos)):
+        log.w(f"Kein Logo für Verein '{c}'.")
 
 
 def check_names(db, rid, r, log):
@@ -263,6 +347,7 @@ def check_all(db):
     for n, t in k.get("fest", {}).items():
         if t not in list("ABCD"):
             log.e(f"Kader: festgespielt '{n}' = '{t}' – Team muss A–D sein.")
+    check_logos(db, log)
     return log
 
 
@@ -273,6 +358,20 @@ def find_same(db, r, rid):
                 not o.get("datum") or not r.get("datum") or o["datum"] == r["datum"]):
             return oid, o
     return None, None
+
+
+def merge_best(old, new):
+    """Übernimmt Bestleistungen der Seiten, die in new vollständig erfasst sind. Gibt True zurück, wenn sich etwas ändert."""
+    if "best" not in new and "best_seiten" not in new:
+        return False
+    sides = list(new.get("best_seiten", []))
+    keep = [b for b in old.get("best", []) if b["seite"] not in sides]
+    add = [b for b in new.get("best", []) if b["seite"] in sides]
+    best = keep + add
+    seiten = sorted(set(old.get("best_seiten", [])) | set(sides), key="hg".index)
+    changed = best != old.get("best") or seiten != old.get("best_seiten")
+    old["best"], old["best_seiten"] = best, seiten
+    return changed
 
 
 def merge(old, new, log, oid):
@@ -295,6 +394,7 @@ def merge(old, new, log, oid):
                 a["a" + s] = b["a" + s]
     if not out.get("datum") and new.get("datum"):
         out["datum"] = new["datum"]
+    merge_best(out, new)
     return out, filled
 
 
@@ -338,11 +438,28 @@ def cmd_add(a):
                     db["reports"][oid] = merged
                     actions.append(f"Bericht {oid} ergänzt um {filled} Einträge ({r['heim']} – {r['gast']})")
                 continue
+            if "best" in r or "best_seiten" in r:
+                if merge_best(old, r):
+                    actions.append(f"Bericht {oid}: Bestleistungen nachgetragen ({r['heim']} – {r['gast']})")
+                continue
             log.e(f"Bericht {rid}: {r['heim']} – {r['gast']} gibt es schon als {oid} (Duplikat).")
             continue
         check_names(db, rid, r, log)
         actions.append(("Bericht ersetzt" if rid in db["reports"] else "Bericht neu") + f" {rid}: {r['heim']} – {r['gast']}")
         db["reports"][rid] = r
+    for rid, b in (snip.get("best") or {}).items():
+        if rid not in db["reports"]:
+            log.e(f"Bestleistungen für {rid}: Bericht gibt es nicht.")
+            continue
+        tmp = json.loads(json.dumps(db["reports"][rid]))
+        merge_best(tmp, b)
+        n_err = len(log.err)
+        check_best(rid, tmp, log)
+        if len(log.err) > n_err:
+            continue
+        if tmp != db["reports"][rid]:
+            db["reports"][rid] = tmp
+            actions.append(f"Bericht {rid}: Bestleistungen nachgetragen ({len(tmp['best'])} Einträge, Seiten {'/'.join(tmp['best_seiten'])})")
     for mid, m in (snip.get("matches") or {}).items():
         if mid in db["matches"] and not a.replace and "einschaetzung" not in m:
             log.e(f"Spiel {mid} gibt es schon – --replace zum Überschreiben.")
@@ -361,6 +478,11 @@ def cmd_add(a):
         k = snip["kader"]
         db["kader"] = {"teams": {t: list(k.get("teams", {}).get(t, [])) for t in "ABCD"}, "fest": dict(k.get("fest", {}))}
         actions.append("Kader ersetzt")
+    if "logos" in snip:
+        logos = dict(db["meta"].get("logos", {}))
+        logos.update(snip["logos"])
+        db["meta"]["logos"] = dict(sorted(logos.items(), key=lambda x: x[0].lower()))
+        actions.append(f"Logos: {len(snip['logos'])} Zuordnungen")
     for x in actions:
         print("  +", x)
     log.show()
@@ -397,7 +519,8 @@ def cmd_remove(a):
 def cmd_export(a):
     db = load()
     out = {"_info": f"Export DCBB Teamcaptain-App, Stand {db['meta'].get('stand', '')}",
-           "reports": db["reports"], "matches": db["matches"], "config": {"kader": db["kader"]}}
+           "reports": db["reports"], "matches": db["matches"], "config": {"kader": db["kader"]},
+           "logos": db["meta"].get("logos", {})}
     Path(a.file).write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print("Geschrieben:", a.file)
     return 0
@@ -405,8 +528,11 @@ def cmd_export(a):
 
 def cmd_import(a):
     src = json.loads(Path(a.file).read_text(encoding="utf-8"))
+    meta = load()["meta"]
+    if "logos" in src:
+        meta["logos"] = src["logos"]
     db = {"reports": src["reports"], "matches": src.get("matches", {}),
-          "kader": src.get("config", {}).get("kader", {"teams": {}, "fest": {}}), "meta": load()["meta"]}
+          "kader": src.get("config", {}).get("kader", {"teams": {}, "fest": {}}), "meta": meta}
     log = check_all(db)
     log.show()
     if log.err:
@@ -418,7 +544,9 @@ def cmd_import(a):
 
 
 def main():
+    global DATA
     ap = argparse.ArgumentParser(description="Datenpflege DCBB Teamcaptain", formatter_class=argparse.RawDescriptionHelpFormatter, epilog=__doc__)
+    ap.add_argument("--data", help="Ordner mit reports.json, matches.json, kader.json, meta.json (Standard: data/ im Projekt)")
     sp = ap.add_subparsers(dest="cmd", required=True)
     sp.add_parser("check").set_defaults(f=cmd_check)
     p = sp.add_parser("add")
@@ -436,6 +564,8 @@ def main():
     p.add_argument("file")
     p.set_defaults(f=cmd_import)
     a = ap.parse_args()
+    if a.data:
+        DATA = Path(a.data).resolve()
     sys.exit(a.f(a))
 
 

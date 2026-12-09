@@ -23,7 +23,7 @@ const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},se
 function slot(i,s){if(i<4)return{p:i+1};if(i==4)return{p:1};if(i==5)return{p:2};
   if(i<10)return{p:s=='h'?i-5:((i-5)%4)+1};if(i==10)return{p:s=='h'?1:2};return{p:s=='h'?2:1}}
 function teamData(name){
-  const T={name,matches:[],pl:{},pairs:{}},gp=n=>T.pl[n]??={n,e:[],dg:0,dw:0,m:new Set(),pos:{}};
+  const T={name,matches:[],pl:{},pairs:{},best:[]},gp=n=>T.pl[n]??={n,e:[],dg:0,dw:0,m:new Set(),pos:{}};
   for(const r of S.reports){
     const s=r.heim===name?'h':r.gast===name?'g':null;if(!s)continue;const o=s=='h'?'g':'h';
     const M={id:r.id,opp:s=='h'?r.gast:r.heim,tag:s=='h'?'Heim':'Auswärts',datum:r.datum||'',pts:[0,0],legs:[0,0],e:[],d:[]};
@@ -36,9 +36,18 @@ function teamData(name){
       else{const ps=[...me].sort(),k=ps.join(' & '),Q=T.pairs[k]??={n:k,ps,w:0,l:0,a:[]};win?Q.w++:Q.l++;if(am!=null)Q.a.push(am);
         me.forEach(n=>{const P=gp(n);P.dg++;if(win)P.dw++;P.m.add(r.id);(P.dl??=[]).push({w:win,lm,lt,a:am,mate:me.filter(x=>x!==n).join(' & '),opp:th.join(' & '),dt:M.datum,ot:M.opp,gi:i})})}
     });
+    // Bestleistungen: nur Seiten aus best_seiten gelten als erfasst (fehlend = unbekannt, nicht 0)
+    M.bestRec=Array.isArray(r.best_seiten)&&r.best_seiten.includes(s);
+    if(M.bestRec)for(const b of(Array.isArray(r.best)?r.best:[])){if(!b||b.seite!==s)continue;
+      const e={art:b.art,wert:+b.wert,anz:+b.anzahl||1,dt:M.datum,ot:M.opp,sp:Array.isArray(b.spieler)?b.spieler:[]};T.best.push(e);
+      if(b.art==='Shortgame Doppel'){const k=[...e.sp].sort().join(' & '),Q=T.pairs[k];if(Q&&(Q.sg==null||e.wert<Q.sg))Q.sg=e.wert;
+        e.sp.forEach(n=>{const P=T.pl[n];if(P)(P.bl??=[]).push({...e,mate:e.sp.filter(x=>x!==n).join(' & ')})})}
+      else e.sp.forEach(n=>{const P=T.pl[n];if(P)(P.bl??=[]).push(e)})}
     T.matches.push(M);
   }
   T.matches.sort((a,b)=>(a.datum||'').localeCompare(b.datum||''));
+  for(const P of Object.values(T.pl))Object.assign(P,bestStats(P.bl||[]));
+  Object.assign(T,bestStats(T.best,true));T.bestRec=T.matches.filter(m=>m.bestRec).length;
   for(const P of Object.values(T.pl)){const av=P.e.map(x=>x.a).filter(x=>x!=null);P.avg=mean(av);P.best=av.length?Math.max(...av):null;
     P.w=P.e.filter(x=>x.w).length;P.l=P.e.length-P.w;P.lf=P.e.reduce((a,x)=>a+x.lm,0);P.la=P.e.reduce((a,x)=>a+x.lt,0);
     const dec=P.e.filter(x=>x.lm+x.lt==5);P.dec=[dec.filter(x=>x.w).length,dec.filter(x=>!x.w).length];P.n_m=P.m.size}
@@ -67,14 +76,37 @@ function allTeams(){const s=new Set();S.reports.forEach(r=>{s.add(r.heim);s.add(
 function ligaOf(t){const r=S.reports.find(r=>r.heim===t||r.gast===t);return r?.liga||''}
 const repsOf=t=>S.reports.filter(r=>r.heim===t||r.gast===t).length;
 
+/* ---------- Bestleistungen (nur Anzeige, fließen nicht in Prognosen ein) ---------- */
+const isFinish=a=>a==='Highfinish'||a==='Bullfinish',isSG=a=>a==='Shortgame'||a==='Shortgame Doppel';
+function bestStats(L,withDouble){let n180=0,nhs=0,bf=null,sg=null;
+  for(const e of L){if(!(e.wert>0))continue;
+    if(e.art==='Highscore'){if(e.wert>=180)n180+=e.anz;else nhs+=e.anz}
+    else if(isFinish(e.art)){if(!bf||e.wert>bf.wert)bf=e}
+    else if(e.art==='Shortgame'||(withDouble&&e.art==='Shortgame Doppel')){if(!sg||e.wert<sg.wert)sg=e}}
+  return{n180,nhs,bf,sg}}
+const bVal=e=>isSG(e.art)?`${e.wert} Darts`:String(e.wert);
+const dash=v=>v?v:'–';
+const fdShort=d=>d?d.split('-').reverse().slice(0,2).join('.')+'.':'';
+function bestList(L){return[...L].sort((x,y)=>(x.dt||'').localeCompare(y.dt||'')||x.art.localeCompare(y.art)).map(e=>`<li>${[e.dt?fdShort(e.dt):'',esc(teamLabel(e.ot)),`<b>${esc(e.art)} ${esc(bVal(e))}</b>${e.anz>1?' ×'+e.anz:''}${e.mate?` (mit ${esc(e.mate)})`:''}`].filter(Boolean).join(' · ')}</li>`).join('')}
+
+/* ---------- Logos ---------- */
+const clubOf=t=>String(t||'').trim().replace(/\s+[A-Z]$/,'');
+function initials(t){const w=clubOf(t).split(/[\s-]+/).filter(Boolean),sig=w.filter(x=>!/^(SV|TuS|SuS|DC|VfL|BW|FC|SC|TSV|X|im|der|die|das|und)$/i.test(x));
+  return((sig.length?sig:w).slice(0,2).map(x=>x[0]).join('')||'?').toUpperCase()}
+function logo(team,cls=''){const p=S.meta.logos?.[clubOf(team)];
+  return`<span class="lg ${cls}" aria-hidden="true"><span class="ini">${esc(initials(team))}</span>${p?`<img src="data/${esc(p)}" alt="" loading="lazy" decoding="async" width="128" height="128" onerror="this.remove()">`:''}</span>`}
+const teamBadge=(team,cls='')=>`<span class="tb ${cls}">${logo(team)}<span class="tn">${esc(team)}</span></span>`;
+
 /* ---------- Mannschafts-Kennzahlen ---------- */
 function plDetail(p){
   const sortE=a=>[...a].sort((x,y)=>(x.dt||'').localeCompare(y.dt||'')||x.gi-y.gi);
   const g=x=>`<td class="small">${x.dt?esc(fd(x.dt)):''}<div class="mute">${esc(teamLabel(x.ot))}</div></td>`;
   let h=`<div class="pdx"><div class="small mute" style="margin:2px 0">Einzel</div><table><thead><tr><th>Datum · Team</th><th>Gegner</th><th class="r">Legs</th><th class="r">Ø</th><th class="r">Ø Geg.</th></tr></thead><tbody>${sortE(p.e).map(x=>`<tr>${g(x)}<td>${esc(x.opp||'–')}<div class="small mute">Pos. ${x.pos}</div></td><td class="r">${res(x.lm,x.lt)}</td><td class="r num">${f1(x.a)}</td><td class="r">${f1(x.oa)}</td></tr>`).join('')||'<tr><td colspan="5" class="mute">Keine Einzel</td></tr>'}</tbody></table>`;
   if(p.dl?.length)h+=`<div class="small mute" style="margin:8px 0 2px">Doppel</div><table><thead><tr><th>Datum · Team</th><th>Partner / Gegner</th><th class="r">Legs</th><th class="r">Ø</th></tr></thead><tbody>${sortE(p.dl).map(x=>`<tr>${g(x)}<td>mit ${esc(x.mate)}<div class="small mute">gegen ${esc(x.opp||'–')}</div></td><td class="r">${res(x.lm,x.lt)}</td><td class="r">${f1(x.a)}</td></tr>`).join('')}</tbody></table>`;
+  if(p.bl?.length)h+=`<div class="small mute" style="margin:8px 0 2px">Bestleistungen</div><ul class="bl">${bestList(p.bl)}</ul>`;
   const av=p.e.filter(x=>x.a!=null);
   if(av.length)h+=`<div class="small mute" style="margin-top:6px">Ø ${f1(p.avg)} = Mittel aus ${av.length} Einzel${av.length==1?'':'n'} mit Average${av.length<p.e.length?` (${p.e.length-av.length} ohne Average)`:''}. Doppel zählen nicht mit.</div>`;
+  h+=`<div class="row" style="margin-top:8px"><a class="btn" href="#duell" data-duel="${esc(p.n)}">Im Duell-Rechner vergleichen</a></div>`;
   return h+'</div>';
 }
 document.addEventListener('click',e=>{const r=e.target.closest('tr.plrow');if(!r)return;const d=r.parentNode.querySelector('#'+r.dataset.pd);if(!d)return;d.hidden=!d.hidden;r.classList.toggle('open',!d.hidden);r.setAttribute('aria-expanded',String(!d.hidden))});
@@ -82,13 +114,16 @@ document.addEventListener('keydown',e=>{const r=e.target.closest?.('tr.plrow');i
 function teamHTML(name,pfx='p'){
   const T=teamData(name),P=Object.values(T.pl).sort((a,b)=>(b.avg??0)-(a.avg??0)),Q=Object.values(T.pairs).sort((a,b)=>(b.w-b.l)-(a.w-a.l)||(b.avg??0)-(a.avg??0));
   const posTxt=p=>Object.entries(p.pos).sort((a,b)=>b[1]-a[1]).map(([k,v])=>`${k}<span class="mute">×${v}</span>`).join(' ');
-  let h=`<div class="kpis"><div class="kpi"><b>${T.w}–${T.d}–${T.l}</b><span>Siege – Remis – Niederl.</span></div><div class="kpi"><b>${T.pts[0]}:${T.pts[1]}</b><span>Spiele</span></div><div class="kpi"><b>${T.legs[0]}:${T.legs[1]}</b><span>Legs</span></div><div class="kpi"><b>${f1(T.avg)}</b><span>Einzel-Ø</span></div></div>`;
+  let h=`<div class="thead">${teamBadge(name,'big')}</div><div class="kpis"><div class="kpi"><b>${T.w}–${T.d}–${T.l}</b><span>Siege – Remis – Niederl.</span></div><div class="kpi"><b>${T.pts[0]}:${T.pts[1]}</b><span>Spiele</span></div><div class="kpi"><b>${T.legs[0]}:${T.legs[1]}</b><span>Legs</span></div><div class="kpi"><b>${f1(T.avg)}</b><span>Einzel-Ø</span></div>`;
+  if(T.bestRec)h+=`<div class="kpi"><b>${T.n180}</b><span>180er</span></div><div class="kpi"><b>${T.nhs}</b><span>übrige Highscores</span></div><div class="kpi"><b>${T.bf?T.bf.wert:'–'}</b><span>höchstes Finish${T.bf?' · '+esc(T.bf.sp.join(' & ')):''}</span></div><div class="kpi"><b>${T.sg?T.sg.wert+' <small>Darts</small>':'–'}</b><span>bestes Shortgame${T.sg?' · '+esc(T.sg.sp.join(' & ')):''}</span></div>`;
+  h+=`</div>`;
+  if(T.matches.length)h+=`<p class="small mute" style="margin:-6px 0 0">${T.bestRec?`Bestleistungen erfasst in ${T.bestRec} von ${T.matches.length} Spielen.`:'Für dieses Team sind noch keine Bestleistungen erfasst.'}</p>`;
   if(!T.matches.length)return h+`<p class="note">Noch kein Spielbericht von ${esc(name)} vorhanden.</p>`;
   if(!P.length)h+=`<p class="note">Für ${esc(name)} sind nur Ergebnisse gegen uns bekannt, keine Spielernamen. Sobald Spielberichte dieses Teams eingespielt sind, erscheint hier die Spieleranalyse.</p>`;
   h+=`<h3>Ergebnisse</h3><div class="scroll"><table><thead><tr><th>Gegner</th><th>Ort</th><th class="r">Spiele</th><th class="r">Legs</th></tr></thead><tbody>${T.matches.map(m=>`<tr><td>${esc(teamLabel(m.opp))}${m.datum?`<div class="small mute">${esc(fd(m.datum))}</div>`:''}</td><td class="small">${m.tag}</td><td class="r">${res(m.pts[0],m.pts[1])}</td><td class="r">${m.legs[0]}:${m.legs[1]}</td></tr>`).join('')}</tbody></table></div>`;
   if(P.length){
-    h+=`<h3>Spieler</h3><div class="scroll"><table><thead><tr><th>Spieler</th><th class="r">Ø</th><th class="r">Bestes</th><th class="r">Einzel</th><th class="r">Legs</th><th class="r">Bei 3:2</th><th class="r">Doppel</th><th>Position</th><th class="r">Spieltage</th></tr></thead><tbody>${P.map((p,pi)=>`<tr class="plrow" data-pd="${pfx}d${pi}" tabindex="0" role="button" aria-expanded="false"><td><b>${esc(p.n)}</b> <span class="mute small car">▸</span></td><td class="r num">${f1(p.avg)}</td><td class="r">${f1(p.best)}</td><td class="r">${p.w}–${p.l}</td><td class="r">${p.lf}:${p.la}</td><td class="r">${p.dec[0]}–${p.dec[1]}</td><td class="r">${p.dw}–${p.dg-p.dw}</td><td class="small">${posTxt(p)||'–'}</td><td class="r">${p.n_m}</td></tr><tr class="pldet" id="${pfx}d${pi}" hidden><td colspan="9">${plDetail(p)}</td></tr>`).join('')}</tbody></table></div><p class="small mute" style="margin-top:4px">Auf einen Spieler tippen: alle Einzel und Doppel mit Ergebnis und Average.</p>`;
-    h+=`<h3>Doppel</h3><div class="scroll"><table><thead><tr><th>Paarung</th><th class="r">Bilanz</th><th class="r">Ø</th></tr></thead><tbody>${Q.map(q=>`<tr><td>${esc(q.n)}</td><td class="r">${q.w}–${q.l}</td><td class="r">${f1(q.avg)}</td></tr>`).join('')||'<tr><td colspan="3" class="mute">Keine Doppel bekannt</td></tr>'}</tbody></table></div>`;
+    h+=`<h3>Spieler</h3><div class="scroll"><table><thead><tr><th>Spieler</th><th class="r">Ø</th><th class="r">Bestes</th><th class="r">Einzel</th><th class="r">Legs</th><th class="r">Bei 3:2</th><th class="r">Doppel</th><th class="r">180</th><th class="r">Highscores</th><th class="r">Best. Finish</th><th class="r">Shortgame</th><th>Position</th><th class="r">Spieltage</th></tr></thead><tbody>${P.map((p,pi)=>`<tr class="plrow" data-pd="${pfx}d${pi}" tabindex="0" role="button" aria-expanded="false"><td><b>${esc(p.n)}</b> <span class="mute small car">▸</span></td><td class="r num">${f1(p.avg)}</td><td class="r">${f1(p.best)}</td><td class="r">${p.w}–${p.l}</td><td class="r">${p.lf}:${p.la}</td><td class="r">${p.dec[0]}–${p.dec[1]}</td><td class="r">${p.dw}–${p.dg-p.dw}</td><td class="r">${dash(p.n180)}</td><td class="r">${dash(p.nhs)}</td><td class="r">${p.bf?p.bf.wert:'–'}</td><td class="r">${p.sg?p.sg.wert:'–'}</td><td class="small">${posTxt(p)||'–'}</td><td class="r">${p.n_m}</td></tr><tr class="pldet" id="${pfx}d${pi}" hidden><td colspan="13">${plDetail(p)}</td></tr>`).join('')}</tbody></table></div><p class="small mute" style="margin-top:4px">Auf einen Spieler tippen: alle Einzel, Doppel und Bestleistungen. 180/Highscores = Anzahl, Best. Finish = höchstes Finish, Shortgame = wenigste Darts. „–“ = keine bzw. nicht erfasst.</p>`;
+    h+=`<h3>Doppel</h3><div class="scroll"><table><thead><tr><th>Paarung</th><th class="r">Bilanz</th><th class="r">Ø</th><th class="r">Shortgame</th></tr></thead><tbody>${Q.map(q=>`<tr><td>${esc(q.n)}</td><td class="r">${q.w}–${q.l}</td><td class="r">${f1(q.avg)}</td><td class="r">${q.sg!=null?q.sg+' Darts':'–'}</td></tr>`).join('')||'<tr><td colspan="4" class="mute">Keine Doppel bekannt</td></tr>'}</tbody></table></div>`;
     h+=`<h3>Setzlisten oben</h3><p class="small mute" style="margin-top:-6px">Wer wo beginnt – hilft beim Vorausahnen.</p><div class="lu">${T.matches.filter(m=>m.e.some(Boolean)).map(m=>`<div class="luc"><b>${m.tag==='Heim'?'Heim':'Ausw.'}</b> · ${esc(teamLabel(m.opp))} <span style="float:right">${res(m.pts[0],m.pts[1])}</span>${m.datum?`<div class="small mute">${esc(fd(m.datum))}</div>`:''}<ol>${m.e.map(n=>`<li>${esc(n||'–')}</li>`).join('')}</ol><div class="small">D1 ${esc(m.d[0]||'–')}<br>D2 ${esc(m.d[1]||'–')}</div></div>`).join('')}</div>`;
   }
   return h;
@@ -120,12 +155,14 @@ $('#gTeam').addEventListener('change',e=>{gSel=e.target.value;store.set('dcbb-g'
 
 /* ---------- Spiele ---------- */
 function mTitle(M){const u='DCBB '+M.team;return M.ort==='Heim'?[u,M.opp]:[M.opp,u]}
+function fullTitle(M){const u=ourName(M.team);return M.ort==='Heim'?[u,M.opp]:[M.opp,u]}
 const todayISO=()=>{const t=new Date();return`${t.getFullYear()}-${String(t.getMonth()+1).padStart(2,'0')}-${String(t.getDate()).padStart(2,'0')}`};
 function renderSpiele(){
   const td=todayISO();
   const L=[...S.matches].sort((a,b)=>{const pa=(a.datum||'9')<td,pb=(b.datum||'9')<td;return pa-pb||(pa?(b.datum||'').localeCompare(a.datum||''):(a.datum||'9').localeCompare(b.datum||'9'))});
   const card=M=>{const[h,g]=mTitle(M),n=repsOf(M.opp),past=(M.datum||'9')<td;
-    return`<a class="mcard${past?' past':''}" href="#spiel-${esc(M.id)}"><div><b>${esc(h)} – ${esc(g)}</b><div class="small mute">${M.datum?esc(fd(M.datum))+' · ':''}${esc(M.liga||ligaOf(ourName(M.team))||'')}</div></div><div style="text-align:right"><span class="tag">${M.ort==='Heim'?'Heim':'Gast'}</span><div class="small mute" style="margin-top:4px">${n} Bericht${n==1?'':'e'}${M.einschaetzung?.text?' · Einschätzung':''}</div></div></a>`};
+    const[fh,fg]=fullTitle(M);
+    return`<a class="mcard${past?' past':''}" href="#spiel-${esc(M.id)}" aria-label="${esc(h)} gegen ${esc(g)}${M.datum?', '+esc(fd(M.datum)):''}">${teamBadge(fh)}<div class="mmid"><b>${M.datum?esc(fd(M.datum)):'Datum offen'}</b><div class="small mute">${esc(M.liga||ligaOf(ourName(M.team))||'')}</div><span class="tag">${M.ort==='Heim'?'Heimspiel':'Auswärts'}</span><div class="small mute">${n} Bericht${n==1?'':'e'}${M.einschaetzung?.text?' · Einschätzung':''}</div></div>${teamBadge(fg)}</a>`};
   const up=L.filter(M=>!((M.datum||'9')<td)),past=L.filter(M=>(M.datum||'9')<td);
   $('#sList').innerHTML=!L.length?'<p class="note">Noch kein Spiel angelegt.</p>':
     `${up.length?`<div class="mlist">${up.map(card).join('')}</div>`:'<p class="note">Keine anstehenden Spiele.</p>'}${past.length?`<div class="grp-h">Vergangen</div><div class="mlist">${past.map(card).join('')}</div>`:''}`;
@@ -248,7 +285,8 @@ function renderSpiel(id){
   C=club();OT=teamData(PM.opp);if(!P||P._id!==PM.id){loadPlan(PM);P._id=PM.id}
   const[h,g]=mTitle(PM);
   document.title=`${h} – ${g} · DCBB Teamcaptain`;
-  $('#mHead').innerHTML=`<div class="t">${esc(h)}<small>Heim</small></div><div class="vs">vs</div><div class="t g">${esc(g)}<small>Gast</small></div>`;
+  const[fh,fg]=fullTitle(PM);
+  $('#mHead').innerHTML=`<div class="side"><small>Heim</small>${teamBadge(fh,'big')}</div><div class="vs">vs</div><div class="side"><small>Gast</small>${teamBadge(fg,'big')}</div>`;
   $('#mMeta').textContent=[PM.datum?fd(PM.datum):'Datum offen',PM.liga||ligaOf(ourName(PM.team)),PM.ort==='Heim'?'Heimspiel':'Auswärtsspiel'].filter(Boolean).join(' · ');
   const E=PM.einschaetzung;
   $('#mText').innerHTML=(E?.text?`<div class="claude">${paras(E.text)}</div><p class="small mute" style="margin:12px 0 0">Stand: ${E.stand!=null?`${esc(E.stand)} Bericht${E.stand==1?'':'e'}`:''}${E.stand!=null&&E.at?' · ':''}${esc(E.at||'')}</p>`:`<p class="mute" style="margin:0">Die Einschätzung folgt, sobald die Gegnerberichte ausgewertet sind.</p>`);
@@ -341,6 +379,70 @@ $('#mPlan').addEventListener('change',e=>{const t=e.target;
   else if(t.dataset.g){const k=t.dataset.g,i=+t.dataset.i;P.US[k][i]=t.value;P.fix[k+(k==='up'?'':'_')+i]=!!t.value;renderPlan()}});
 $('#mPlan').addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.dataset.thnew)e.target.blur()});
 
+/* ---------- Duell-Rechner ---------- */
+let PLX=null; // Index aller Spieler aus allen Berichten (wird bei neuen Daten neu gebaut)
+function playerIndex(){
+  if(PLX)return PLX;const G={};
+  for(const r of S.reports)for(const s of['h','g']){
+    const team=s=='h'?r.heim:r.gast,ot=s=='h'?r.gast:r.heim,o=s=='h'?'g':'h',dt=r.datum||'';
+    const gp=n=>{const X=G[n]??={n,tm:{},e:[],bl:[]};const t=X.tm[team]??={c:new Set(),dt:''};t.c.add(r.id);if(dt>t.dt)t.dt=dt;return X};
+    (r.games||[]).forEach((g,i)=>{const me=g[s]||[],th=g[o]||[];if(!me.length)return;const lm=+g['l'+s]||0,lt=+g['l'+o]||0;
+      me.forEach(gp);
+      if(me.length==1)G[me[0]].e.push({w:lm>lt,lm,lt,a:g['a'+s],oa:g['a'+o],opp:th.join(' & '),dt,mt:team,ot,gi:i,rid:r.id})});
+    if(Array.isArray(r.best_seiten)&&r.best_seiten.includes(s))for(const b of(Array.isArray(r.best)?r.best:[])){if(!b||b.seite!==s)continue;
+      const sp=Array.isArray(b.spieler)?b.spieler:[];sp.forEach(n=>{const X=G[n];if(X)X.bl.push({art:b.art,wert:+b.wert,anz:+b.anzahl||1,dt,ot,sp,mate:sp.length>1?sp.filter(x=>x!==n).join(' & '):''})})}
+  }
+  for(const X of Object.values(G)){
+    const tl=Object.entries(X.tm).sort((a,b)=>b[1].c.size-a[1].c.size||b[1].dt.localeCompare(a[1].dt));X.team=tl[0]?.[0]||'';
+    const av=X.e.map(x=>x.a).filter(x=>x!=null);X.avg=mean(av);X.nA=av.length;X.w=X.e.filter(x=>x.w).length;X.l=X.e.length-X.w;
+    X.lf=X.e.reduce((a,x)=>a+x.lm,0);X.la=X.e.reduce((a,x)=>a+x.lt,0);Object.assign(X,bestStats(X.bl));
+    X.key=norm(X.n+' '+X.team);
+  }
+  return PLX=G;
+}
+const norm=t=>String(t).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/ß/g,'ss');
+let DU={a:'',b:''};try{DU={...DU,...JSON.parse(store.get('dcbb-duell')||'{}')}}catch(e){}
+const saveDU=()=>store.set('dcbb-duell',JSON.stringify({a:DU.a,b:DU.b}));
+function duSearch(q){const t=norm(q).split(/\s+/).filter(Boolean);if(!t.length)return[];
+  return Object.values(playerIndex()).filter(X=>t.every(w=>X.key.includes(w))).sort((a,b)=>(norm(a.n).startsWith(t[0])?0:1)-(norm(b.n).startsWith(t[0])?0:1)||a.n.localeCompare(b.n,'de')).slice(0,10)}
+function duPick(k){const X=playerIndex()[DU[k]],lbl=k==='a'?'Spieler 1':'Spieler 2';
+  if(X)return`<div class="pick"><span class="small mute">${lbl}</span><div class="picked">${logo(X.team,'sm')}<div><b>${esc(X.n)}</b><div class="small mute">${esc(X.team)}</div></div><button class="btn" data-duclear="${k}" aria-label="${lbl} ändern">Ändern</button></div></div>`;
+  return`<div class="pick"><label class="small mute" for="du-${k}">${lbl}</label><input id="du-${k}" type="search" data-duq="${k}" placeholder="Name tippen, z. B. „Reck“" autocomplete="off" autocapitalize="words" spellcheck="false" enterkeyhint="search"><div class="dures" id="dures-${k}" role="listbox"></div></div>`}
+function duResults(k,q){const box=$('#dures-'+k);if(!box)return;const L=duSearch(q);
+  box.innerHTML=q.trim()?(L.map(X=>`<button class="dur" data-dusel="${k}" data-n="${esc(X.n)}" role="option">${logo(X.team,'sm')}<span><b>${esc(X.n)}</b> · <span class="mute">${esc(X.team)}</span></span></button>`).join('')||'<p class="small mute" style="margin:6px 0">Kein Spieler gefunden.</p>'):''}
+function renderDuell(){
+  const A=playerIndex()[DU.a],B=playerIndex()[DU.b];
+  let h=`<div class="dupick">${duPick('a')}${duPick('b')}</div>`;
+  if(A&&B&&A.n===B.n)h+='<p class="note">Bitte zwei verschiedene Spieler wählen.</p>';
+  else if(A&&B){
+    const p=A.avg!=null&&B.avg!=null?pWin(A.avg,B.avg):null;
+    const warn=[A,B].filter(X=>X.avg!=null&&X.nA<3).map(X=>X.n);
+    h+=`<div class="card duel"><div class="duhead"><div>${logo(A.team)}<b>${esc(A.n)}</b><span class="small mute">${esc(A.team)}</span></div><div class="vs">vs</div><div>${logo(B.team)}<b>${esc(B.n)}</b><span class="small mute">${esc(B.team)}</span></div></div>`;
+    if(p==null)h+=`<p class="note">Keine Averages vorhanden${A.avg==null&&B.avg==null?'':' für '+esc((A.avg==null?A:B).n)} – keine Prognose möglich.</p>`;
+    else h+=`<p class="small mute" style="text-align:center;margin:10px 0 2px">Siegchance im Einzel (Best of 5)</p><div class="dupct"><b style="color:${p>=.55?'var(--green)':p<=.45?'var(--red)':'inherit'}">${pct(p)}</b><b style="color:${p<=.45?'var(--green)':p>=.55?'var(--red)':'inherit'}">${pct(1-p)}</b></div><div class="bar dubar"><i style="width:${Math.round(p*100)}%"></i></div>${warn.length?`<p class="note">Wenig Daten – Prognose unsicher (${warn.map(esc).join(', ')}: weniger als 3 Einzel mit Average).</p>`:''}`;
+    const row=(l,a,b)=>`<tr><td class="r">${a}</td><th>${l}</th><td>${b}</td></tr>`;
+    const fin=X=>X.bf?`${X.bf.wert} <span class="small mute">(${esc(X.bf.art)})</span>`:'–',sg=X=>X.sg?`${X.sg.wert} Darts`:'–';
+    h+=`<div class="scroll"><table class="dutab"><tbody>
+      ${row('Ø Einzel',`<b class="num">${f1(A.avg)}</b>`,`<b class="num">${f1(B.avg)}</b>`)}
+      ${row('Einzel S–N',`${A.w}–${A.l}`,`${B.w}–${B.l}`)}
+      ${row('Legs',`${A.lf}:${A.la}`,`${B.lf}:${B.la}`)}
+      ${row('Einzel mit Average',A.nA,B.nA)}
+      ${row('180er',dash(A.n180),dash(B.n180))}
+      ${row('Bestes Finish',fin(A),fin(B))}
+      ${row('Bestes Shortgame',sg(A),sg(B))}
+      </tbody></table></div><p class="small mute">Bestleistungen nur aus Spielen, in denen sie erfasst sind. Siegchance wie in der Setzliste: aus dem Average-Unterschied.</p>`;
+    const dd=A.e.filter(x=>x.opp===B.n).sort((x,y)=>(x.dt||'').localeCompare(y.dt||''));
+    h+=`<h3>Direkte Duelle</h3>`+(dd.length?`<div class="scroll"><table><thead><tr><th>Datum · Teams</th><th class="r">Legs</th><th class="r">Ø ${esc(short(A.n))}</th><th class="r">Ø ${esc(short(B.n))}</th></tr></thead><tbody>${dd.map(x=>`<tr><td class="small">${x.dt?esc(fd(x.dt)):'Datum unbekannt'}<div class="mute">${esc(x.mt)} – ${esc(x.ot)}</div></td><td class="r">${res(x.lm,x.lt)}</td><td class="r">${f1(x.a)}</td><td class="r">${f1(x.oa)}</td></tr>`).join('')}</tbody></table></div>`:'<p class="small mute">Die beiden haben laut Spielberichten noch nicht im Einzel gegeneinander gespielt.</p>')+'</div>';
+  }else h+='<p class="small mute">Zwei Spieler auswählen – dann erscheint die Siegchance im Einzel.</p>';
+  $('#duOut').innerHTML=h;
+}
+$('#duOut').addEventListener('input',e=>{const k=e.target.dataset.duq;if(k)duResults(k,e.target.value)});
+$('#duOut').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+  if(b.dataset.dusel){DU[b.dataset.dusel]=b.dataset.n;saveDU();renderDuell();const nx=$('[data-duq]');if(nx&&b.dataset.dusel==='a')nx.focus()}
+  else if(b.dataset.duclear){const k=b.dataset.duclear;DU[k]='';saveDU();renderDuell();$('#du-'+k)?.focus()}});
+document.addEventListener('click',e=>{const a=e.target.closest('[data-duel]');if(!a)return;const n=a.dataset.duel;
+  if(DU.a&&!DU.b&&DU.a!==n)DU.b=n;else if(DU.a!==n){DU.a=n;if(DU.b===n)DU.b=''}saveDU()});
+
 /* ---------- Datenstand (Prüfansicht) ---------- */
 function checkReport(r){const e=[];
   if(!r.heim||!r.gast)e.push('Heim oder Gast fehlt');
@@ -367,14 +469,14 @@ function renderDaten(){
 }
 
 /* ---------- Routing ---------- */
-function view(){const h=location.hash.slice(1);if(h.startsWith('spiel-')||h.startsWith('m-'))return'spiel';if(h==='gegner')return'mannschaften';return['spiele','mannschaften','daten'].includes(h)?h:'spiele'}
+function view(){const h=location.hash.slice(1);if(h.startsWith('spiel-')||h.startsWith('m-'))return'spiel';if(h==='gegner')return'mannschaften';return['spiele','mannschaften','duell','daten'].includes(h)?h:'spiele'}
 let lastMatch='';
-function render(){const v=view();['spiele','mannschaften','spiel','daten'].forEach(x=>$('#v-'+x).hidden=x!==v);
+function render(){const v=view();['spiele','mannschaften','duell','spiel','daten'].forEach(x=>$('#v-'+x).hidden=x!==v);
   document.querySelectorAll('nav a').forEach(a=>{const on=a.hash==='#'+v||(v==='spiel'&&a.hash==='#spiele');if(on)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
   if(v!=='spiel')document.title='DCBB Teamcaptain';
   if(!S.loaded)return;
   C=club();
-  if(v==='spiele')renderSpiele();else if(v==='mannschaften')renderMannschaften();else if(v==='daten')renderDaten();
+  if(v==='spiele')renderSpiele();else if(v==='mannschaften')renderMannschaften();else if(v==='daten')renderDaten();else if(v==='duell')renderDuell();
   else{const h=location.hash.slice(1);if(h.startsWith('spiel-'))lastMatch=h.slice(6);renderSpiel(lastMatch)}}
 document.querySelector('.sub').addEventListener('click',e=>{const a=e.target.closest('a');if(!a)return;e.preventDefault();document.getElementById(a.hash.slice(1))?.scrollIntoView({behavior:'smooth'})});
 addEventListener('hashchange',()=>{const h=location.hash;if(h.startsWith('#m-')){document.getElementById(h.slice(1))?.scrollIntoView({behavior:'smooth'});return}render();scrollTo(0,0)});
@@ -393,7 +495,7 @@ async function load(){
     S.kader={teams:{A:[],B:[],C:[],D:[],...(kad.teams||{})},fest:kad.fest||{}};S.kaderOk=true;S.meta=meta||{};
     st.textContent=`${S.reports.length} Spielberichte · ${S.matches.length} Spiele · Datenstand ${fd(S.meta.stand)||'–'}${cached?' · offline (letzter gespeicherter Stand)':''}`;
     st.classList.toggle('off',cached);
-    const changed=sig!==lastSig;lastSig=sig;S.loaded=true;
+    const changed=sig!==lastSig;lastSig=sig;S.loaded=true;if(changed)PLX=null;
     const busy=document.activeElement?.matches?.('input,select,textarea');
     if(changed&&!busy)render();
   }catch(e){
@@ -418,5 +520,5 @@ else{$('#gate').hidden=false;setTimeout(()=>$('#gCode').focus(),50);
 if('serviceWorker' in navigator&&location.protocol!=='file:')addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
 
 // Für Tests (Abgleich mit dem Prototyp)
-window.DCBB={S,teamData,club,pWin,dist};
+window.DCBB={S,teamData,club,pWin,dist,playerIndex};
 })();

@@ -13,6 +13,15 @@ Beim ersten Öffnen fragt die App nach dem **Zugangscode** (bekommst du von Marc
 
 Die Setzlisten-Planung wird nur **auf dem eigenen Handy** gespeichert. Die gemeinsamen Daten ändert nur Marco.
 
+## Bereiche
+
+- **Spiele:** anstehende und vergangene Spiele mit beiden Vereinslogos. Ein Tipp auf ein Spiel öffnet Einschätzung, Vergleich und Setzliste.
+- **Mannschaften:** Kennzahlen, Bestleistungen (180er, Highscores, Finishes, Shortgames), Spieler mit aufklappbaren Details, Doppel und Setzlisten.
+- **Duell:** zwei beliebige Spieler vergleichen. Zeigt die Siegchance im Einzel (dasselbe Modell wie in der Setzliste), Kennzahlen und direkte Duelle.
+
+Logos: `data/meta.json` → `logos` ordnet dem **Vereinsnamen** (Teamname ohne Buchstaben am Ende) eine Datei in `data/logos/` zu. Fehlt ein Logo, zeigt die App die Initialen.
+Bestleistungen: `best` und `best_seiten` je Bericht (siehe `data/DATENPFLEGE.md`). Sie werden nur angezeigt und fließen nicht in Prognosen ein.
+
 ## Aufbau
 
 ```
