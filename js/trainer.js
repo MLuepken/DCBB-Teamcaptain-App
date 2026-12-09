@@ -105,16 +105,12 @@ function why(n,ev,mine,best){
   }return[]}
 function fbHTML(){
   const n=cur(),ev=G.ev,rec=CK.isBogey(n)?[]:CK.recommended(n),best=rec[0],mine=ev.route;
-  const mineTxt=ev.reason==='bogey-ok'||ev.reason==='kein-bogey'?'Bogey':pathTxt(G.darts);
   const sameAsRec=mine&&rec.some(x=>x.ids.join()===mine.ids.join());
   const recTxt=CK.isBogey(n)?'<b>Bogey</b>':rec.map((x,k)=>`<span class="${k?'':'ct-r1'}">${esc(x.path.map(CK.label).join(' · '))}</span>`).join('<span class="mute"> oder </span>');
   const reasons=why(n,ev,mine,best).map(t=>`<li>${esc(t)}</li>`).join('');
   const tip=best?CK.missTip(n,best):'';
   return`<div class="ct-fb" aria-live="polite">
-    <div class="ct-rows">
-      <div><span class="mute small">Dein Weg</span><b>${esc(mineTxt)}</b></div>
-      <div><span class="mute small">${sameAsRec?'Empfohlen (auch gut)':'Empfohlen'}</span><span>${recTxt}</span></div>
-    </div>
+    <div class="ct-rec"><span class="mute small">${sameAsRec?'Empfohlen (dein Weg ist dabei)':'Empfohlen'}</span><span>${recTxt}</span></div>
     ${reasons?`<ul class="ct-why">${reasons}</ul>`:''}
     ${tip?`<p class="ct-tip"><b>Fehlwurf-Tipp:</b> ${esc(tip)}</p>`:''}
   </div>`;
@@ -136,20 +132,23 @@ function drawSettings(){
 }
 function drawPlay(){
   const n=cur(),done=G.state==='fertig';
-  let rest=n;G.darts.forEach(id=>rest-=CK.field(id).v);
   const head=done?(()=>{const ev=G.ev,r=G.slow?['Zu langsam','bad']:RATING[ev.result];
       return`<div class="ct-res ${r[1]}"><b>${r[0]}</b>${G.slow?`<span>${ev.result==='richtig'?'Richtiger Weg – aber zu langsam':'Und: '+RATING[ev.result][0]}</span>`:''}</div>
         <button type="button" class="btn pri ct-big" id="ctNext">${G.i+1>=ROUND?'Zum Ergebnis':'Weiter'}</button>`})()
-    :`<div class="ct-num"><span class="mute small">Zahl ${G.i+1} von ${ROUND}</span><b>${G.darts.length?rest:n}</b>${G.darts.length?`<span class="mute small">von ${n}</span>`:''}</div>
+    :`<div class="ct-num"><span class="mute small">Zahl ${G.i+1} von ${ROUND}</span><b>${n}</b></div>
       ${G.slow?'<div class="ct-slow">Zu langsam</div>':''}`;
   const chips=[0,1,2].map(k=>`<span class="ct-dart${G.darts[k]?'':' e'}">${G.darts[k]?esc(lab(G.darts[k])):'–'}</span>`).join('');
-  const restTxt=`Rest ${rest}`;
-  $('#ctOut').innerHTML=`
+  /* Kein Rest-Hinweis während der Zahl: Den Rest rechnet man im Kopf. */
+  $('#ctOut').innerHTML=done?`
   <div class="ct-top">${head}</div>
-  <div class="ct-time${done?' stop':''}${G.slow?' over':''}"><i id="ctBar" style="transform:scaleX(${done?0:Math.max(0,1-elapsed()/(G.sec*1000)).toFixed(4)})"></i></div>
-  <div class="ct-board${done?' done':''}">${boardSVG()}</div>
-  <div class="ct-darts">${chips}<span class="ct-rest">${restTxt}</span></div>
-  ${done?fbHTML():`<div class="row ct-btns"><button type="button" class="btn" id="ctBack"${G.darts.length?'':' disabled'}>← Zurück</button><button type="button" class="btn" id="ctBogey">Bogey</button></div>`}`;
+  ${fbHTML()}
+  <div class="ct-darts"><span class="mute small">Dein Weg</span>${G.ev.reason==='bogey-ok'||G.ev.reason==='kein-bogey'?'<span class="ct-dart">Bogey</span>':chips}</div>
+  <div class="ct-board done">${boardSVG()}</div>`:`
+  <div class="ct-top">${head}</div>
+  <div class="ct-time${G.slow?' over':''}"><i id="ctBar" style="transform:scaleX(${Math.max(0,1-elapsed()/(G.sec*1000)).toFixed(4)})"></i></div>
+  <div class="ct-board">${boardSVG()}</div>
+  <div class="ct-darts">${chips}</div>
+  <div class="row ct-btns"><button type="button" class="btn" id="ctBack"${G.darts.length?'':' disabled'}>← Zurück</button><button type="button" class="btn" id="ctBogey">Bogey</button></div>`;
   const svg=$('#ctBoard');svg.addEventListener('pointerdown',onBoard);
   drawDots();
   if(done){const rec=CK.isBogey(n)?null:CK.recommended(n)[0];drawMarks(rec)}
@@ -171,7 +170,7 @@ function drawDone(){
   <div class="ct-tw"><table class="ct-tab"><thead><tr><th>Zahl</th><th>Dein Weg</th><th>Empfohlen</th><th>Bewertung</th></tr></thead><tbody>${rows}</tbody></table></div>
   <div class="row" style="margin-top:16px;gap:10px"><button type="button" class="btn pri ct-big" id="ctAgain">Neue Runde</button><button type="button" class="btn" id="ctSettings">Einstellungen</button></div>`;
 }
-function draw(){if(mode==='set')drawSettings();else if(mode==='play')drawPlay();else drawDone()}
+function draw(){$('#v-checkout').classList.toggle('playing',mode==='play');if(mode==='set')drawSettings();else if(mode==='play')drawPlay();else drawDone()}
 
 /* ---------- Klicks (einmal am Container) ---------- */
 function onClick(e){const t=e.target.closest('button');if(!t)return;

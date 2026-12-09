@@ -127,9 +127,9 @@ function missTip(n,route){
 }
 
 /* ---------- Board-Geometrie (Einheiten des SVG, Mittelpunkt 0/0) ----------
-   Bewusst breite Doppel- und Triple-Ringe zum sicheren Tippen. */
+   Alle vier Ringe (Single innen, Triple, Single außen, Doppel) gleich breit – gut zu treffen und nicht verwirrend. */
 const ORDER=[20,1,18,4,13,6,10,15,2,17,3,19,7,16,8,11,14,9,12,5];
-const RING={bull:24,outerBull:46,triIn:90,triOut:140,dblIn:148,dblOut:198,num:209,view:220};
+const RING={bull:20,outerBull:40,triIn:80,triOut:120,dblIn:160,dblOut:200,num:211,view:222}; // Single, Triple, Single, Doppel: alle 40 breit
 function hit(x,y){
   const r=Math.hypot(x,y);
   if(r<=RING.bull)return'D25';
