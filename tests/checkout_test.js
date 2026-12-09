@@ -19,6 +19,11 @@ for(const [n,p] of Object.entries(cases)){const e=C.evaluate(+n,ids(p),false);ok
 /* Start auf 25/Bull ist grundsätzlich in Ordnung */
 for(const [n,p] of Object.entries({132:'Bull Bull D16',92:'25 T17 D8',107:'25 Bull D16',134:'Bull T20 D12'})){const e=C.evaluate(+n,ids(p),false);ok(e.result==='richtig',`Bull-Start ${n}: ${p} → ${e.result}`)}
 ok(C.evaluate(132,ids('T20 T16 D12'),false).result==='richtig','132 T20 T16 D12');
+/* Sicherheit nach Single-Fehlwurf (Marco): 90 über T20, 88 über T20 oder T18 */
+const rate=(n,p)=>C.evaluate(n,ids(p),false).result;
+ok(rate(90,'T20 D15')==='richtig'&&rate(90,'T18 D18')==='schwach','90: T20 D15 richtig, T18 D18 schwach');
+ok(rate(88,'T20 D14')==='richtig'&&rate(88,'T18 D17')==='richtig'&&rate(88,'T16 D20')==='schwach','88: T20 D14 / T18 D17 richtig, T16 D20 schwach');
+ok(C.recommended(90)[0].ids.join()==='T20,D15'&&C.recommended(88)[0].ids.join()==='T20,D14','Empfehlung 90/88');
 for(const n of bog){ok(C.evaluate(n,[],true).result==='richtig','Bogey-Knopf '+n);ok(C.evaluate(n,ids('T20 T20 T20'),false).result==='falsch','Bogey geworfen '+n)}
 ok(C.evaluate(100,[],true).result==='falsch','Bogey-Knopf bei 100');
 
