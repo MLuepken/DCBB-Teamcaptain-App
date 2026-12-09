@@ -892,6 +892,14 @@
   "gast": "SV Mehrenkamp B",
   "liga": "Bezirksklasse",
   "datum": "",
+  "best_seiten": ["h", "g"],
+  "best": [
+   {"seite": "h", "spieler": ["Dennis Oltmanns"], "art": "Highscore", "wert": 180, "anzahl": 1},
+   {"seite": "h", "spieler": ["Dennis Oltmanns"], "art": "Shortgame", "wert": 17, "anzahl": 1},
+   {"seite": "h", "spieler": ["Kai Frederichs"], "art": "Shortgame", "wert": 18, "anzahl": 1},
+   {"seite": "h", "spieler": ["Sven Dreesmann"], "art": "Shortgame", "wert": 17, "anzahl": 1},
+   {"seite": "g", "spieler": ["Thomas Schwikart"], "art": "Highscore", "wert": 180, "anzahl": 1}
+  ],
   "games": [
    {"h": ["Dennis Oltmanns"], "g": ["Thomas Schwikart"], "lh": 3, "lg": 2, "ah": 55.3, "ag": 57.7},
    {"h": ["Kevin Schulte"], "g": ["Nino Janssen"], "lh": 3, "lg": 0, "ah": 59.3, "ag": 50.8},
@@ -912,6 +920,13 @@
   "gast": "SV Mehrenkamp B",
   "liga": "Bezirksklasse",
   "datum": "",
+  "best_seiten": ["h", "g"],
+  "best": [
+   {"seite": "g", "spieler": ["Marcel Meinking"], "art": "Highscore", "wert": 180, "anzahl": 1},
+   {"seite": "g", "spieler": ["Marcel Meinking"], "art": "Highscore", "wert": 180, "anzahl": 1},
+   {"seite": "g", "spieler": ["Nino Janssen"], "art": "Highfinish", "wert": 120, "anzahl": 1},
+   {"seite": "g", "spieler": ["Thomas Schwikart"], "art": "Highscore", "wert": 180, "anzahl": 1}
+  ],
   "games": [
    {"h": ["Bernd Jansen"], "g": ["Nino Janssen"], "lh": 0, "lg": 3, "ah": 53.4, "ag": 54.3},
    {"h": ["Manfred Koers"], "g": ["Thomas Schwikart"], "lh": 1, "lg": 3, "ah": 49.6, "ag": 52.2},
@@ -932,6 +947,16 @@
   "gast": "SV Polle A",
   "liga": "Bezirksklasse",
   "datum": "",
+  "best_seiten": ["h", "g"],
+  "best": [
+   {"seite": "h", "spieler": ["Kevin Blömer"], "art": "Highscore", "wert": 180, "anzahl": 2},
+   {"seite": "g", "spieler": ["Arne Breer"], "art": "Shortgame", "wert": 18, "anzahl": 1},
+   {"seite": "g", "spieler": ["Christian Gembolis"], "art": "Highfinish", "wert": 116, "anzahl": 1},
+   {"seite": "g", "spieler": ["Christian Gembolis"], "art": "Highscore", "wert": 180, "anzahl": 1},
+   {"seite": "g", "spieler": ["Christian Gembolis"], "art": "Highscore", "wert": 180, "anzahl": 1},
+   {"seite": "g", "spieler": ["Christian Gembolis"], "art": "Shortgame", "wert": 15, "anzahl": 1},
+   {"seite": "g", "spieler": ["Niklas Book"], "art": "Highfinish", "wert": 138, "anzahl": 1}
+  ],
   "games": [
    {"h": ["Kevin Blömer"], "g": ["Arne Breer"], "lh": 1, "lg": 3, "ah": 44.1, "ag": 48.0},
    {"h": ["Pascal Tepe"], "g": ["Niklas Book"], "lh": 0, "lg": 3, "ah": 55.1, "ag": 60.1},
@@ -952,6 +977,8 @@
   "gast": "Emsland-Darts A",
   "liga": "Bezirksklasse",
   "datum": "",
+  "best_seiten": ["h", "g"],
+  "best": [],
   "games": [
    {"h": ["Thomas Schwikart"], "g": ["Tobias Bünnemeyer"], "lh": 3, "lg": 2, "ah": 48.9, "ag": 46.2},
    {"h": ["Pascal Tepe"], "g": ["Zsolt Gajda"], "lh": 3, "lg": 0, "ah": 57.8, "ag": 43.2},
@@ -972,6 +999,12 @@
   "gast": "SV Mehrenkamp B",
   "liga": "Bezirksklasse",
   "datum": "",
+  "best_seiten": ["h", "g"],
+  "best": [
+   {"seite": "g", "spieler": ["Marcel Meinking"], "art": "Bullfinish", "wert": 55, "anzahl": 1},
+   {"seite": "g", "spieler": ["Pascal Tepe"], "art": "Bullfinish", "wert": 60, "anzahl": 1},
+   {"seite": "h", "spieler": ["Elias Schönsee"], "art": "Highfinish", "wert": 100, "anzahl": 1}
+  ],
   "games": [
    {"h": ["Tim Becker"], "g": ["Marcel Meinking"], "lh": 3, "lg": 2, "ah": 47.7, "ag": 48.3},
    {"h": ["Jonas Vehn"], "g": ["Pascal Tepe"], "lh": 2, "lg": 3, "ah": 46.2, "ag": 52.4},
@@ -1019,6 +1052,12 @@
   "gast": "BW Lorup A",
   "liga": "Bezirksklasse",
   "datum": "",
+  "best_seiten": ["h", "g"],
+  "best": [
+   {"seite": "g", "spieler": ["Hendrik Bruns"], "art": "Shortgame", "wert": 16, "anzahl": 1},
+   {"seite": "h", "spieler": ["Thomas Schwikart"], "art": "Bullfinish", "wert": 90, "anzahl": 1},
+   {"seite": "h", "spieler": ["Thomas Schwikart", "Nino Janssen"], "art": "Shortgame Doppel", "wert": 18, "anzahl": 1}
+  ],
   "games": [
    {"h": ["Pascal Tepe"], "g": ["Hendrik Bruns"], "lh": 0, "lg": 3, "ah": 48.0, "ag": 61.8},
    {"h": ["Sven Eric Kaemena"], "g": ["Michael Jansen"], "lh": 0, "lg": 3, "ah": 56.1, "ag": 59.3},
@@ -1039,6 +1078,17 @@
   "gast": "TuS Weene Dart C",
   "liga": "Bezirksklasse",
   "datum": "",
+  "best_seiten": ["h", "g"],
+  "best": [
+   {"seite": "h", "spieler": ["Arne Breer"], "art": "Highfinish", "wert": 115, "anzahl": 1},
+   {"seite": "h", "spieler": ["Christian Gembolis"], "art": "Highscore", "wert": 180, "anzahl": 1},
+   {"seite": "h", "spieler": ["Melvin Struckmann"], "art": "Highscore", "wert": 180, "anzahl": 1},
+   {"seite": "h", "spieler": ["Melvin Struckmann"], "art": "Shortgame", "wert": 15, "anzahl": 1},
+   {"seite": "h", "spieler": ["Niklas Book"], "art": "Shortgame", "wert": 18, "anzahl": 1},
+   {"seite": "h", "spieler": ["Niklas Book"], "art": "Shortgame", "wert": 15, "anzahl": 1},
+   {"seite": "g", "spieler": ["Tim Becker"], "art": "Highfinish", "wert": 120, "anzahl": 1},
+   {"seite": "g", "spieler": ["Tim Becker"], "art": "Highscore", "wert": 180, "anzahl": 1}
+  ],
   "games": [
    {"h": ["Arne Breer"], "g": ["Tim Becker"], "lh": 3, "lg": 0, "ah": 55.7, "ag": 49.8},
    {"h": ["Niklas Book"], "g": ["Elias Schönsee"], "lh": 3, "lg": 1, "ah": 61.0, "ag": 55.5},
@@ -1059,6 +1109,13 @@
   "gast": "SV Esterwegen A",
   "liga": "Bezirksklasse",
   "datum": "",
+  "best_seiten": ["h", "g"],
+  "best": [
+   {"seite": "g", "spieler": ["Willi Thomes"], "art": "Highfinish", "wert": 120, "anzahl": 1},
+   {"seite": "g", "spieler": ["Willi Thomes"], "art": "Highscore", "wert": 180, "anzahl": 1},
+   {"seite": "h", "spieler": ["Christian Gembolis"], "art": "Bullfinish", "wert": 121, "anzahl": 1},
+   {"seite": "h", "spieler": ["Christian Gembolis"], "art": "Highfinish", "wert": 121, "anzahl": 1}
+  ],
   "games": [
    {"h": ["Timo Book"], "g": ["Willi Thomes"], "lh": 1, "lg": 3, "ah": 43.3, "ag": 47.7},
    {"h": ["Niklas Book"], "g": ["Manfred Koers"], "lh": 3, "lg": 0, "ah": 54.3, "ag": 41.6},
@@ -1108,6 +1165,16 @@
   "gast": "SV Olympia Laxten C",
   "liga": "Bezirksklasse",
   "datum": "",
+  "best_seiten": ["h", "g"],
+  "best": [
+   {"seite": "g", "spieler": ["Andreas Hüsken"], "art": "Highscore", "wert": 171, "anzahl": 1},
+   {"seite": "g", "spieler": ["Andreas Hüsken"], "art": "Highscore", "wert": 171, "anzahl": 1},
+   {"seite": "g", "spieler": ["Andreas Hüsken", "Sebastian Günnemann"], "art": "Shortgame Doppel", "wert": 17, "anzahl": 1},
+   {"seite": "g", "spieler": ["Pascal Pollmann"], "art": "Highfinish", "wert": 104, "anzahl": 1},
+   {"seite": "h", "spieler": ["Arne Breer"], "art": "Highfinish", "wert": 110, "anzahl": 1},
+   {"seite": "h", "spieler": ["Niklas Book"], "art": "Highscore", "wert": 180, "anzahl": 1},
+   {"seite": "h", "spieler": ["Niklas Book"], "art": "Shortgame", "wert": 17, "anzahl": 1}
+  ],
   "games": [
    {"h": ["Arne Breer"], "g": ["Pascal Pollmann"], "lh": 0, "lg": 3, "ah": 50.8, "ag": 54.3},
    {"h": ["Niklas Book"], "g": ["Claudius Theilen"], "lh": 3, "lg": 0, "ah": 62.6, "ag": 55.1},
@@ -1128,6 +1195,16 @@
   "gast": "DC Holterdiepolter A",
   "liga": "Bezirksklasse",
   "datum": "",
+  "best_seiten": ["h", "g"],
+  "best": [
+   {"seite": "g", "spieler": ["Dennis Oltmanns"], "art": "Bullfinish", "wert": 84, "anzahl": 1},
+   {"seite": "g", "spieler": ["Kevin Schulte"], "art": "Highscore", "wert": 180, "anzahl": 1},
+   {"seite": "h", "spieler": ["Arne Breer"], "art": "Highscore", "wert": 180, "anzahl": 2},
+   {"seite": "h", "spieler": ["Christian Gembolis"], "art": "Highscore", "wert": 180, "anzahl": 1},
+   {"seite": "h", "spieler": ["Christian Gembolis"], "art": "Highscore", "wert": 180, "anzahl": 1},
+   {"seite": "h", "spieler": ["Christian Gembolis"], "art": "Highscore", "wert": 177, "anzahl": 1},
+   {"seite": "h", "spieler": ["Melvin Struckmann"], "art": "Shortgame", "wert": 16, "anzahl": 1}
+  ],
   "games": [
    {"h": ["Niklas Book"], "g": ["Dennis Oltmanns"], "lh": 1, "lg": 3, "ah": 55.3, "ag": 57.9},
    {"h": ["Christian Gembolis"], "g": ["Kevin Schulte"], "lh": 1, "lg": 3, "ah": 61.5, "ag": 64.2},
@@ -1148,6 +1225,12 @@
   "gast": "SV Polle A",
   "liga": "Bezirksklasse",
   "datum": "",
+  "best_seiten": ["h", "g"],
+  "best": [
+   {"seite": "h", "spieler": ["Matthias Grottke"], "art": "Highfinish", "wert": 100, "anzahl": 1},
+   {"seite": "g", "spieler": ["Niklas Book"], "art": "Highscore", "wert": 180, "anzahl": 1},
+   {"seite": "g", "spieler": ["Florian Großmann"], "art": "Highscore", "wert": 180, "anzahl": 1}
+  ],
   "games": [
    {"h": ["Owen Janzen"], "g": ["Niklas Book"], "lh": 2, "lg": 3, "ah": 50.3, "ag": 52.4},
    {"h": ["Tobias Bünnemeyer"], "g": ["Christian Gembolis"], "lh": 1, "lg": 3, "ah": 48.3, "ag": 54.1},
@@ -1168,6 +1251,16 @@
   "gast": "SV Eiche Wehm X Darts im Emsland B",
   "liga": "Kreisklasse",
   "datum": "",
+  "best_seiten": ["h", "g"],
+  "best": [
+   {"seite": "g", "spieler": ["Fabian Walter"], "art": "Shortgame", "wert": 17, "anzahl": 1},
+   {"seite": "g", "spieler": ["Felix Thien"], "art": "Shortgame", "wert": 18, "anzahl": 1},
+   {"seite": "h", "spieler": ["Christoph Brinkhaus"], "art": "Shortgame", "wert": 17, "anzahl": 1},
+   {"seite": "h", "spieler": ["Christoph Brinkhaus"], "art": "Highfinish", "wert": 100, "anzahl": 1},
+   {"seite": "h", "spieler": ["Christoph Brinkhaus"], "art": "Highscore", "wert": 180, "anzahl": 1},
+   {"seite": "h", "spieler": ["Christoph Brinkhaus", "Tobias Baaske"], "art": "Shortgame Doppel", "wert": 18, "anzahl": 1},
+   {"seite": "h", "spieler": ["Marcel Davids"], "art": "Highscore", "wert": 180, "anzahl": 1}
+  ],
   "games": [
    {"h": ["Christoph Brinkhaus"], "g": ["Luca Schwarte"], "lh": 3, "lg": 0, "ah": 68.3, "ag": 46.4},
    {"h": ["Tobias Baaske"], "g": ["Nico Telkmann"], "lh": 3, "lg": 1, "ah": 64.3, "ag": 54.3},
@@ -1188,6 +1281,10 @@
   "gast": "Viktoria Darters A",
   "liga": "Kreisklasse",
   "datum": "",
+  "best_seiten": ["h", "g"],
+  "best": [
+   {"seite": "g", "spieler": ["Marcel Davids"], "art": "Highscore", "wert": 180, "anzahl": 1}
+  ],
   "games": [
    {"h": ["Andre Bonk"], "g": ["Andre Bussmann"], "lh": 3, "lg": 0, "ah": null, "ag": null},
    {"h": ["Steffen Brauer"], "g": ["Marcel Davids"], "lh": 0, "lg": 3, "ah": null, "ag": null},
@@ -1208,6 +1305,10 @@
   "gast": "SV Frisia Vrees B",
   "liga": "Kreisklasse",
   "datum": "",
+  "best_seiten": ["h", "g"],
+  "best": [
+   {"seite": "h", "spieler": ["Jan Albrecht"], "art": "Highfinish", "wert": 116, "anzahl": 1}
+  ],
   "games": [
    {"h": ["Jan Albrecht"], "g": ["Marius Kock"], "lh": 3, "lg": 2, "ah": 43.9, "ag": 43.8},
    {"h": ["Dennis Reck"], "g": ["Tim Petersen"], "lh": 3, "lg": 0, "ah": 45.1, "ag": 44.8},
@@ -1228,8 +1329,10 @@
   "gast": "SV Esterwegen B",
   "liga": "Kreisklasse",
   "datum": "",
-  "best_seiten": ["g"],
-  "best": [],
+  "best_seiten": ["h", "g"],
+  "best": [
+   {"seite": "h", "spieler": ["Mario Bloem"], "art": "Highscore", "wert": 180, "anzahl": 1}
+  ],
   "games": [
    {"h": ["Jan Albrecht"], "g": ["Andreas Wilpert"], "lh": 3, "lg": 0, "ah": 39.2, "ag": 39.4},
    {"h": ["Andre Bussmann"], "g": ["Leon Gebken"], "lh": 3, "lg": 1, "ah": 45.5, "ag": 41.0},
@@ -1250,6 +1353,14 @@
   "gast": "Heidjer DC A",
   "liga": "Kreisklasse",
   "datum": "",
+  "best_seiten": ["h", "g"],
+  "best": [
+   {"seite": "g", "spieler": ["Markus Müller"], "art": "Highscore", "wert": 180, "anzahl": 1},
+   {"seite": "g", "spieler": ["Markus Müller"], "art": "Highfinish", "wert": 103, "anzahl": 1},
+   {"seite": "h", "spieler": ["Christoph Brinkhaus"], "art": "Shortgame", "wert": 17, "anzahl": 1},
+   {"seite": "h", "spieler": ["Dennis Reck"], "art": "Highscore", "wert": 180, "anzahl": 1},
+   {"seite": "h", "spieler": ["Jan Albrecht"], "art": "Bullfinish", "wert": 74, "anzahl": 1}
+  ],
   "games": [
    {"h": ["Marcel Davids"], "g": ["Ilias Schlötel"], "lh": 2, "lg": 3, "ah": 55.2, "ag": 58.6},
    {"h": ["Andre Bussmann"], "g": ["Florian Flieger"], "lh": 3, "lg": 0, "ah": 53.0, "ag": 48.9},
