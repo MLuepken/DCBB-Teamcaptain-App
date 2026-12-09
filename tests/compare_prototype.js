@@ -5,7 +5,7 @@ const [NEW, PROTO] = process.argv.slice(2);
 if (!NEW || !PROTO) { console.error('Aufruf: node tests/compare_prototype.js <neu> <prototyp>'); process.exit(2); }
 
 // Zugangscode für die neue App vorab als eingegeben markieren
-const CODE_HASH = '8e1f94bdfdee3bfd79a80be7122ec0f21cbd781665ba318cd909c80f84bc7bf7';
+const CODE_HASH = '0f1cce08dc9fd1d32f4f7a766f285bd0e1b998cc2b24fafcee9590a4638f5efb';
 const unlock = p => p.addInitScript(h => localStorage.setItem('dcbb-code', h), CODE_HASH);
 const blank = () => ({ up: ['', '', '', ''], lo: ['', '', '', ''], d1: ['', ''], d2: ['', ''], d1lo: ['', ''], d2lo: ['', ''] });
 

@@ -512,7 +512,7 @@ document.addEventListener('visibilitychange',()=>{if(document.visibilityState===
 /* ---------- Zugangscode ----------
    Einfache Sperre gegen zufällige Besucher – kein echter Schutz (die Daten-Dateien sind öffentlich abrufbar).
    Gespeichert ist nur der SHA-256-Hash des Codes. Code ändern: neuen Hash eintragen (siehe README). */
-const CODE_HASH='8e1f94bdfdee3bfd79a80be7122ec0f21cbd781665ba318cd909c80f84bc7bf7';
+const CODE_HASH='0f1cce08dc9fd1d32f4f7a766f285bd0e1b998cc2b24fafcee9590a4638f5efb';
 async function sha(t){const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(t));return[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('')}
 function unlock(){document.body.classList.remove('locked');$('#gate').hidden=true;render();load()}
 if(store.get('dcbb-code')===CODE_HASH)unlock();
