@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>DCBB Teamcaptain</title>
+<title>DC.BB.NBG</title>
 <meta name="description" content="Setzlisten-Planung und Gegner-Einschätzung für die Teamcaptains der DC Board Bros NBG">
 <meta name="theme-color" content="#0d0f12">
 <meta name="robots" content="noindex, nofollow">
@@ -18,12 +18,13 @@
 <header>
   <div class="top">
     <img src="img/logo_w.png" alt="DC Board Bros NBG" width="150" height="40">
-    <div class="who">Teamcaptain</div>
+    <div class="who">DC.BB.NBG</div>
   </div>
   <nav id="nav">
     <a href="#spiele">Spiele</a>
     <a href="#mannschaften">Mannschaften</a>
     <a href="#duell">Duell</a>
+    <a href="#checkout">Checkout Trainer</a>
   </nav>
 </header>
 <form id="gate" class="gate" hidden autocomplete="off">
@@ -56,6 +57,11 @@
   <div id="duOut"></div>
 </section>
 
+<section id="v-checkout" class="ct" hidden>
+  <h2>Checkout Trainer</h2>
+  <div id="ctOut"></div>
+</section>
+
 <section id="v-spiel" hidden>
   <a href="#spiele" class="back">← Alle Spiele</a>
   <div class="mhead" id="mHead"></div>
@@ -77,6 +83,8 @@
 </main>
 <footer><a href="#daten">Datenstand</a> · <a href="#" id="reload">Daten neu laden</a></footer>
 
+<script src="js/checkout.js"></script>
+<script src="js/trainer.js"></script>
 <script src="js/app.js"></script>
 </body>
 </html>

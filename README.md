@@ -1,6 +1,6 @@
-# DCBB Teamcaptain
+# DC.BB.NBG
 
-App für die Teamcaptains der **DC Board Bros NBG**: anstehende Spiele, Einschätzung zum Gegner, Mannschafts-Kennzahlen und Setzlisten-Planung mit Siegchancen.
+App der **DC Board Bros NBG**: anstehende Spiele, Einschätzung zum Gegner, Mannschafts-Kennzahlen, Setzlisten-Planung mit Siegchancen und ein Checkout Trainer.
 Statische Web-App (PWA): kein Login, kein Server, kein Tracking. Auf Android installierbar und offline nutzbar.
 
 ## Für die Captains
@@ -18,6 +18,7 @@ Die Setzlisten-Planung wird nur **auf dem eigenen Handy** gespeichert. Die gemei
 - **Spiele:** anstehende und vergangene Spiele mit beiden Vereinslogos. Ein Tipp auf ein Spiel öffnet Einschätzung, Vergleich und Setzliste.
 - **Mannschaften:** Kennzahlen, Bestleistungen (180er, Highscores, Finishes, Shortgames), Spieler mit aufklappbaren Details, Doppel und Setzlisten.
 - **Duell:** zwei beliebige Spieler vergleichen. Zeigt die Siegchance im Einzel (dasselbe Modell wie in der Setzliste), Kennzahlen und direkte Duelle.
+- **Checkout Trainer:** 10 zufällige Zahlen (41–130 oder 41–170, Double Out). Den Weg auf das Board tippen, jeder Tipp ist ein Dart; geht die Zahl nicht mit drei Darts, „Bogey“ drücken. Danach: Bewertung (Richtig / Geht, aber schwach / Falsch / Zu langsam), empfohlener Weg auf dem Board (1–2–3), Begründung und Fehlwurf-Tipp. Am Ende „X von 10 richtig“; der Bestwert je Bereich und Zeit wird nur auf dem eigenen Handy gespeichert. Braucht keine Spielberichte und läuft auch offline.
 
 Logos: `data/meta.json` → `logos` ordnet dem **Vereinsnamen** (Teamname ohne Buchstaben am Ende) eine Datei in `data/logos/` zu. Fehlt ein Logo, zeigt die App die Initialen.
 Bestleistungen: `best` und `best_seiten` je Bericht (siehe `data/DATENPFLEGE.md`). Sie werden nur angezeigt und fließen nicht in Prognosen ein.
@@ -28,6 +29,8 @@ Bestleistungen: `best` und `best_seiten` je Bericht (siehe `data/DATENPFLEGE.md`
 index.html              Seite
 css/app.css             Design (Hell/Dunkel automatisch)
 js/app.js               Logik (1:1 aus dem Prototyp: Kennzahlen, Prognose, Vorschläge, Regelprüfung)
+js/checkout.js          Checkout-Logik (Finish-Wege, Bewertung, Board-Geometrie) – ohne Oberfläche, testbar mit Node
+js/trainer.js           Checkout Trainer: Einstellungen, Runde, Board, Ergebnis
 sw.js                   Offline-Modus (bei Änderungen an App-Dateien VERSION erhöhen)
 manifest.webmanifest    Installierbarkeit
 data/reports.json       Spielberichte  (ID → Bericht, 12 Spiele je Bericht)
@@ -120,6 +123,10 @@ python3 scripts/dcbb_data.py export           # alles in eine Datei (altes Expor
 ```
 
 ## Tests
+
+`node tests/checkout_test.js` prüft die Checkout-Logik: Finish möglich/unmöglich für 2–170 (gegen eine unabhängige Nachrechnung, Bogeys 159, 162, 163, 165, 166, 168, 169), die Abnahmefälle (170 T20 T20 Bull, 167 T20 T19 Bull, 164 T20 T18 Bull, 161 T20 T17 Bull, 160 T20 T20 D20, 100 T20 D20, 60 S20 D20, 41 S9 D16 = Richtig), Überwerfen/Rest 1/ohne Doppel und den Board-Treffer für jedes Feld.
+
+Bewertung der Wege (`js/checkout.js`, Strafpunkte – kleiner ist besser): je Dart über der Mindestzahl +3; Doppel D16 0, D20 0,2, D8 0,6, D18/D12/D10 1, D4 1,2, sonst 2–3, Bull 2,5; Aufbau-Dart T20–T17 0, T16–T10 0,5, kleinere Triple 0,9, Einfach 0,2, Doppel/Bull als Aufbau 2,5; +1, wenn ein Triple-Aufbau im Einfach-Feld kein Finish mehr übrig lässt. „Richtig“ = höchstens 1 Punkt schlechter als der beste Weg, sonst „Geht, aber schwach“. Ausnahme: Ein Weg, der mit **25 oder Bull startet**, ist immer „Richtig“, wenn der Rest danach gut gespielt ist (z. B. 132 Bull Bull D16, 92 25 T17 D8).
 
 `tests/compare_prototype.js` vergleicht die App mit dem Prototyp (gleiche Eingaben → gleiche Setzlisten, Prognosen und Regelprüfung) in 6 Szenarien: Heim-Maximin (mit und ohne Einschränkungen), Gast-Vorschlag, Wechsel-Vorschlag, Aushilfe/Festspielen. Benötigt Node mit Playwright; der Prototyp muss mit einem Daten-Mock laufen (siehe Kopf der Datei).
 

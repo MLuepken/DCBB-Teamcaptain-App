@@ -137,3 +137,50 @@ ul.bl{margin:2px 0 0;padding-left:18px;font-size:13px}ul.bl li{padding:2px 0}
 .dupct{display:flex;justify-content:space-between;font-family:Oswald,sans-serif;font-size:clamp(30px,8vw,44px);line-height:1}
 .dubar{height:10px;border-radius:5px;margin:6px 0 10px;background:var(--red)}
 .dutab th{text-align:center;color:var(--mute);font-weight:600;font-size:13px}.dutab td{width:40%}.dutab td:first-child{text-align:right}
+
+/* ---------- Checkout Trainer ---------- */
+body.ct-on #status,body.ct-on footer{display:none}
+.ct{touch-action:manipulation;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
+.ct h2{font-size:22px;margin:6px 0 8px}
+.ct-big{min-height:52px;padding:0 24px;font-size:17px}
+.ct-set{display:grid;gap:14px}.ct-opt>span{display:block;font-weight:600;margin-bottom:6px}
+.ct-top{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:78px}
+.ct-num{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}.ct-num .small{flex-basis:100%;margin-bottom:-6px}
+.ct-num b{font-family:Oswald,Inter,sans-serif;font-size:56px;line-height:1;font-variant-numeric:tabular-nums}
+.ct-slow{background:var(--red);color:#fff;font-weight:700;font-size:20px;padding:8px 14px;border-radius:10px;animation:ctPulse .5s ease-in-out 2}
+@keyframes ctPulse{50%{transform:scale(1.08)}}
+.ct-res b{display:block;font-family:Oswald,Inter,sans-serif;font-size:34px;line-height:1.05}.ct-res span{font-size:14px;font-weight:600}
+.ct-res.ok b{color:var(--green)}.ct-res.mid b{color:var(--amber)}.ct-res.bad b,.ct-res.bad span{color:var(--red)}
+.ct-time{height:10px;border-radius:6px;background:var(--panel);overflow:hidden;margin:6px 0 10px}
+.ct-time i{display:block;height:100%;background:var(--green);transform-origin:left;will-change:transform}
+.ct-time.over{background:var(--red)}.ct-time.stop i{background:var(--mute)}
+.ct-board{max-width:min(100%,540px);margin:0 auto}
+#ctBoard{display:block;width:100%;height:auto;touch-action:none;cursor:pointer}
+#ctBoard .b-bg{fill:#111}#ctBoard .b-num{fill:#fff;font:600 20px Inter,sans-serif;text-anchor:middle;dominant-baseline:central;pointer-events:none}
+#ctBoard .seg{stroke:#9aa0a6;stroke-width:1}
+#ctBoard .s-d{fill:#1a1a1a}#ctBoard .s-l{fill:#efe3c2}#ctBoard .r{fill:#d1221b}#ctBoard .g{fill:#16834a}
+#ctBoard .fl{animation:ctFl .35s ease-out}
+@keyframes ctFl{0%{fill:#ffd400}100%{}}
+#ctBoard .dot{fill:#fff;stroke:#000;stroke-width:3;pointer-events:none}
+#ctBoard .mk{pointer-events:none}#ctBoard .mk circle{fill:#ffd400;stroke:#000;stroke-width:3}
+#ctBoard .mk text{font:700 20px Inter,sans-serif;text-anchor:middle;dominant-baseline:central;fill:#000}
+.ct-board.done #ctBoard{cursor:default}.ct-board.done .seg{opacity:.75}
+.ct-darts{display:flex;align-items:center;gap:8px;margin:12px 0 4px;flex-wrap:wrap}
+.ct-dart{min-width:58px;text-align:center;padding:8px 10px;border-radius:10px;background:var(--ink);color:var(--bg);font-weight:700;font-variant-numeric:tabular-nums}
+.ct-dart.e{background:var(--panel);color:var(--mute)}
+.ct-rest{margin-left:auto;font-weight:600;font-variant-numeric:tabular-nums}
+.ct-btns{margin-top:10px;gap:10px}.ct-btns .btn{flex:1;justify-content:center;min-height:52px;font-size:16px}
+.ct-fb{margin-top:12px}.ct-rows{display:grid;gap:8px}.ct-rows>div{background:var(--panel);border-radius:12px;padding:10px 12px}
+.ct-rows .small{display:block;margin-bottom:2px}.ct-r1{font-weight:700}
+.ct-why{margin:12px 0 0;padding-left:20px}.ct-why li{margin:3px 0}
+.ct-tip{margin:10px 0 0;padding:10px 12px;border-left:4px solid var(--amber);background:var(--panel);border-radius:0 10px 10px 0}
+.ct-score{text-align:center;padding:16px 0 18px}.ct-score b{display:block;font-family:Oswald,Inter,sans-serif;font-size:60px;line-height:1}
+.ct-score>span{display:block;font-size:18px;font-weight:600;margin-bottom:8px}
+.ct-newbest{display:inline-block;background:var(--green);color:#fff;font-weight:700;padding:6px 14px;border-radius:999px;margin:4px 0 10px}
+.ct-tab{width:100%;border-collapse:collapse;font-size:14px}.ct-tab th,.ct-tab td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+.ct-tab td.num{font-weight:700;font-variant-numeric:tabular-nums}
+.ct-tag{font-weight:700;white-space:nowrap}.ct-tag.ok{color:var(--green)}.ct-tag.mid{color:var(--amber)}.ct-tag.bad{color:var(--red)}
+.ct-tw{overflow-x:auto}
+@media (max-width:480px){nav{gap:0}nav a{padding:12px 9px;font-size:15px}}
+@media (max-width:600px){.ct-board{margin:0 calc(-1 * max(4vw,14px));max-width:none}}
+@media (max-width:360px){nav a{padding:12px 6px;font-size:14px}}
