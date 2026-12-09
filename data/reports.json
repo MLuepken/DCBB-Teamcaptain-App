@@ -4,6 +4,18 @@
   "gast": "TuS Weene Dart C",
   "liga": "Bezirksklasse",
   "datum": "",
+  "best_seiten": ["h", "g"],
+  "best": [
+   {"seite": "h", "spieler": ["Andre Rosenboom"], "art": "Highfinish", "wert": 100, "anzahl": 1},
+   {"seite": "h", "spieler": ["Evgeni Demkin"], "art": "Highscore", "wert": 180, "anzahl": 1},
+   {"seite": "h", "spieler": ["Sebastian Reckmann"], "art": "Bullfinish", "wert": 86, "anzahl": 1},
+   {"seite": "h", "spieler": ["Sebastian Reckmann"], "art": "Highfinish", "wert": 116, "anzahl": 1},
+   {"seite": "g", "spieler": ["Jonas Vehn"], "art": "Bullfinish", "wert": 101, "anzahl": 1},
+   {"seite": "g", "spieler": ["Jonas Vehn"], "art": "Highfinish", "wert": 101, "anzahl": 1},
+   {"seite": "g", "spieler": ["Tim Becker"], "art": "Highfinish", "wert": 100, "anzahl": 1},
+   {"seite": "g", "spieler": ["Tim Becker"], "art": "Highscore", "wert": 180, "anzahl": 1},
+   {"seite": "g", "spieler": ["Tim Becker"], "art": "Shortgame", "wert": 15, "anzahl": 1}
+  ],
   "games": [
    {"h": ["Andre Rosenboom"], "g": ["Tim Becker"], "lh": 2, "lg": 3, "ah": 58.1, "ag": 54.9},
    {"h": ["Evgeni Demkin"], "g": ["Jonas Vehn"], "lh": 3, "lg": 1, "ah": 48.0, "ag": 47.1},
@@ -24,6 +36,24 @@
   "gast": "BW Lorup A",
   "liga": "Bezirksklasse",
   "datum": "",
+  "best_seiten": ["h", "g"],
+  "best": [
+   {"seite": "g", "spieler": ["Hendrik Bruns"], "art": "Highscore", "wert": 180, "anzahl": 1},
+   {"seite": "g", "spieler": ["Michael Jansen"], "art": "Highscore", "wert": 180, "anzahl": 1},
+   {"seite": "g", "spieler": ["Michael Jansen"], "art": "Shortgame", "wert": 18, "anzahl": 1},
+   {"seite": "g", "spieler": ["Sven Wilmes", "Michael Jansen"], "art": "Shortgame Doppel", "wert": 17, "anzahl": 1},
+   {"seite": "h", "spieler": ["Evgeni Demkin"], "art": "Highfinish", "wert": 118, "anzahl": 1},
+   {"seite": "h", "spieler": ["Evgeni Demkin"], "art": "Highfinish", "wert": 103, "anzahl": 1},
+   {"seite": "h", "spieler": ["Evgeni Demkin"], "art": "Shortgame", "wert": 18, "anzahl": 1},
+   {"seite": "h", "spieler": ["Evgeni Demkin"], "art": "Shortgame", "wert": 15, "anzahl": 1},
+   {"seite": "h", "spieler": ["Evgeni Demkin", "Marco Lüpken"], "art": "Shortgame Doppel", "wert": 18, "anzahl": 1},
+   {"seite": "h", "spieler": ["Hannes Eilers"], "art": "Highscore", "wert": 180, "anzahl": 1},
+   {"seite": "h", "spieler": ["Marco Lüpken"], "art": "Highfinish", "wert": 143, "anzahl": 1},
+   {"seite": "h", "spieler": ["Marco Lüpken"], "art": "Highfinish", "wert": 120, "anzahl": 1},
+   {"seite": "h", "spieler": ["Marco Lüpken"], "art": "Shortgame", "wert": 18, "anzahl": 1},
+   {"seite": "h", "spieler": ["Sebastian Reckmann"], "art": "Highfinish", "wert": 100, "anzahl": 1},
+   {"seite": "h", "spieler": ["Sebastian Reckmann"], "art": "Shortgame", "wert": 17, "anzahl": 1}
+  ],
   "games": [
    {"h": ["Hannes Eilers"], "g": ["Sven Wilmes"], "lh": 0, "lg": 3, "ah": 57.1, "ag": 60.1},
    {"h": ["Sebastian Reckmann"], "g": ["Michael Jansen"], "lh": 0, "lg": 3, "ah": 58.5, "ag": 63.5},
@@ -44,6 +74,13 @@
   "gast": "SV Esterwegen A",
   "liga": "Bezirksklasse",
   "datum": "",
+  "best_seiten": ["h", "g"],
+  "best": [
+   {"seite": "h", "spieler": ["Marco Lüpken"], "art": "Bullfinish", "wert": 89, "anzahl": 1},
+   {"seite": "h", "spieler": ["Sebastian Reckmann"], "art": "Highfinish", "wert": 100, "anzahl": 1},
+   {"seite": "h", "spieler": ["Sebastian Reckmann"], "art": "Shortgame", "wert": 16, "anzahl": 1},
+   {"seite": "g", "spieler": ["Willi Thomes"], "art": "Highscore", "wert": 180, "anzahl": 1}
+  ],
   "games": [
    {"h": ["Evgeni Demkin"], "g": ["Manfred Koers"], "lh": 2, "lg": 3, "ah": 48.5, "ag": 44.9},
    {"h": ["Andre Rosenboom"], "g": ["Willi Thomes"], "lh": 3, "lg": 1, "ah": 55.1, "ag": 54.5},
@@ -64,6 +101,20 @@
   "gast": "DC Board Bros NBG A",
   "liga": "Bezirksklasse",
   "datum": "",
+  "best_seiten": ["h", "g"],
+  "best": [
+   {"seite": "g", "spieler": ["Evgeni Demkin"], "art": "Shortgame", "wert": 16, "anzahl": 1},
+   {"seite": "g", "spieler": ["Marco Lüpken"], "art": "Highfinish", "wert": 106, "anzahl": 1},
+   {"seite": "g", "spieler": ["Marco Lüpken"], "art": "Shortgame", "wert": 18, "anzahl": 1},
+   {"seite": "g", "spieler": ["Sebastian Reckmann"], "art": "Highscore", "wert": 180, "anzahl": 1},
+   {"seite": "g", "spieler": ["Sebastian Reckmann"], "art": "Shortgame", "wert": 16, "anzahl": 1},
+   {"seite": "h", "spieler": ["Andreas Hüsken"], "art": "Highfinish", "wert": 112, "anzahl": 1},
+   {"seite": "h", "spieler": ["Andreas Hüsken"], "art": "Highscore", "wert": 171, "anzahl": 1},
+   {"seite": "h", "spieler": ["Andreas Hüsken"], "art": "Shortgame", "wert": 16, "anzahl": 1},
+   {"seite": "h", "spieler": ["Sebastian Günnemann"], "art": "Highscore", "wert": 180, "anzahl": 1},
+   {"seite": "h", "spieler": ["Sebastian Günnemann"], "art": "Highfinish", "wert": 109, "anzahl": 1},
+   {"seite": "h", "spieler": ["Sebastian Günnemann"], "art": "Highscore", "wert": 180, "anzahl": 1}
+  ],
   "games": [
    {"h": ["Jennifer Nolte"], "g": ["Andre Rosenboom"], "lh": 2, "lg": 3, "ah": 42.4, "ag": 49.2},
    {"h": ["Andreas Hüsken"], "g": ["Marco Lüpken"], "lh": 3, "lg": 2, "ah": 65.2, "ag": 65.1},
@@ -84,6 +135,19 @@
   "gast": "DC Board Bros NBG A",
   "liga": "Bezirksklasse",
   "datum": "",
+  "best_seiten": ["h", "g"],
+  "best": [
+   {"seite": "g", "spieler": ["Marco Lüpken"], "art": "Highscore", "wert": 180, "anzahl": 1},
+   {"seite": "g", "spieler": ["Marco Lüpken"], "art": "Shortgame", "wert": 18, "anzahl": 1},
+   {"seite": "g", "spieler": ["Sebastian Reckmann"], "art": "Highscore", "wert": 180, "anzahl": 1},
+   {"seite": "h", "spieler": ["Björn Dreesmann"], "art": "Highscore", "wert": 180, "anzahl": 1},
+   {"seite": "h", "spieler": ["Dennis Oltmanns", "Sven Dreesmann"], "art": "Shortgame Doppel", "wert": 17, "anzahl": 1},
+   {"seite": "h", "spieler": ["Kevin Schulte"], "art": "Highscore", "wert": 180, "anzahl": 1},
+   {"seite": "h", "spieler": ["Kevin Schulte"], "art": "Highscore", "wert": 180, "anzahl": 1},
+   {"seite": "h", "spieler": ["Kevin Schulte"], "art": "Shortgame", "wert": 16, "anzahl": 1},
+   {"seite": "h", "spieler": ["Sven Dreesmann"], "art": "Highscore", "wert": 180, "anzahl": 1},
+   {"seite": "h", "spieler": ["Kevin Schulte", "Sven Dreesmann"], "art": "Shortgame Doppel", "wert": 18, "anzahl": 1}
+  ],
   "games": [
    {"h": ["Dennis Oltmanns"], "g": ["Marco Lüpken"], "lh": 3, "lg": 2, "ah": 63.1, "ag": 65.3},
    {"h": ["Kevin Schulte"], "g": ["Phillip Wessels"], "lh": 3, "lg": 0, "ah": 64.4, "ag": 52.8},
@@ -104,6 +168,11 @@
   "gast": "Bockhorster Piele Schmieter A",
   "liga": "Kreisliga",
   "datum": "",
+  "best_seiten": ["h", "g"],
+  "best": [
+   {"seite": "g", "spieler": ["Jens Plenter"], "art": "Highscore", "wert": 174, "anzahl": 1},
+   {"seite": "h", "spieler": ["Stefan Schmitz"], "art": "Highscore", "wert": 180, "anzahl": 1}
+  ],
   "games": [
    {"h": ["Stefan Schmitz"], "g": ["Jens Plenter"], "lh": 3, "lg": 1, "ah": 53.1, "ag": 54.3},
    {"h": ["Dennis Wilmes"], "g": ["Sören Handke"], "lh": 2, "lg": 3, "ah": 46.5, "ag": 48.2},
@@ -146,6 +215,11 @@
   "gast": "VfL Rütenbrock C",
   "liga": "Kreisliga",
   "datum": "",
+  "best_seiten": ["h", "g"],
+  "best": [
+   {"seite": "h", "spieler": ["Dennis Wilmes"], "art": "Highscore", "wert": 171, "anzahl": 1},
+   {"seite": "g", "spieler": ["Nicolai Flickner"], "art": "Highscore", "wert": 180, "anzahl": 1}
+  ],
   "games": [
    {"h": ["Dennis Wilmes"], "g": ["Marcel Büter"], "lh": 3, "lg": 1, "ah": 41.5, "ag": 41.6},
    {"h": ["Phillip Wessels"], "g": ["Tobias Wösten"], "lh": 3, "lg": 1, "ah": 52.2, "ag": 46.5},
@@ -166,6 +240,17 @@
   "gast": "Emsland-Darts B",
   "liga": "Kreisliga",
   "datum": "",
+  "best_seiten": ["h", "g"],
+  "best": [
+   {"seite": "h", "spieler": ["Phillip Wessels"], "art": "Bullfinish", "wert": 107, "anzahl": 1},
+   {"seite": "h", "spieler": ["Phillip Wessels"], "art": "Highfinish", "wert": 107, "anzahl": 1},
+   {"seite": "h", "spieler": ["Phillip Wessels"], "art": "Shortgame", "wert": 18, "anzahl": 1},
+   {"seite": "g", "spieler": ["Marvin Lüttig"], "art": "Highscore", "wert": 180, "anzahl": 1},
+   {"seite": "g", "spieler": ["Nils Lammers"], "art": "Bullfinish", "wert": 100, "anzahl": 1},
+   {"seite": "g", "spieler": ["Nils Lammers"], "art": "Highfinish", "wert": 100, "anzahl": 1},
+   {"seite": "g", "spieler": ["Nils Lammers"], "art": "Shortgame", "wert": 18, "anzahl": 1},
+   {"seite": "g", "spieler": ["Oliver Tilly"], "art": "Highscore", "wert": 180, "anzahl": 1}
+  ],
   "games": [
    {"h": ["Marco Behrens"], "g": ["Marvin Lüttig"], "lh": 0, "lg": 3, "ah": 43.5, "ag": 50.7},
    {"h": ["Phillip Wessels"], "g": ["Maika Edel"], "lh": 3, "lg": 0, "ah": 56.4, "ag": 48.9},
@@ -186,6 +271,10 @@
   "gast": "DC Board Bros NBG B",
   "liga": "Kreisliga",
   "datum": "",
+  "best_seiten": ["h", "g"],
+  "best": [
+   {"seite": "h", "spieler": ["Janik Falkenberg", "Marcel Connemann"], "art": "Shortgame Doppel", "wert": 18, "anzahl": 1}
+  ],
   "games": [
    {"h": ["Janik Falkenberg"], "g": ["Michael Langen"], "lh": 3, "lg": 0, "ah": 59.3, "ag": 46.0},
    {"h": ["Stefan Husmann"], "g": ["Dennis Wilmes"], "lh": 2, "lg": 3, "ah": 51.8, "ag": 53.2},
@@ -206,6 +295,15 @@
   "gast": "SV Hemsen A",
   "liga": "Kreisliga",
   "datum": "",
+  "best_seiten": ["h", "g"],
+  "best": [
+   {"seite": "g", "spieler": ["Christoph Abeln"], "art": "Highscore", "wert": 180, "anzahl": 1},
+   {"seite": "g", "spieler": ["Dominik Abeln"], "art": "Highfinish", "wert": 100, "anzahl": 1},
+   {"seite": "g", "spieler": ["Dominik Abeln"], "art": "Shortgame", "wert": 17, "anzahl": 1},
+   {"seite": "g", "spieler": ["Patrick Wendt"], "art": "Highfinish", "wert": 113, "anzahl": 1},
+   {"seite": "g", "spieler": ["Patrick Wendt"], "art": "Highfinish", "wert": 102, "anzahl": 1},
+   {"seite": "g", "spieler": ["Sacha Krickel"], "art": "Highfinish", "wert": 100, "anzahl": 1}
+  ],
   "games": [
    {"h": ["Dennis Wilmes"], "g": ["Dominik Abeln"], "lh": 0, "lg": 3, "ah": 40.2, "ag": 64.4},
    {"h": ["Phillip Wessels"], "g": ["Christoph Abeln"], "lh": 3, "lg": 1, "ah": 56.6, "ag": 61.1},
@@ -226,6 +324,11 @@
   "gast": "DC Board Bros NBG B",
   "liga": "Kreisliga",
   "datum": "",
+  "best_seiten": ["h", "g"],
+  "best": [
+   {"seite": "g", "spieler": ["Louis Stindt"], "art": "Highfinish", "wert": 112, "anzahl": 1},
+   {"seite": "h", "spieler": ["Jeffrey Albers", "Marco Buurman"], "art": "Shortgame Doppel", "wert": 18, "anzahl": 1}
+  ],
   "games": [
    {"h": ["Pia Robbe"], "g": ["Louis Stindt"], "lh": 3, "lg": 2, "ah": 49.6, "ag": 46.2},
    {"h": ["Marco Buurman"], "g": ["Dennis Wilmes"], "lh": 3, "lg": 2, "ah": 42.3, "ag": 42.4},
@@ -246,6 +349,11 @@
   "gast": "SV Eiche Wehm X Darts im Emsland B",
   "liga": "Kreisklasse",
   "datum": "",
+  "best_seiten": ["h", "g"],
+  "best": [
+   {"seite": "g", "spieler": ["Daniel Vukelic"], "art": "Highscore", "wert": 180, "anzahl": 1},
+   {"seite": "g", "spieler": ["Daniel Vukelic", "Felix Thien"], "art": "Shortgame Doppel", "wert": 16, "anzahl": 1}
+  ],
   "games": [
    {"h": ["Ingo Dayen"], "g": ["Fabian Walter"], "lh": 0, "lg": 3, "ah": 32.6, "ag": 42.5},
    {"h": ["Julian Langen"], "g": ["Mathis Untiedt"], "lh": 3, "lg": 1, "ah": 50.7, "ag": 41.5},
@@ -266,6 +374,19 @@
   "gast": "Heidjer DC A",
   "liga": "Kreisklasse",
   "datum": "",
+  "best_seiten": ["h", "g"],
+  "best": [
+   {"seite": "h", "spieler": ["Hannes Eilers"], "art": "Highscore", "wert": 180, "anzahl": 1},
+   {"seite": "h", "spieler": ["Lennox Wiggerthale"], "art": "Bullfinish", "wert": 88, "anzahl": 1},
+   {"seite": "g", "spieler": ["Ilias Schlötel"], "art": "Highscore", "wert": 180, "anzahl": 1},
+   {"seite": "g", "spieler": ["Markus Müller"], "art": "Bullfinish", "wert": 84, "anzahl": 1},
+   {"seite": "g", "spieler": ["Markus Müller"], "art": "Highscore", "wert": 180, "anzahl": 1},
+   {"seite": "g", "spieler": ["Markus Müller"], "art": "Highscore", "wert": 180, "anzahl": 1},
+   {"seite": "g", "spieler": ["Markus Müller"], "art": "Shortgame", "wert": 18, "anzahl": 1},
+   {"seite": "g", "spieler": ["Markus Müller"], "art": "Shortgame", "wert": 18, "anzahl": 1},
+   {"seite": "g", "spieler": ["Florian Flieger"], "art": "Bullfinish", "wert": 121, "anzahl": 1},
+   {"seite": "g", "spieler": ["Florian Flieger"], "art": "Highfinish", "wert": 121, "anzahl": 1}
+  ],
   "games": [
    {"h": ["Bennet Noah Antons"], "g": ["Markus Müller"], "lh": 1, "lg": 3, "ah": 52.9, "ag": 67.2},
    {"h": ["Ingo Dayen"], "g": ["Lukas Wolters"], "lh": 0, "lg": 3, "ah": 39.6, "ag": 49.5},
@@ -286,6 +407,11 @@
   "gast": "DC Board Bros NBG C",
   "liga": "Kreisklasse",
   "datum": "",
+  "best_seiten": ["h", "g"],
+  "best": [
+   {"seite": "h", "spieler": ["Christian Tönies"], "art": "Highscore", "wert": 180, "anzahl": 1},
+   {"seite": "h", "spieler": ["Matthias Kock"], "art": "Shortgame", "wert": 17, "anzahl": 1}
+  ],
   "games": [
    {"h": ["Christian Tönies"], "g": ["Bennet Noah Antons"], "lh": 3, "lg": 2, "ah": 36.0, "ag": 39.8},
    {"h": ["Matthias Kock"], "g": ["Hannes Eilers"], "lh": 1, "lg": 3, "ah": 47.9, "ag": 61.1},
@@ -306,6 +432,11 @@
   "gast": "SV Eiche Wehm X Darts im Emsland C",
   "liga": "Kreisklasse",
   "datum": "",
+  "best_seiten": ["h", "g"],
+  "best": [
+   {"seite": "h", "spieler": ["Julian Langen"], "art": "Highscore", "wert": 180, "anzahl": 2},
+   {"seite": "g", "spieler": ["David Kimmann"], "art": "Bullfinish", "wert": 75, "anzahl": 1}
+  ],
   "games": [
    {"h": ["Hannes Eilers"], "g": ["Felix Schulz"], "lh": 3, "lg": 2, "ah": 57.9, "ag": 55.5},
    {"h": ["Bennet Noah Antons"], "g": ["David Kimmann"], "lh": 3, "lg": 2, "ah": 47.9, "ag": 49.1},
@@ -348,6 +479,11 @@
   "gast": "Heidjer DC B",
   "liga": "Kreisklasse",
   "datum": "",
+  "best_seiten": ["h", "g"],
+  "best": [
+   {"seite": "h", "spieler": ["Caro Albers"], "art": "Bullfinish", "wert": 66, "anzahl": 1},
+   {"seite": "h", "spieler": ["Stefan Albers"], "art": "Bullfinish", "wert": 74, "anzahl": 1}
+  ],
   "games": [
    {"h": ["Frank Albers"], "g": ["Sven Siemens"], "lh": 3, "lg": 0, "ah": 41.4, "ag": 39.2},
    {"h": ["Stefan Albers"], "g": ["Steffen Brauer"], "lh": 3, "lg": 0, "ah": 53.7, "ag": 43.9},
@@ -368,6 +504,10 @@
   "gast": "DC Board Bros NBG D",
   "liga": "Kreisklasse",
   "datum": "",
+  "best_seiten": ["h", "g"],
+  "best": [
+   {"seite": "g", "spieler": ["Stefan Albers"], "art": "Highscore", "wert": 180, "anzahl": 1}
+  ],
   "games": [
    {"h": ["David Kimmann"], "g": ["Manuel Kerssens"], "lh": 1, "lg": 3, "ah": 38.0, "ag": 39.8},
    {"h": ["Matthias Rudolph"], "g": ["Frank Albers"], "lh": 0, "lg": 3, "ah": 36.8, "ag": 48.0},
@@ -388,6 +528,12 @@
   "gast": "Heidjer DC A",
   "liga": "Kreisklasse",
   "datum": "",
+  "best_seiten": ["h", "g"],
+  "best": [
+   {"seite": "h", "spieler": ["Frank Albers"], "art": "Highscore", "wert": 180, "anzahl": 1},
+   {"seite": "h", "spieler": ["Manuel Kerssens"], "art": "Highscore", "wert": 171, "anzahl": 1},
+   {"seite": "g", "spieler": ["Markus Müller"], "art": "Highfinish", "wert": 100, "anzahl": 1}
+  ],
   "games": [
    {"h": ["Frank Albers"], "g": ["Lukas Wolters"], "lh": 2, "lg": 3, "ah": 48.8, "ag": 46.2},
    {"h": ["Daniel Dinklage"], "g": ["Florian Flieger"], "lh": 0, "lg": 3, "ah": 39.3, "ag": 47.0},
@@ -408,6 +554,10 @@
   "gast": "SV Frisia Vrees B",
   "liga": "Kreisklasse",
   "datum": "",
+  "best_seiten": ["h", "g"],
+  "best": [
+   {"seite": "h", "spieler": ["Manuel Kerssens"], "art": "Highscore", "wert": 171, "anzahl": 1}
+  ],
   "games": [
    {"h": ["Stefan Albers"], "g": ["Christian Tönies"], "lh": 3, "lg": 2, "ah": 41.6, "ag": 44.8},
    {"h": ["Frank Albers"], "g": ["Matthias Kock"], "lh": 3, "lg": 0, "ah": 55.0, "ag": 41.0},
@@ -458,6 +608,11 @@
   "gast": "DC Board Bros NBG C",
   "liga": "Kreisklasse",
   "datum": "",
+  "best_seiten": ["h", "g"],
+  "best": [
+   {"seite": "g", "spieler": ["Hannes Eilers", "Bennet Noah Antons"], "art": "Shortgame Doppel", "wert": 18, "anzahl": 1},
+   {"seite": "g", "spieler": ["Julian Langen"], "art": "Highfinish", "wert": 100, "anzahl": 1}
+  ],
   "games": [
    {"h": ["Daniel Dinklage"], "g": ["Julian Langen"], "lh": 0, "lg": 3, "ah": 41.5, "ag": 49.0},
    {"h": ["Frank Albers"], "g": ["Lennox Wiggerthale"], "lh": 3, "lg": 0, "ah": 45.5, "ag": 41.6},
@@ -478,6 +633,16 @@
   "gast": "DC Board Bros NBG A",
   "liga": "Bezirksklasse",
   "datum": "",
+  "best_seiten": ["h", "g"],
+  "best": [
+   {"seite": "g", "spieler": ["Andre Rosenboom"], "art": "Highscore", "wert": 180, "anzahl": 1},
+   {"seite": "g", "spieler": ["Andre Rosenboom"], "art": "Shortgame", "wert": 18, "anzahl": 1},
+   {"seite": "g", "spieler": ["Hannes Eilers"], "art": "Shortgame", "wert": 17, "anzahl": 1},
+   {"seite": "g", "spieler": ["Andre Rosenboom"], "art": "Highscore", "wert": 180, "anzahl": 1},
+   {"seite": "g", "spieler": ["Andre Rosenboom"], "art": "Highscore", "wert": 180, "anzahl": 1},
+   {"seite": "g", "spieler": ["Sebastian Reckmann"], "art": "Highfinish", "wert": 106, "anzahl": 1},
+   {"seite": "g", "spieler": ["Sebastian Reckmann", "Ralph Schulte"], "art": "Shortgame Doppel", "wert": 16, "anzahl": 1}
+  ],
   "games": [
    {"h": ["Andrea Janzen"], "g": ["Hannes Eilers"], "lh": 2, "lg": 3, "ah": 47.7, "ag": 50.5},
    {"h": ["Zsolt Gajda"], "g": ["Andre Rosenboom"], "lh": 0, "lg": 3, "ah": 54.8, "ag": 57.1},
@@ -498,6 +663,14 @@
   "gast": "DC Board Bros NBG B",
   "liga": "Kreisliga",
   "datum": "2026-12-05",
+  "best_seiten": ["h", "g"],
+  "best": [
+   {"seite": "g", "spieler": ["Julian Huwig"], "art": "Highscore", "wert": 180, "anzahl": 1},
+   {"seite": "h", "spieler": ["Ainars Kruzbergs"], "art": "Highscore", "wert": 171, "anzahl": 1},
+   {"seite": "h", "spieler": ["Julian Bendel"], "art": "Highscore", "wert": 180, "anzahl": 1},
+   {"seite": "h", "spieler": ["Julian Bendel"], "art": "Highscore", "wert": 180, "anzahl": 1},
+   {"seite": "h", "spieler": ["Julian Bendel"], "art": "Shortgame", "wert": 14, "anzahl": 1}
+  ],
   "games": [
    {"h": ["Julian Bendel"], "g": ["Marco Behrens"], "lh": 3, "lg": 2, "ah": 50.3, "ag": 46.4},
    {"h": ["Oliver Appeldorn"], "g": ["Julian Huwig"], "lh": 3, "lg": 0, "ah": 55.0, "ag": 49.5},
@@ -518,6 +691,11 @@
   "gast": "DC Board Bros NBG C",
   "liga": "Kreisklasse",
   "datum": "",
+  "best_seiten": ["h", "g"],
+  "best": [
+   {"seite": "g", "spieler": ["Hannes Eilers"], "art": "Highfinish", "wert": 100, "anzahl": 1},
+   {"seite": "g", "spieler": ["Hannes Eilers"], "art": "Highscore", "wert": 180, "anzahl": 1}
+  ],
   "games": [
    {"h": ["Fabian Meijer"], "g": ["Luca-Toni Hermes"], "lh": 3, "lg": 1, "ah": null, "ag": null},
    {"h": ["Lukas Freerks"], "g": ["Hannes Eilers"], "lh": 0, "lg": 3, "ah": null, "ag": null},
@@ -538,6 +716,13 @@
   "gast": "DC Board Bros NBG D",
   "liga": "Kreisklasse",
   "datum": "",
+  "best_seiten": ["h", "g"],
+  "best": [
+   {"seite": "g", "spieler": ["Daniel Dinklage"], "art": "Highscore", "wert": 180, "anzahl": 1},
+   {"seite": "g", "spieler": ["Daniel Dinklage"], "art": "Shortgame", "wert": 17, "anzahl": 1},
+   {"seite": "g", "spieler": ["Frank Albers"], "art": "Highfinish", "wert": 100, "anzahl": 1},
+   {"seite": "h", "spieler": ["Daniel Vukelic"], "art": "Highscore", "wert": 180, "anzahl": 1}
+  ],
   "games": [
    {"h": ["Jonas Schwarte"], "g": ["Frank Albers"], "lh": 3, "lg": 1, "ah": 48.7, "ag": 44.4},
    {"h": ["Daniel Vukelic"], "g": ["Stefan Albers"], "lh": 3, "lg": 2, "ah": 59.6, "ag": 53.7},
