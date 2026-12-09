@@ -1,4 +1,28 @@
 {
- "stand": "2026-12-07",
- "hinweis": "Export DCBB Teamcaptain-App, Stand 07.12.2026"
+ "stand": "2026-12-09",
+ "hinweis": "DCBB Teamcaptain-App, Stand 09.12.2026",
+ "logos": {
+  "Bockhorster Piele Schmieter": "logos/bockhorster-piele-schmieter.png",
+  "BW Lorup": "logos/bw-lorup.png",
+  "DC Board Bros NBG": "logos/dc-board-bros-nbg.png",
+  "DC Germania 95": "logos/dc-germania-95.png",
+  "DC Holterdiepolter": "logos/dc-holterdiepolter.png",
+  "DVWE": "logos/dvwe.png",
+  "Emsland-Darts": "logos/emsland-darts.png",
+  "Heidjer DC": "logos/heidjer-dc.png",
+  "SuS Rhede": "logos/sus-rhede.png",
+  "SV Eiche Wehm X Darts im Emsland": "logos/eiche-wehm-darts-im-emsland.png",
+  "SV Eintracht Neulangen": "logos/sv-eintracht-neulangen.png",
+  "SV Esterwegen": "logos/sv-esterwegen.png",
+  "SV Frisia Vrees": "logos/sv-frisia-vrees.png",
+  "SV Hemsen": "logos/sv-hemsen.png",
+  "SV Mehrenkamp": "logos/sv-mehrenkamp.png",
+  "SV Olympia Laxten": "logos/sv-olympia-laxten.png",
+  "SV Polle": "logos/sv-polle.png",
+  "SV Viktoria Ahlen-Steinbild": "logos/sv-viktoria-ahlen-steinbild.png",
+  "TuS Haren": "logos/tus-haren.png",
+  "TuS Weene Dart": "logos/tus-weene-dart.png",
+  "VfL Rütenbrock": "logos/vfl-ruetenbrock.png",
+  "Viktoria Darters": "logos/viktoria-darters.png"
+ }
 }
