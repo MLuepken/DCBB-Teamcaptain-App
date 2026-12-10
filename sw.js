@@ -2,9 +2,9 @@
    - App-Dateien: aus dem Cache, im Hintergrund aktualisiert (nächster Start hat die neue Version).
    - data/*.json: zuerst Netz (max. 5 s), sonst letzter gespeicherter Stand (Header X-DCBB-Cache: 1).
    Bei Änderungen an App-Dateien VERSION erhöhen. */
-const VERSION = 'v8';
+const VERSION = 'v9';
 const SHELL = 'dcbb-shell-' + VERSION, DATA = 'dcbb-data';
-const FILES = ['./', 'index.html', 'css/app.css', 'js/checkout.js', 'js/trainer.js', 'js/app.js', 'manifest.webmanifest',
+const FILES = ['./', 'index.html', 'css/app.css', 'js/checkout.js', 'js/board.js', 'js/trainer.js', 'js/rechnen.js', 'js/training.js', 'js/app.js', 'manifest.webmanifest',
   'img/logo_w.png', 'img/logo.png', 'img/icon-192.png', 'img/icon-512.png', 'img/icon-maskable-512.png', 'img/apple-touch-icon.png',
   'fonts/inter-latin-400-normal.woff2', 'fonts/inter-latin-500-normal.woff2', 'fonts/inter-latin-600-normal.woff2',
   'fonts/inter-latin-700-normal.woff2', 'fonts/oswald-latin-500-normal.woff2', 'fonts/oswald-latin-600-normal.woff2'];

@@ -2,7 +2,7 @@
    Ablauf: Einstellungen → Runde mit 10 Zahlen (je: Zahl, Zeitbalken, Board, Auswertung) → Ergebnis. */
 (function(){
 'use strict';
-const CK=window.Checkout,$=s=>document.querySelector(s),NS='http://www.w3.org/2000/svg';
+const CK=window.Checkout,$=s=>document.querySelector(s);
 const ROUND=10,KEY_SET='dcbb-ct-set',KEY_BEST='dcbb-ct-best';
 const store={get:k=>{try{return localStorage.getItem(k)}catch(e){return null}},set:(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}}};
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -38,25 +38,14 @@ const elapsed=()=>G.used+(G.run?performance.now()-G.t0:0);
 function pause(){if(G&&G.run){G.used+=performance.now()-G.t0;G.run=false}}
 function resume(){if(G&&!G.run&&G.state==='offen'){G.t0=performance.now();G.run=true;startTick()}}
 
-/* ---------- Board (SVG) ---------- */
-function arc(r1,r2,a1,a2){const p=(r,a)=>`${(Math.sin(a)*r).toFixed(2)} ${(-Math.cos(a)*r).toFixed(2)}`;
-  return`M${p(r1,a1)}L${p(r2,a1)}A${r2} ${r2} 0 0 1 ${p(r2,a2)}L${p(r1,a2)}A${r1} ${r1} 0 0 0 ${p(r1,a1)}Z`}
-function boardSVG(){const R=CK.RING,V=R.view;let s=`<svg id="ctBoard" viewBox="${-V} ${-V} ${2*V} ${2*V}" role="img" aria-label="Dartboard zum Antippen"><circle r="${V}" class="b-bg"/>`;
-  CK.ORDER.forEach((n,i)=>{const a1=(i*18-9)*Math.PI/180,a2=(i*18+9)*Math.PI/180,ev=i%2===0;
-    s+=`<path d="${arc(R.outerBull,R.triIn,a1,a2)}" class="seg ${ev?'s-d':'s-l'}" data-id="S${n}"/>`;
-    s+=`<path d="${arc(R.triIn,R.triOut,a1,a2)}" class="seg ${ev?'r':'g'}" data-id="T${n}"/>`;
-    s+=`<path d="${arc(R.triOut,R.dblIn,a1,a2)}" class="seg ${ev?'s-d':'s-l'}" data-id="S${n}"/>`;
-    s+=`<path d="${arc(R.dblIn,R.dblOut,a1,a2)}" class="seg ${ev?'r':'g'}" data-id="D${n}"/>`;
-    const a=i*18*Math.PI/180;s+=`<text x="${(Math.sin(a)*R.num).toFixed(1)}" y="${(-Math.cos(a)*R.num).toFixed(1)}" class="b-num">${n}</text>`});
-  s+=`<circle r="${R.outerBull}" class="seg g" data-id="S25"/><circle r="${R.bull}" class="seg r" data-id="D25"/>`;
-  s+=`<g id="ctDots"></g><g id="ctMarks"></g></svg>`;return s}
+/* ---------- Board (gemeinsames Bauteil js/board.js) ---------- */
+const boardSVG=()=>Board.svg({id:'ctBoard',label:'Dartboard zum Antippen',tap:true});
 function flash(id){document.querySelectorAll(`#ctBoard [data-id="${id}"]`).forEach(el=>{el.classList.remove('fl');void el.getBoundingClientRect();el.classList.add('fl')})}
 function svgPoint(svg,e){const m=svg.getScreenCTM();if(!m)return null;const p=new DOMPoint(e.clientX,e.clientY).matrixTransform(m.inverse());return[p.x,p.y]}
-function drawDots(){const g=$('#ctDots');if(!g)return;g.innerHTML=G.pts.map(([x,y])=>`<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="7" class="dot"/>`).join('')}
-function drawMarks(route){const g=$('#ctMarks');if(!g)return;
-  g.innerHTML=route?route.ids.map((id,k)=>{let[x,y]=CK.center(id);
-    if(route.ids.indexOf(id)<k){x+=20;y+=20}  // gleiches Feld zweimal: leicht versetzt
-    return`<g class="mk"><circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="17"/><text x="${x.toFixed(1)}" y="${y.toFixed(1)}">${k+1}</text></g>`}).join(''):''}
+function drawDots(){const g=$('#ctBoard .b-dots');if(!g)return;g.innerHTML=G.pts.map(([x,y])=>`<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="7" class="dot"/>`).join('')}
+function drawMarks(route){const g=$('#ctBoard .b-marks');if(!g)return;
+  /* empfohlener Weg: gelbe Punkte 1–2–3 mittig im Feld; gleiches Feld zweimal → seitlich versetzt */
+  g.innerHTML=route?route.ids.map((id,k)=>Board.marker(Board.pos(id,{same:route.ids.slice(0,k).filter(x=>x===id).length}),k+1,'rec')).join(''):''}
 
 /* ---------- Eingabe ---------- */
 function onBoard(e){
@@ -69,7 +58,7 @@ function onBoard(e){
   const ev=CK.evaluate(cur(),G.darts,false);
   if(ev.state==='fertig')finish(ev);else drawPlay();
 }
-function back(){if(mode!=='play'||G.state!=='offen'||!G.darts.length)return;G.darts.pop();G.pts.pop();drawPlay()}
+function undo(){if(mode!=='play'||G.state!=='offen'||!G.darts.length)return;G.darts.pop();G.pts.pop();drawPlay()}
 function bogey(){if(mode!=='play'||G.state!=='offen')return;finish(CK.evaluate(cur(),[],true))}
 function finish(ev){
   pause();G.state='fertig';G.ev=ev;
@@ -80,7 +69,7 @@ function finish(ev){
   drawPlay();
 }
 function next(){if(G.state!=='fertig')return;if(G.i+1>=ROUND){endRound();return}G.i++;startNumber();drawPlay();scrollTop()}
-function scrollTop(){const s=$('#v-checkout');if(s&&s.getBoundingClientRect().top<0)s.scrollIntoView()}
+function scrollTop(){const s=$('#v-training');if(s&&s.getBoundingClientRect().top<0)s.scrollIntoView()}
 
 /* ---------- Zeitbalken ---------- */
 function tick(){raf=0;if(!visible||mode!=='play'||!G||!G.run)return;
@@ -121,6 +110,8 @@ function drawSettings(){
   const b=bests(),bv=b[comboKey()];
   const ch=(grp,val,txt,on)=>`<button type="button" class="chip" data-g="${grp}" data-v="${val}" aria-pressed="${on}">${txt}</button>`;
   $('#ctOut').innerHTML=`
+  <a href="#training" class="back">← Training</a>
+  <h2>Checkout-Trainer</h2>
   <p class="mute small" style="margin:0 0 14px">10 Zahlen, Double Out. Tippe für jede Zahl deinen Weg auf das Board – jeder Tipp ist ein Dart. Geht die Zahl nicht mit drei Darts, drücke „Bogey“.</p>
   <div class="card ct-set">
     <div class="ct-opt"><span>Zahlenbereich</span><div class="chips">${ch('max',130,'41 – 130',SET.max===130)}${ch('max',170,'41 – 170',SET.max===170)}</div></div>
@@ -130,29 +121,35 @@ function drawSettings(){
   </div>
   <div class="row" style="margin-top:16px"><button type="button" class="btn pri ct-big" id="ctStart">Runde starten</button></div>`;
 }
+const okCount=()=>G.res.filter(r=>r.ok).length;
+/* Kopfzeile während einer Runde: ‹ Zurück + 3/10 links, Zahl groß in der Mitte, x richtig rechts */
+const headRow=(n,right)=>`<div class="tr-head"><span class="tr-hl"><button type="button" class="tr-back" data-abort>‹ Zurück</button><span>${G.i+1}/${ROUND}</span></span>
+  <div class="tr-mid"><small>Zahl</small><b class="num">${n}</b></div><span class="tr-right">${right}</span></div>`;
 function drawPlay(){
   const n=cur(),done=G.state==='fertig';
-  const head=done?(()=>{const ev=G.ev,r=G.slow?['Zu langsam','bad']:RATING[ev.result];
-      return`<div class="ct-res ${r[1]}"><b>${r[0]}</b>${G.slow?`<span>${ev.result==='richtig'?'Richtiger Weg – aber zu langsam':'Und: '+RATING[ev.result][0]}</span>`:''}</div>
-        <button type="button" class="btn pri ct-big" id="ctNext">${G.i+1>=ROUND?'Zum Ergebnis':'Weiter'}</button>`})()
-    :`<div class="ct-num"><span class="mute small">Zahl ${G.i+1} von ${ROUND}</span><b>${n}</b></div>
-      ${G.slow?'<div class="ct-slow">Zu langsam</div>':''}`;
   const chips=[0,1,2].map(k=>`<span class="ct-dart${G.darts[k]?'':' e'}">${G.darts[k]?esc(lab(G.darts[k])):'–'}</span>`).join('');
+  if(done){
+    const ev=G.ev,r=G.slow?['Zu langsam','bad']:RATING[ev.result];
+    $('#ctOut').innerHTML=`${headRow(n,`${okCount()} richtig`)}
+    <div class="ct-top"><div class="ct-res ${r[1]}"><b>${r[0]}</b>${G.slow?`<span>${ev.result==='richtig'?'Richtiger Weg – aber zu langsam':'Und: '+RATING[ev.result][0]}</span>`:''}</div>
+      <button type="button" class="btn pri ct-big" id="ctNext">${G.i+1>=ROUND?'Zum Ergebnis':'Weiter'}</button></div>
+    ${fbHTML()}
+    <div class="ct-darts"><span class="mute small">Dein Weg</span>${ev.reason==='bogey-ok'||ev.reason==='kein-bogey'?'<span class="ct-dart">Bogey</span>':chips}</div>
+    <div class="ct-board done">${boardSVG()}</div>
+    <button type="button" class="btn tr-end" data-abort>Training beenden</button>`;
+    drawDots();drawMarks(CK.isBogey(n)?null:CK.recommended(n)[0]);
+    window.Training&&Training.fit();return;
+  }
   /* Kein Rest-Hinweis während der Zahl: Den Rest rechnet man im Kopf. */
-  $('#ctOut').innerHTML=done?`
-  <div class="ct-top">${head}</div>
-  ${fbHTML()}
-  <div class="ct-darts"><span class="mute small">Dein Weg</span>${G.ev.reason==='bogey-ok'||G.ev.reason==='kein-bogey'?'<span class="ct-dart">Bogey</span>':chips}</div>
-  <div class="ct-board done">${boardSVG()}</div>`:`
-  <div class="ct-top">${head}</div>
-  <div class="ct-time${G.slow?' over':''}"><i id="ctBar" style="transform:scaleX(${Math.max(0,1-elapsed()/(G.sec*1000)).toFixed(4)})"></i></div>
-  <div class="ct-board">${boardSVG()}</div>
-  <div class="ct-darts">${chips}</div>
-  <div class="row ct-btns"><button type="button" class="btn" id="ctBack"${G.darts.length?'':' disabled'}>← Zurück</button><button type="button" class="btn" id="ctBogey">Bogey</button></div>`;
-  const svg=$('#ctBoard');svg.addEventListener('pointerdown',onBoard);
-  drawDots();
-  if(done){const rec=CK.isBogey(n)?null:CK.recommended(n)[0];drawMarks(rec)}
-  else startTick();
+  $('#ctOut').innerHTML=`<div class="tp ct-play">
+    ${headRow(n,G.slow?'<b class="tr-late">Zu langsam</b>':`${okCount()} richtig`)}
+    <div class="tr-bar${G.slow?' over':''}"><i id="ctBar" style="transform:scaleX(${Math.max(0,1-elapsed()/(G.sec*1000)).toFixed(4)})"></i></div>
+    <div class="tr-bw ct-bw">${boardSVG()}</div>
+    <div class="ct-darts">${chips}</div>
+    <div class="ct-btns"><button type="button" class="btn" id="ctUndo"${G.darts.length?'':' disabled'}>⌫ Dart löschen</button><button type="button" class="btn" id="ctBogey">Bogey</button></div>
+  </div>`;
+  $('#ctBoard').addEventListener('pointerdown',onBoard);
+  drawDots();window.Training&&Training.fit();startTick();
 }
 function endRound(){
   mode='done';const x=G.res.filter(r=>r.ok).length,b=bests(),k=`${G.max}-${G.sec}`,prev=b[k];
@@ -168,25 +165,25 @@ function drawDone(){
   <div class="ct-score"><b>${x} von ${ROUND}</b><span>richtig</span>${G.newBest?'<div class="ct-newbest">Neuer Bestwert!</div>':''}
     <div class="small mute">Bereich 41–${G.max} · ${G.sec} Sek. pro Zahl · Bestwert ${bests()[`${G.max}-${G.sec}`]??x} von ${ROUND}</div></div>
   <div class="ct-tw"><table class="ct-tab"><thead><tr><th>Zahl</th><th>Dein Weg</th><th>Empfohlen</th><th>Bewertung</th></tr></thead><tbody>${rows}</tbody></table></div>
-  <div class="row" style="margin-top:16px;gap:10px"><button type="button" class="btn pri ct-big" id="ctAgain">Neue Runde</button><button type="button" class="btn" id="ctSettings">Einstellungen</button></div>`;
+  <div class="row" style="margin-top:16px;gap:10px"><button type="button" class="btn pri ct-big" id="ctAgain">Neue Runde</button><button type="button" class="btn" id="ctSettings">Einstellungen</button><a class="btn" href="#training">Zur Übersicht</a></div>`;
 }
-function draw(){$('#v-checkout').classList.toggle('playing',mode==='play');if(mode==='set')drawSettings();else if(mode==='play')drawPlay();else drawDone()}
+function draw(){document.body.classList.toggle('tplay',mode==='play');if(mode==='set')drawSettings();else if(mode==='play')drawPlay();else drawDone()}
 
 /* ---------- Klicks (einmal am Container) ---------- */
 function onClick(e){const t=e.target.closest('button');if(!t)return;
   if(t.dataset.g){const g=t.dataset.g,v=+t.dataset.v;SET[g]=g==='vib'?!!v:v;saveSet();if(g==='vib'&&SET.vib)buzz(20);drawSettings();return}
   switch(t.id){case'ctStart':case'ctAgain':newRound();break;case'ctSettings':mode='set';G=null;draw();break;
-    case'ctBack':back();break;case'ctBogey':bogey();break;case'ctNext':next();break}}
+    case'ctUndo':undo();break;case'ctBogey':bogey();break;case'ctNext':next();break}}
 
-/* ---------- Sichtbarkeit (von app.js gesteuert) ---------- */
+/* ---------- Sichtbarkeit (von js/training.js gesteuert) ---------- */
 function show(){
   if(!built){built=true;$('#ctOut').addEventListener('click',onClick)}
-  if(visible)return;visible=true;
-  draw();if(mode==='play')resume(); // Zeit läuft weiter, wo sie stand
+  visible=true;draw();if(mode==='play')resume();
 }
-function hide(){if(!visible)return;pause();
-  visible=false;if(raf){cancelAnimationFrame(raf);raf=0}}
+/* Abbruch (‹ Zurück, Training beenden, Bereich verlassen): Timer stoppen, Runde verwerfen – zählt nicht für den Bestwert */
+function abort(){pause();visible=false;if(raf){cancelAnimationFrame(raf);raf=0}G=null;mode='set';document.body.classList.remove('tplay')}
 document.addEventListener('visibilitychange',()=>{if(!visible||mode!=='play')return;if(document.hidden)pause();else resume()});
+const bestText=()=>{const v=bests()[comboKey()];return v!=null?`Bestwert ${v} von ${ROUND} (41–${SET.max}, ${SET.sec} Sek.)`:'Noch kein Bestwert'};
 
-window.Trainer={show,hide,_state:()=>({mode,G,SET})};
+window.Trainer={show,abort,bestText,_state:()=>({mode,G,SET})};
 })();

@@ -469,15 +469,15 @@ function renderDaten(){
 }
 
 /* ---------- Routing ---------- */
-function view(){const h=location.hash.slice(1);if(h.startsWith('spiel-')||h.startsWith('m-'))return'spiel';if(h==='gegner')return'mannschaften';return['spiele','mannschaften','duell','checkout','daten'].includes(h)?h:'spiele'}
+function view(){const h=location.hash.slice(1);if(h.startsWith('spiel-')||h.startsWith('m-'))return'spiel';if(h==='gegner')return'mannschaften';if(h==='checkout'||h==='training'||h.startsWith('training-'))return'training';return['spiele','mannschaften','duell','daten'].includes(h)?h:'spiele'}
 let lastMatch='';
-function render(){const v=view();['spiele','mannschaften','duell','checkout','spiel','daten'].forEach(x=>$('#v-'+x).hidden=x!==v);
-  document.body.classList.toggle('ct-on',v==='checkout');
+function render(){const v=view();['spiele','mannschaften','duell','training','spiel','daten'].forEach(x=>$('#v-'+x).hidden=x!==v);
+  document.body.classList.toggle('ct-on',v==='training');
   document.querySelectorAll('nav a').forEach(a=>{const on=a.hash==='#'+v||(v==='spiel'&&a.hash==='#spiele');if(on)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
   if(v!=='spiel')document.title='DC.BB.NBG';
-  /* Checkout Trainer braucht keine Spielberichte – läuft auch ohne Daten */
-  if(v==='checkout'){document.title='Checkout Trainer · DC.BB.NBG';window.Trainer&&Trainer.show();return}
-  window.Trainer&&Trainer.hide();
+  /* Training braucht keine Spielberichte – läuft auch ohne Daten */
+  if(v==='training'){window.Training&&Training.show(location.hash.slice(1));return}
+  window.Training&&Training.hide();
   if(!S.loaded)return;
   C=club();
   if(v==='spiele')renderSpiele();else if(v==='mannschaften')renderMannschaften();else if(v==='daten')renderDaten();else if(v==='duell')renderDuell();
@@ -501,7 +501,7 @@ async function load(){
     st.classList.toggle('off',cached);
     const changed=sig!==lastSig;lastSig=sig;S.loaded=true;if(changed)PLX=null;
     const busy=document.activeElement?.matches?.('input,select,textarea');
-    if(changed&&!busy&&view()!=='checkout')render(); // laufende Trainer-Runde nicht stören
+    if(changed&&!busy&&view()!=='training')render(); // laufende Trainer-Runde nicht stören
   }catch(e){
     st.textContent=S.loaded?'Keine Verbindung – es wird der zuletzt geladene Stand angezeigt.':'Daten konnten nicht geladen werden. Bitte mit Internet einmal öffnen, danach geht es auch offline.';
     st.classList.add('off');
