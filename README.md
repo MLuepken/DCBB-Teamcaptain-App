@@ -18,11 +18,13 @@ Die Setzlisten-Planung wird nur **auf dem eigenen Handy** gespeichert. Die gemei
 - **Spiele:** anstehende und vergangene Spiele mit beiden Vereinslogos. Ein Tipp auf ein Spiel öffnet Einschätzung, Vergleich und Setzliste.
 - **Mannschaften:** Kennzahlen, Bestleistungen (180er, Highscores, Finishes, Shortgames), Spieler mit aufklappbaren Details, Doppel und Setzlisten.
 - **Duell:** zwei beliebige Spieler vergleichen. Zeigt die Siegchance im Einzel (dasselbe Modell wie in der Setzliste), Kennzahlen und direkte Duelle.
-- **Training:** Übersicht mit vier Übungen (je 10 Aufgaben pro Runde, Bestwert je Übung und Einstellung nur auf dem eigenen Handy, läuft ohne Spielberichte und offline):
+- **Training:** Übersicht mit fünf Übungen (Einstellungen und Bestwerte nur auf dem eigenen Handy, läuft ohne Spielberichte und offline):
   - **Checkout-Trainer:** 10 zufällige Zahlen (41–130 oder 41–170, Double Out). Den Weg auf das Board tippen, jeder Tipp ist ein Dart; geht die Zahl nicht mit drei Darts, „Bogey“ drücken. Danach Bewertung (Richtig / Geht, aber schwach / Falsch / Zu langsam), empfohlener Weg auf dem Board (1–2–3), Begründung und Fehlwurf-Tipp.
   - **Neuer Rest:** Rest 40–350, drei Darts erscheinen nacheinander auf dem Board, neuen Rest eintippen; überworfen → „Bust“.
   - **Scoring mit Checkout:** Rest 2–170, geworfenen Score eintippen; ausgecheckt → grüner Knopf „Check“.
   - **Scoring ohne Checkout:** Anfängerübung, drei zufällige Darts, nur zusammenzählen.
+  - **Stell dich:** Start mit Rest über 170 (171–280, 280–350 oder 171–350), Aufnahmen eintippen (Schnelltasten zählen sofort, Ziffern + ✓ = Score, Ziffern + „Rest-Score“ = neuer Rest). Bis 170 wird der Rest grün, Bogey orange; weiterspielen und auschecken erlaubt. Statistik zum ersten Übergang auf ≤ 170, optionaler Timer (10/15/20 Min.). Freies Training ohne Runde und Bestwert.
+  Die ersten vier Übungen haben 10 Aufgaben pro Runde und einen Bestwert je Übung und Einstellung.
   Während einer Aufgabe passt alles auf einen Handy-Bildschirm. „‹ Zurück“ bzw. „Training beenden“ bricht die Runde ab (zählt nicht für den Bestwert).
 
 Logos: `data/meta.json` → `logos` ordnet dem **Vereinsnamen** (Teamname ohne Buchstaben am Ende) eine Datei in `data/logos/` zu. Fehlt ein Logo, zeigt die App die Initialen.
@@ -38,7 +40,8 @@ js/checkout.js          Checkout-Logik (Finish-Wege, Bewertung, Board-Geometrie)
 js/board.js             gemeinsames Dartboard für alle Übungen (Zeichnen, Trefferpunkte mittig im Feld)
 js/trainer.js           Checkout-Trainer: Einstellungen, Runde, Ergebnis
 js/rechnen.js           Rechen-Übungen Neuer Rest / Scoring mit und ohne Checkout (aus dem Prototyp)
-js/training.js          Bereich „Training“: Übersicht und Umschalten (#training, #training-checkout, -rest, -score, -frei)
+js/stelldich.js         Übung „Stell dich“ (aus dem Prototyp)
+js/training.js          Bereich „Training“: Übersicht und Umschalten (#training, #training-checkout, -rest, -score, -frei, -stell)
 sw.js                   Offline-Modus (bei Änderungen an App-Dateien VERSION erhöhen)
 manifest.webmanifest    Installierbarkeit
 data/reports.json       Spielberichte  (ID → Bericht, 12 Spiele je Bericht)
