@@ -3,7 +3,7 @@
   "heim": "DC Board Bros NBG A",
   "gast": "TuS Weene Dart C",
   "liga": "Bezirksklasse",
-  "datum": "",
+  "datum": "2026-08-22",
   "best_seiten": ["h", "g"],
   "best": [
    {"seite": "h", "spieler": ["Andre Rosenboom"], "art": "Highfinish", "wert": 100, "anzahl": 1},
@@ -35,7 +35,7 @@
   "heim": "DC Board Bros NBG A",
   "gast": "BW Lorup A",
   "liga": "Bezirksklasse",
-  "datum": "",
+  "datum": "2026-10-10",
   "best_seiten": ["h", "g"],
   "best": [
    {"seite": "g", "spieler": ["Hendrik Bruns"], "art": "Highscore", "wert": 180, "anzahl": 1},
@@ -73,7 +73,7 @@
   "heim": "DC Board Bros NBG A",
   "gast": "SV Esterwegen A",
   "liga": "Bezirksklasse",
-  "datum": "",
+  "datum": "2026-11-06",
   "best_seiten": ["h", "g"],
   "best": [
    {"seite": "h", "spieler": ["Marco Lüpken"], "art": "Bullfinish", "wert": 89, "anzahl": 1},
@@ -100,7 +100,7 @@
   "heim": "SV Olympia Laxten C",
   "gast": "DC Board Bros NBG A",
   "liga": "Bezirksklasse",
-  "datum": "",
+  "datum": "2026-11-20",
   "best_seiten": ["h", "g"],
   "best": [
    {"seite": "g", "spieler": ["Evgeni Demkin"], "art": "Shortgame", "wert": 16, "anzahl": 1},
@@ -134,7 +134,7 @@
   "heim": "DC Holterdiepolter A",
   "gast": "DC Board Bros NBG A",
   "liga": "Bezirksklasse",
-  "datum": "",
+  "datum": "2026-11-21",
   "best_seiten": ["h", "g"],
   "best": [
    {"seite": "g", "spieler": ["Marco Lüpken"], "art": "Highscore", "wert": 180, "anzahl": 1},
@@ -167,7 +167,7 @@
   "heim": "DC Board Bros NBG B",
   "gast": "Bockhorster Piele Schmieter A",
   "liga": "Kreisliga",
-  "datum": "",
+  "datum": "2026-08-23",
   "best_seiten": ["h", "g"],
   "best": [
    {"seite": "g", "spieler": ["Jens Plenter"], "art": "Highscore", "wert": 174, "anzahl": 1},
@@ -192,7 +192,7 @@
   "heim": "TuS Haren A",
   "gast": "DC Board Bros NBG B",
   "liga": "Kreisliga",
-  "datum": "",
+  "datum": "2026-09-05",
   "best_seiten": ["h", "g"],
   "best": [],
   "games": [
@@ -214,7 +214,7 @@
   "heim": "DC Board Bros NBG B",
   "gast": "VfL Rütenbrock C",
   "liga": "Kreisliga",
-  "datum": "",
+  "datum": "2026-09-27",
   "best_seiten": ["h", "g"],
   "best": [
    {"seite": "h", "spieler": ["Dennis Wilmes"], "art": "Highscore", "wert": 171, "anzahl": 1},
@@ -239,7 +239,7 @@
   "heim": "DC Board Bros NBG B",
   "gast": "Emsland-Darts B",
   "liga": "Kreisliga",
-  "datum": "",
+  "datum": "2026-10-11",
   "best_seiten": ["h", "g"],
   "best": [
    {"seite": "h", "spieler": ["Phillip Wessels"], "art": "Bullfinish", "wert": 107, "anzahl": 1},
@@ -270,7 +270,7 @@
   "heim": "SuS Rhede A",
   "gast": "DC Board Bros NBG B",
   "liga": "Kreisliga",
-  "datum": "",
+  "datum": "2026-10-23",
   "best_seiten": ["h", "g"],
   "best": [
    {"seite": "h", "spieler": ["Janik Falkenberg", "Marcel Connemann"], "art": "Shortgame Doppel", "wert": 18, "anzahl": 1}
@@ -294,7 +294,7 @@
   "heim": "DC Board Bros NBG B",
   "gast": "SV Hemsen A",
   "liga": "Kreisliga",
-  "datum": "",
+  "datum": "2026-11-14",
   "best_seiten": ["h", "g"],
   "best": [
    {"seite": "g", "spieler": ["Christoph Abeln"], "art": "Highscore", "wert": 180, "anzahl": 1},
@@ -323,7 +323,7 @@
   "heim": "SV Eintracht Neulangen A",
   "gast": "DC Board Bros NBG B",
   "liga": "Kreisliga",
-  "datum": "",
+  "datum": "2026-11-20",
   "best_seiten": ["h", "g"],
   "best": [
    {"seite": "g", "spieler": ["Louis Stindt"], "art": "Highfinish", "wert": 112, "anzahl": 1},
@@ -348,7 +348,7 @@
   "heim": "DC Board Bros NBG C",
   "gast": "SV Eiche Wehm X Darts im Emsland B",
   "liga": "Kreisklasse",
-  "datum": "",
+  "datum": "2026-08-22",
   "best_seiten": ["h", "g"],
   "best": [
    {"seite": "g", "spieler": ["Daniel Vukelic"], "art": "Highscore", "wert": 180, "anzahl": 1},
@@ -373,7 +373,7 @@
   "heim": "DC Board Bros NBG C",
   "gast": "Heidjer DC A",
   "liga": "Kreisklasse",
-  "datum": "",
+  "datum": "2026-10-10",
   "best_seiten": ["h", "g"],
   "best": [
    {"seite": "h", "spieler": ["Hannes Eilers"], "art": "Highscore", "wert": 180, "anzahl": 1},
@@ -406,7 +406,7 @@
   "heim": "SV Frisia Vrees B",
   "gast": "DC Board Bros NBG C",
   "liga": "Kreisklasse",
-  "datum": "",
+  "datum": "2026-10-23",
   "best_seiten": ["h", "g"],
   "best": [
    {"seite": "h", "spieler": ["Christian Tönies"], "art": "Highscore", "wert": 180, "anzahl": 1},
@@ -431,7 +431,7 @@
   "heim": "DC Board Bros NBG C",
   "gast": "SV Eiche Wehm X Darts im Emsland C",
   "liga": "Kreisklasse",
-  "datum": "",
+  "datum": "2026-11-07",
   "best_seiten": ["h", "g"],
   "best": [
    {"seite": "h", "spieler": ["Julian Langen"], "art": "Highscore", "wert": 180, "anzahl": 2},
@@ -456,7 +456,7 @@
   "heim": "DC Board Bros NBG C",
   "gast": "Viktoria Darters A",
   "liga": "Kreisklasse",
-  "datum": "",
+  "datum": "2026-11-27",
   "best_seiten": ["h", "g"],
   "best": [],
   "games": [
@@ -478,7 +478,7 @@
   "heim": "DC Board Bros NBG D",
   "gast": "Heidjer DC B",
   "liga": "Kreisklasse",
-  "datum": "",
+  "datum": "2026-09-27",
   "best_seiten": ["h", "g"],
   "best": [
    {"seite": "h", "spieler": ["Caro Albers"], "art": "Bullfinish", "wert": 66, "anzahl": 1},
@@ -503,7 +503,7 @@
   "heim": "SV Eiche Wehm X Darts im Emsland C",
   "gast": "DC Board Bros NBG D",
   "liga": "Kreisklasse",
-  "datum": "",
+  "datum": "2026-10-10",
   "best_seiten": ["h", "g"],
   "best": [
    {"seite": "g", "spieler": ["Stefan Albers"], "art": "Highscore", "wert": 180, "anzahl": 1}
@@ -527,7 +527,7 @@
   "heim": "DC Board Bros NBG D",
   "gast": "Heidjer DC A",
   "liga": "Kreisklasse",
-  "datum": "",
+  "datum": "2026-10-25",
   "best_seiten": ["h", "g"],
   "best": [
    {"seite": "h", "spieler": ["Frank Albers"], "art": "Highscore", "wert": 180, "anzahl": 1},
@@ -553,7 +553,7 @@
   "heim": "DC Board Bros NBG D",
   "gast": "SV Frisia Vrees B",
   "liga": "Kreisklasse",
-  "datum": "",
+  "datum": "2026-10-30",
   "best_seiten": ["h", "g"],
   "best": [
    {"seite": "h", "spieler": ["Manuel Kerssens"], "art": "Highscore", "wert": 171, "anzahl": 1}
@@ -577,7 +577,7 @@
   "heim": "SV Esterwegen B",
   "gast": "DC Board Bros NBG D",
   "liga": "Kreisklasse",
-  "datum": "",
+  "datum": "2026-11-27",
   "best_seiten": ["h", "g"],
   "best": [
    {"seite": "g", "spieler": ["Frank Albers"], "art": "Highfinish", "wert": 115, "anzahl": 1},
@@ -607,7 +607,7 @@
   "heim": "DC Board Bros NBG D",
   "gast": "DC Board Bros NBG C",
   "liga": "Kreisklasse",
-  "datum": "",
+  "datum": "2026-09-06",
   "best_seiten": ["h", "g"],
   "best": [
    {"seite": "g", "spieler": ["Hannes Eilers", "Bennet Noah Antons"], "art": "Shortgame Doppel", "wert": 18, "anzahl": 1},
@@ -632,7 +632,7 @@
   "heim": "Emsland-Darts A",
   "gast": "DC Board Bros NBG A",
   "liga": "Bezirksklasse",
-  "datum": "",
+  "datum": "2026-12-05",
   "best_seiten": ["h", "g"],
   "best": [
    {"seite": "g", "spieler": ["Andre Rosenboom"], "art": "Highscore", "wert": 180, "anzahl": 1},
@@ -690,7 +690,7 @@
   "heim": "Heidjer DC B",
   "gast": "DC Board Bros NBG C",
   "liga": "Kreisklasse",
-  "datum": "",
+  "datum": "2026-12-04",
   "best_seiten": ["h", "g"],
   "best": [
    {"seite": "g", "spieler": ["Hannes Eilers"], "art": "Highfinish", "wert": 100, "anzahl": 1},
@@ -715,7 +715,7 @@
   "heim": "SV Eiche Wehm X Darts im Emsland B",
   "gast": "DC Board Bros NBG D",
   "liga": "Kreisklasse",
-  "datum": "",
+  "datum": "2026-12-05",
   "best_seiten": ["h", "g"],
   "best": [
    {"seite": "g", "spieler": ["Daniel Dinklage"], "art": "Highscore", "wert": 180, "anzahl": 1},
@@ -742,7 +742,7 @@
   "heim": "SV Hemsen A",
   "gast": "SV Viktoria Ahlen-Steinbild B",
   "liga": "Kreisliga",
-  "datum": "",
+  "datum": "2026-08-22",
   "games": [
    {"h": ["Christoph Abeln"], "g": ["Julian Bendel"], "lh": 1, "lg": 3, "ah": 52.6, "ag": 59.4},
    {"h": ["Dominik Abeln"], "g": ["Niko Bohse"], "lh": 3, "lg": 1, "ah": 58.8, "ag": 54.9},
@@ -762,7 +762,7 @@
   "heim": "Emsland-Darts B",
   "gast": "SV Viktoria Ahlen-Steinbild B",
   "liga": "Kreisliga",
-  "datum": "",
+  "datum": "2026-09-05",
   "games": [
    {"h": ["Nils Lammers"], "g": ["Julian Bendel"], "lh": 1, "lg": 3, "ah": 43.7, "ag": 56.0},
    {"h": ["Maika Edel"], "g": ["Niko Bohse"], "lh": 0, "lg": 3, "ah": 34.5, "ag": 36.7},
@@ -782,7 +782,7 @@
   "heim": "SuS Rhede A",
   "gast": "SV Viktoria Ahlen-Steinbild B",
   "liga": "Kreisliga",
-  "datum": "",
+  "datum": "2026-09-26",
   "games": [
    {"h": ["Stefan Husmann"], "g": ["Niko Bohse"], "lh": 1, "lg": 3, "ah": 45.5, "ag": 47.7},
    {"h": ["Janik Falkenberg"], "g": ["Julian Bendel"], "lh": 1, "lg": 3, "ah": 59.8, "ag": 67.3},
@@ -802,7 +802,7 @@
   "heim": "SV Viktoria Ahlen-Steinbild B",
   "gast": "BW Lorup B",
   "liga": "Kreisliga",
-  "datum": "",
+  "datum": "2026-10-10",
   "best_seiten": ["h", "g"],
   "best": [
    {"seite": "g", "spieler": ["Christoph Bruns"], "art": "Highfinish", "wert": 111, "anzahl": 1},
@@ -831,7 +831,7 @@
   "heim": "TuS Haren A",
   "gast": "SV Viktoria Ahlen-Steinbild B",
   "liga": "Kreisliga",
-  "datum": "",
+  "datum": "2026-11-06",
   "games": [
    {"h": ["Ingo Heuving"], "g": ["Julian Bendel"], "lh": 2, "lg": 3, "ah": 58.1, "ag": 61.1},
    {"h": ["Marvin Schmidt"], "g": ["Niko Bohse"], "lh": 0, "lg": 3, "ah": 41.9, "ag": 49.5},
@@ -851,7 +851,7 @@
   "heim": "SV Viktoria Ahlen-Steinbild B",
   "gast": "SV Eintracht Neulangen A",
   "liga": "Kreisliga",
-  "datum": "",
+  "datum": "2026-11-14",
   "games": [
    {"h": ["Julian Bendel"], "g": ["Dirk Grave"], "lh": 3, "lg": 1, "ah": 64.3, "ag": 60.6},
    {"h": ["Niko Bohse"], "g": ["Jarno Schulte"], "lh": 3, "lg": 0, "ah": 58.6, "ag": 48.4},
@@ -871,7 +871,7 @@
   "heim": "SV Viktoria Ahlen-Steinbild B",
   "gast": "Bockhorster Piele Schmieter A",
   "liga": "Kreisliga",
-  "datum": "",
+  "datum": "2026-11-28",
   "games": [
    {"h": ["Jakob Plock"], "g": ["Guido Hesselbrock"], "lh": 3, "lg": 2, "ah": 61.2, "ag": 50.6},
    {"h": ["Julian Bendel"], "g": ["Jens Plenter"], "lh": 2, "lg": 3, "ah": 62.5, "ag": 63.5},
@@ -891,7 +891,7 @@
   "heim": "DC Holterdiepolter A",
   "gast": "SV Mehrenkamp B",
   "liga": "Bezirksklasse",
-  "datum": "",
+  "datum": "2026-08-21",
   "best_seiten": ["h", "g"],
   "best": [
    {"seite": "h", "spieler": ["Dennis Oltmanns"], "art": "Highscore", "wert": 180, "anzahl": 1},
@@ -919,7 +919,7 @@
   "heim": "SV Esterwegen A",
   "gast": "SV Mehrenkamp B",
   "liga": "Bezirksklasse",
-  "datum": "",
+  "datum": "2026-09-26",
   "best_seiten": ["h", "g"],
   "best": [
    {"seite": "g", "spieler": ["Marcel Meinking"], "art": "Highscore", "wert": 180, "anzahl": 1},
@@ -946,7 +946,7 @@
   "heim": "SV Mehrenkamp B",
   "gast": "SV Polle A",
   "liga": "Bezirksklasse",
-  "datum": "",
+  "datum": "2026-10-09",
   "best_seiten": ["h", "g"],
   "best": [
    {"seite": "h", "spieler": ["Kevin Blömer"], "art": "Highscore", "wert": 180, "anzahl": 2},
@@ -976,7 +976,7 @@
   "heim": "SV Mehrenkamp B",
   "gast": "Emsland-Darts A",
   "liga": "Bezirksklasse",
-  "datum": "",
+  "datum": "2026-10-23",
   "best_seiten": ["h", "g"],
   "best": [],
   "games": [
@@ -998,7 +998,7 @@
   "heim": "TuS Weene Dart C",
   "gast": "SV Mehrenkamp B",
   "liga": "Bezirksklasse",
-  "datum": "",
+  "datum": "2026-11-07",
   "best_seiten": ["h", "g"],
   "best": [
    {"seite": "g", "spieler": ["Marcel Meinking"], "art": "Bullfinish", "wert": 55, "anzahl": 1},
@@ -1024,7 +1024,7 @@
   "heim": "SV Mehrenkamp B",
   "gast": "DC Germania 95 A",
   "liga": "Bezirksklasse",
-  "datum": "",
+  "datum": "2026-11-27",
   "best_seiten": ["h", "g"],
   "best": [
    {"seite": "g", "spieler": ["Christian Kolter"], "art": "Highscore", "wert": 180, "anzahl": 1},
@@ -1051,7 +1051,7 @@
   "heim": "SV Mehrenkamp B",
   "gast": "BW Lorup A",
   "liga": "Bezirksklasse",
-  "datum": "",
+  "datum": "2026-12-04",
   "best_seiten": ["h", "g"],
   "best": [
    {"seite": "g", "spieler": ["Hendrik Bruns"], "art": "Shortgame", "wert": 16, "anzahl": 1},
@@ -1077,7 +1077,7 @@
   "heim": "SV Polle A",
   "gast": "TuS Weene Dart C",
   "liga": "Bezirksklasse",
-  "datum": "",
+  "datum": "2026-12-04",
   "best_seiten": ["h", "g"],
   "best": [
    {"seite": "h", "spieler": ["Arne Breer"], "art": "Highfinish", "wert": 115, "anzahl": 1},
@@ -1108,7 +1108,7 @@
   "heim": "SV Polle A",
   "gast": "SV Esterwegen A",
   "liga": "Bezirksklasse",
-  "datum": "",
+  "datum": "2026-11-27",
   "best_seiten": ["h", "g"],
   "best": [
    {"seite": "g", "spieler": ["Willi Thomes"], "art": "Highfinish", "wert": 120, "anzahl": 1},
@@ -1135,7 +1135,7 @@
   "heim": "DC Germania 95 A",
   "gast": "SV Polle A",
   "liga": "Bezirksklasse",
-  "datum": "",
+  "datum": "2026-11-07",
   "best_seiten": ["h", "g"],
   "best": [
    {"seite": "h", "spieler": ["Christian Kolter"], "art": "Highscore", "wert": 180, "anzahl": 1},
@@ -1164,7 +1164,7 @@
   "heim": "SV Polle A",
   "gast": "SV Olympia Laxten C",
   "liga": "Bezirksklasse",
-  "datum": "",
+  "datum": "2026-10-23",
   "best_seiten": ["h", "g"],
   "best": [
    {"seite": "g", "spieler": ["Andreas Hüsken"], "art": "Highscore", "wert": 171, "anzahl": 1},
@@ -1194,7 +1194,7 @@
   "heim": "SV Polle A",
   "gast": "DC Holterdiepolter A",
   "liga": "Bezirksklasse",
-  "datum": "",
+  "datum": "2026-10-16",
   "best_seiten": ["h", "g"],
   "best": [
    {"seite": "g", "spieler": ["Dennis Oltmanns"], "art": "Bullfinish", "wert": 84, "anzahl": 1},
@@ -1224,7 +1224,7 @@
   "heim": "Emsland-Darts A",
   "gast": "SV Polle A",
   "liga": "Bezirksklasse",
-  "datum": "",
+  "datum": "2026-08-28",
   "best_seiten": ["h", "g"],
   "best": [
    {"seite": "h", "spieler": ["Matthias Grottke"], "art": "Highfinish", "wert": 100, "anzahl": 1},
@@ -1250,7 +1250,7 @@
   "heim": "Viktoria Darters A",
   "gast": "SV Eiche Wehm X Darts im Emsland B",
   "liga": "Kreisklasse",
-  "datum": "",
+  "datum": "2026-11-06",
   "best_seiten": ["h", "g"],
   "best": [
    {"seite": "g", "spieler": ["Fabian Walter"], "art": "Shortgame", "wert": 17, "anzahl": 1},
@@ -1280,7 +1280,7 @@
   "heim": "Heidjer DC B",
   "gast": "Viktoria Darters A",
   "liga": "Kreisklasse",
-  "datum": "",
+  "datum": "2026-10-23",
   "best_seiten": ["h", "g"],
   "best": [
    {"seite": "g", "spieler": ["Marcel Davids"], "art": "Highscore", "wert": 180, "anzahl": 1}
@@ -1304,7 +1304,7 @@
   "heim": "Viktoria Darters A",
   "gast": "SV Frisia Vrees B",
   "liga": "Kreisklasse",
-  "datum": "",
+  "datum": "2026-09-25",
   "best_seiten": ["h", "g"],
   "best": [
    {"seite": "h", "spieler": ["Jan Albrecht"], "art": "Highfinish", "wert": 116, "anzahl": 1}
@@ -1328,7 +1328,7 @@
   "heim": "Viktoria Darters A",
   "gast": "SV Esterwegen B",
   "liga": "Kreisklasse",
-  "datum": "",
+  "datum": "2026-09-04",
   "best_seiten": ["h", "g"],
   "best": [
    {"seite": "h", "spieler": ["Mario Bloem"], "art": "Highscore", "wert": 180, "anzahl": 1}
@@ -1352,7 +1352,7 @@
   "heim": "Viktoria Darters A",
   "gast": "Heidjer DC A",
   "liga": "Kreisklasse",
-  "datum": "",
+  "datum": "2026-08-21",
   "best_seiten": ["h", "g"],
   "best": [
    {"seite": "g", "spieler": ["Markus Müller"], "art": "Highscore", "wert": 180, "anzahl": 1},
@@ -1380,7 +1380,7 @@
   "heim": "SV Eiche Wehm X Darts im Emsland B",
   "gast": "SV Esterwegen B",
   "liga": "Kreisklasse",
-  "datum": "",
+  "datum": "2026-09-26",
   "best_seiten": ["g"],
   "best": [],
   "games": [
@@ -1402,7 +1402,7 @@
   "heim": "Heidjer DC B",
   "gast": "SV Esterwegen B",
   "liga": "Kreisklasse",
-  "datum": "",
+  "datum": "2026-08-21",
   "best_seiten": ["g"],
   "best": [],
   "games": [
@@ -1424,7 +1424,7 @@
   "heim": "SV Esterwegen B",
   "gast": "SV Frisia Vrees B",
   "liga": "Kreisklasse",
-  "datum": "",
+  "datum": "2026-10-10",
   "best_seiten": ["h", "g"],
   "best": [
    {"seite": "h", "spieler": ["Marco Büter"], "art": "Bullfinish", "wert": 68, "anzahl": 1}
@@ -1448,7 +1448,7 @@
   "heim": "SV Esterwegen B",
   "gast": "SV Eiche Wehm X Darts im Emsland C",
   "liga": "Kreisklasse",
-  "datum": "",
+  "datum": "2026-10-23",
   "best_seiten": ["h", "g"],
   "best": [
    {"seite": "g", "spieler": ["Conan Overbeck"], "art": "Highscore", "wert": 180, "anzahl": 1},
@@ -1474,7 +1474,7 @@
   "heim": "Heidjer DC A",
   "gast": "SV Esterwegen B",
   "liga": "Kreisklasse",
-  "datum": "",
+  "datum": "2026-11-06",
   "best_seiten": ["g"],
   "best": [],
   "games": [
@@ -1496,7 +1496,7 @@
   "heim": "DC Germania 95 A",
   "gast": "SV Olympia Laxten C",
   "liga": "Bezirksklasse",
-  "datum": "",
+  "datum": "2026-09-12",
   "best_seiten": ["h", "g"],
   "best": [
    {"seite": "h", "spieler": ["Mark Timmer"], "art": "Highfinish", "wert": 115, "anzahl": 1},
@@ -1521,7 +1521,7 @@
   "heim": "DC Germania 95 A",
   "gast": "DC Holterdiepolter A",
   "liga": "Bezirksklasse",
-  "datum": "",
+  "datum": "2026-09-25",
   "best_seiten": ["h", "g"],
   "best": [
    {"seite": "h", "spieler": ["Thorsten Schenk"], "art": "Bullfinish", "wert": 50, "anzahl": 1},
@@ -1552,7 +1552,7 @@
   "heim": "Emsland-Darts A",
   "gast": "DC Germania 95 A",
   "liga": "Bezirksklasse",
-  "datum": "",
+  "datum": "2026-10-10",
   "best_seiten": ["h", "g"],
   "best": [
    {"seite": "g", "spieler": ["Christian Kolter"], "art": "Shortgame", "wert": 17, "anzahl": 1},
@@ -1577,7 +1577,7 @@
   "heim": "DC Germania 95 A",
   "gast": "TuS Weene Dart C",
   "liga": "Bezirksklasse",
-  "datum": "",
+  "datum": "2026-10-24",
   "best_seiten": ["h", "g"],
   "best": [
    {"seite": "h", "spieler": ["Christian Kolter"], "art": "Highfinish", "wert": 150, "anzahl": 1},
@@ -1605,7 +1605,7 @@
   "heim": "BW Lorup A",
   "gast": "DC Germania 95 A",
   "liga": "Bezirksklasse",
-  "datum": "",
+  "datum": "2026-10-31",
   "best_seiten": ["h", "g"],
   "best": [
    {"seite": "h", "spieler": ["Heinrich Wilhelm Düttmann"], "art": "Highscore", "wert": 174, "anzahl": 1},
@@ -1640,7 +1640,7 @@
   "heim": "SV Esterwegen A",
   "gast": "DC Germania 95 A",
   "liga": "Bezirksklasse",
-  "datum": "",
+  "datum": "2026-12-04",
   "best_seiten": ["h", "g"],
   "best": [
    {"seite": "g", "spieler": ["Christian Kolter"], "art": "Shortgame", "wert": 18, "anzahl": 1},
@@ -1669,7 +1669,7 @@
   "heim": "SV Eintracht Neulangen A",
   "gast": "BW Lorup B",
   "liga": "Kreisliga",
-  "datum": "",
+  "datum": "2026-08-21",
   "best_seiten": ["h", "g"],
   "best": [
    {"seite": "g", "spieler": ["Matthias Schrand"], "art": "Highscore", "wert": 180, "anzahl": 1},
@@ -1694,7 +1694,7 @@
   "heim": "BW Lorup B",
   "gast": "SV Hemsen A",
   "liga": "Kreisliga",
-  "datum": "",
+  "datum": "2026-09-12",
   "best_seiten": ["h"],
   "best": [],
   "games": [
@@ -1716,7 +1716,7 @@
   "heim": "Emsland-Darts B",
   "gast": "BW Lorup B",
   "liga": "Kreisliga",
-  "datum": "",
+  "datum": "2026-09-26",
   "best_seiten": ["h", "g"],
   "best": [],
   "games": [
@@ -1738,7 +1738,7 @@
   "heim": "BW Lorup B",
   "gast": "VfL Rütenbrock C",
   "liga": "Kreisliga",
-  "datum": "",
+  "datum": "2026-10-24",
   "best_seiten": ["h", "g"],
   "best": [
    {"seite": "h", "spieler": ["Niklas Düttmann"], "art": "Bullfinish", "wert": 72, "anzahl": 1},
@@ -1763,7 +1763,7 @@
   "heim": "Bockhorster Piele Schmieter A",
   "gast": "BW Lorup B",
   "liga": "Kreisliga",
-  "datum": "",
+  "datum": "2026-11-07",
   "best_seiten": ["g"],
   "best": [],
   "games": [
@@ -1785,7 +1785,7 @@
   "heim": "BW Lorup B",
   "gast": "SuS Rhede A",
   "liga": "Kreisliga",
-  "datum": "",
+  "datum": "2026-11-28",
   "best_seiten": ["h", "g"],
   "best": [
    {"seite": "h", "spieler": ["Markus Düttmann"], "art": "Highfinish", "wert": 120, "anzahl": 1},
@@ -1811,7 +1811,7 @@
   "heim": "BW Lorup B",
   "gast": "TuS Haren A",
   "liga": "Kreisliga",
-  "datum": "",
+  "datum": "2026-12-05",
   "best_seiten": ["h", "g"],
   "best": [
    {"seite": "h", "spieler": ["Markus Düttmann"], "art": "Highscore", "wert": 180, "anzahl": 1},
@@ -1831,6 +1831,85 @@
    {"h": ["Niklas Düttmann"], "g": ["Ingo Heuving"], "lh": 1, "lg": 3, "ah": 45.3, "ag": 45.2},
    {"h": ["Henrick Dicken", "Jannes Gerdes"], "g": ["Joshua Wolters", "Marvin Schmidt"], "lh": 0, "lg": 3, "ah": 44.8, "ag": 47.5},
    {"h": ["Christian Otten", "Markus Düttmann"], "g": ["Ingo Heuving", "Marieke Schepers"], "lh": 1, "lg": 3, "ah": 48.0, "ag": 49.4}
+  ]
+ },
+ "A07": {
+  "heim": "DC Board Bros NBG A",
+  "gast": "SV Mehrenkamp B",
+  "liga": "Bezirksklasse",
+  "datum": "2026-12-11",
+  "best_seiten": ["h", "g"],
+  "best": [
+   {"seite": "h", "spieler": ["Andre Rosenboom"], "art": "Highscore", "wert": 180, "anzahl": 1},
+   {"seite": "h", "spieler": ["Marco Lüpken"], "art": "Highfinish", "wert": 100, "anzahl": 1},
+   {"seite": "h", "spieler": ["Marco Lüpken"], "art": "Highscore", "wert": 180, "anzahl": 1},
+   {"seite": "h", "spieler": ["Sebastian Reckmann", "Marco Lüpken"], "art": "Shortgame Doppel", "wert": 18, "anzahl": 1}
+  ],
+  "games": [
+   {"h": ["Hannes Eilers"], "g": ["Thomas Schwikart"], "lh": 3, "lg": 2, "ah": 54.8, "ag": 48.9},
+   {"h": ["Sebastian Reckmann"], "g": ["Marcel Meinking"], "lh": 3, "lg": 1, "ah": 57.1, "ag": 50.7},
+   {"h": ["Andre Rosenboom"], "g": ["Jascha Schulte"], "lh": 3, "lg": 0, "ah": 53.7, "ag": 38.5},
+   {"h": ["Marco Lüpken"], "g": ["Nino Janssen"], "lh": 3, "lg": 0, "ah": 60.9, "ag": 57.6},
+   {"h": ["Andre Rosenboom", "Hannes Eilers"], "g": ["Thomas Schwikart", "Nino Janssen"], "lh": 1, "lg": 3, "ah": 55.5, "ag": 54.3},
+   {"h": ["Sebastian Reckmann", "Marco Lüpken"], "g": ["Marcel Meinking", "Jascha Schulte"], "lh": 3, "lg": 1, "ah": 56.5, "ag": 49.7},
+   {"h": ["Hannes Eilers"], "g": ["Marcel Meinking"], "lh": 3, "lg": 0, "ah": 44.6, "ag": 36.1},
+   {"h": ["Sebastian Reckmann"], "g": ["Jascha Schulte"], "lh": 3, "lg": 0, "ah": 48.5, "ag": 44.0},
+   {"h": ["Andre Rosenboom"], "g": ["Nino Janssen"], "lh": 2, "lg": 3, "ah": 47.3, "ag": 45.8},
+   {"h": ["Marco Lüpken"], "g": ["Thomas Schwikart"], "lh": 3, "lg": 1, "ah": 54.3, "ag": 53.1},
+   {"h": ["Andre Rosenboom", "Hannes Eilers"], "g": ["Marcel Meinking", "Jascha Schulte"], "lh": 3, "lg": 0, "ah": 53.7, "ag": 49.6},
+   {"h": ["Sebastian Reckmann", "Marco Lüpken"], "g": ["Thomas Schwikart", "Nino Janssen"], "lh": 3, "lg": 0, "ah": 51.8, "ag": 43.0}
+  ]
+ },
+ "A08": {
+  "heim": "DC Board Bros NBG A",
+  "gast": "SV Polle A",
+  "liga": "Bezirksklasse",
+  "datum": "2026-12-13",
+  "best_seiten": ["h", "g"],
+  "best": [
+   {"seite": "h", "spieler": ["Evgeni Demkin"], "art": "Shortgame", "wert": 18, "anzahl": 1},
+   {"seite": "g", "spieler": ["Christian Gembolis", "Arne Breer"], "art": "Shortgame Doppel", "wert": 18, "anzahl": 1},
+   {"seite": "g", "spieler": ["Florian Großmann"], "art": "Highfinish", "wert": 103, "anzahl": 1},
+   {"seite": "g", "spieler": ["Florian Großmann"], "art": "Shortgame", "wert": 18, "anzahl": 1}
+  ],
+  "games": [
+   {"h": ["Andre Rosenboom"], "g": ["Florian Großmann"], "lh": 2, "lg": 3, "ah": 58.3, "ag": 56.4},
+   {"h": ["Sebastian Reckmann"], "g": ["Christian Gembolis"], "lh": 3, "lg": 1, "ah": 53.1, "ag": 50.1},
+   {"h": ["Evgeni Demkin"], "g": ["Niklas Book"], "lh": 3, "lg": 2, "ah": 66.2, "ag": 58.3},
+   {"h": ["Marco Lüpken"], "g": ["Arne Breer"], "lh": 3, "lg": 2, "ah": 64.9, "ag": 60.9},
+   {"h": ["Sebastian Reckmann", "Ralph Schulte"], "g": ["Christian Gembolis", "Arne Breer"], "lh": 3, "lg": 2, "ah": 47.5, "ag": 47.5},
+   {"h": ["Evgeni Demkin", "Marco Lüpken"], "g": ["Niklas Book", "Florian Großmann"], "lh": 1, "lg": 3, "ah": 61.9, "ag": 64.1},
+   {"h": ["Andre Rosenboom"], "g": ["Christian Gembolis"], "lh": 0, "lg": 3, "ah": 48.4, "ag": 53.0},
+   {"h": ["Sebastian Reckmann"], "g": ["Niklas Book"], "lh": 1, "lg": 3, "ah": 44.6, "ag": 51.7},
+   {"h": ["Evgeni Demkin"], "g": ["Arne Breer"], "lh": 3, "lg": 1, "ah": 45.8, "ag": 41.0},
+   {"h": ["Marco Lüpken"], "g": ["Florian Großmann"], "lh": 2, "lg": 3, "ah": 54.6, "ag": 50.0},
+   {"h": ["Sebastian Reckmann", "Ralph Schulte"], "g": ["Niklas Book", "Florian Großmann"], "lh": 0, "lg": 3, "ah": 54.0, "ag": 62.6},
+   {"h": ["Evgeni Demkin", "Marco Lüpken"], "g": ["Christian Gembolis", "Arne Breer"], "lh": 2, "lg": 3, "ah": 56.8, "ag": 56.3}
+  ]
+ },
+ "rVIK6": {
+  "heim": "SV Eiche Wehm X Darts im Emsland C",
+  "gast": "Viktoria Darters A",
+  "liga": "Kreisklasse",
+  "datum": "2026-12-12",
+  "best_seiten": ["h", "g"],
+  "best": [
+   {"seite": "h", "spieler": ["Maik Overbeck"], "art": "Highscore", "wert": 180, "anzahl": 1},
+   {"seite": "h", "spieler": ["Maik Overbeck", "Conan Overbeck"], "art": "Shortgame Doppel", "wert": 16, "anzahl": 1}
+  ],
+  "games": [
+   {"h": ["David Kimmann"], "g": ["Mirco Pruin"], "lh": 1, "lg": 3, "ah": 42.2, "ag": 47.4},
+   {"h": ["Conan Overbeck"], "g": ["Mario Bloem"], "lh": 3, "lg": 1, "ah": 46.4, "ag": 44.2},
+   {"h": ["Maik Overbeck"], "g": ["Dennis Reck"], "lh": 1, "lg": 3, "ah": 40.2, "ag": 43.3},
+   {"h": [], "g": ["Jan Albrecht"], "lh": 0, "lg": 3, "ah": null, "ag": null},
+   {"h": ["Conan Overbeck", "Maik Overbeck"], "g": ["Dennis Reck", "Jan Albrecht"], "lh": 3, "lg": 1, "ah": 46.9, "ag": 45.6},
+   {"h": [], "g": ["Mario Bloem", "Mirco Pruin"], "lh": 0, "lg": 3, "ah": null, "ag": null},
+   {"h": ["David Kimmann"], "g": ["Mario Bloem"], "lh": 3, "lg": 1, "ah": 39.5, "ag": 35.7},
+   {"h": ["Conan Overbeck"], "g": ["Dennis Reck"], "lh": 3, "lg": 0, "ah": 45.5, "ag": 41.7},
+   {"h": ["Maik Overbeck"], "g": ["Jan Albrecht"], "lh": 0, "lg": 3, "ah": 42.0, "ag": 48.0},
+   {"h": [], "g": ["Mirco Pruin"], "lh": 0, "lg": 3, "ah": null, "ag": null},
+   {"h": ["Maik Overbeck", "Conan Overbeck"], "g": ["Mario Bloem", "Mirco Pruin"], "lh": 3, "lg": 0, "ah": 47.5, "ag": 40.5},
+   {"h": [], "g": ["Dennis Reck", "Jan Albrecht"], "lh": 0, "lg": 3, "ah": null, "ag": null}
   ]
  }
 }
